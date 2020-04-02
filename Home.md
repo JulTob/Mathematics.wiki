@@ -46,3 +46,20 @@ Studies Shape, size, position, figures...
 
 > ## Trigonometry
 > * The specific field concerned to triangles.
+
+It has evolved onto 
+## Topology
+> The study of spaces.
+
+# Calculus
+Concerned with change, rates and accumulation. 
+
+> Discovered by Gottfried Leibniz and Isaac Newton.
+
+It is strongly related to geometry.
+
+# Logic
+The foundation of mathematics. Strongly related to philosophy.
+
+> _In mathematics, the art of asking questions is more valuable than_
+_solving problems._ Georg Cantor
