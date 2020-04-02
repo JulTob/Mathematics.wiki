@@ -21,6 +21,28 @@ New applications got discovered, such as astronomy, navigation, engineering, boo
 
 Approximately 500 BCE the first pure mathematician began to appear in Greece, India, and China.
 
+# Arithmetics
+
+> Arithmetics, from the greek `Arithmos` (_number_), is the study of numbers. 
+
+It was, probably, the first field to appear on mathematics. It relates to numbers, its meaning, its properties, and operations that can be applied to numbers: Addition, substraction, multiplication, division...
+
+Some numbers, such as π or ℯ, have caused a lot of obsessions. People have died over these numbers.
 
 
 
+# Algebra
+
+> The study of structure. How mathematical models are organized. From the Arabic `Al-Jabr` (_"reallocation"_)
+
+It uses symbols to represent values, that may be variable. It explores the rules of mathematics.
+
+It also helps to discover the behaviour of equations.
+
+# Geometry
+ > Concerns with Space and relationship of objects in spaces. 
+
+Studies Shape, size, position, figures...
+
+> ## Trigonometry
+> * The specific field concerned to triangles.
