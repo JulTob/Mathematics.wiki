@@ -149,3 +149,10 @@ sin(θ/2) = 土√(1-cosθ) /2
 cos(θ/2) = 土√(1+cosθ) /2
 tan(θ/2) = 土√(1-cosθ) /√(1+cosθ)
 ```
+
+# Trigonometry and Complex Numbers
+Trigonometry and Complex Numbers work very nicely together.
+It is important to remember Euler's Identiy.
+```matlab
+e( j θ) = cos θ + j  sin θ
+```
