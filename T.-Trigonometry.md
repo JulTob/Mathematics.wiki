@@ -59,3 +59,21 @@ Cosine and secant are
 
 Sine and Tangent are 
 [Odd](https://github.com/JulTob/Mathematics/wiki/Fp.-Function-Properties#odd)
+
+
+*** 
+# Trigonometric Identities
+
+<img 
+src="https://lh3.googleusercontent.com/proxy/OW7CdN1mM_-NP5YIAjtsB9bZA396GKX1CEoVbChoIKiVZydD7dDTwHarisFJLQnJ-VIazic9mEutQ7uDB7dwCA" 
+alt="XY" 
+ width="300" 
+height="300" 
+align="right"
+style="background-color: white">
+
+
+We can represent any point in the plane by the distance to the origin and the angle to a given axis (we assume x, generally)
+```matlab
+
+```
