@@ -5,8 +5,8 @@
 <img 
 src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Circle_radians.gif" 
 alt="Rad" 
- width="250" 
-height="253" 
+ width="210" 
+height="205" 
 align="right">
 
 
