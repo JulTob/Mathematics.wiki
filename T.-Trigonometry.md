@@ -160,3 +160,14 @@ It is important to remember Euler's Identiy.
 ```matlab
 e( j θ) = cos θ + j  sin θ
 ```
+
+# Other Identities
+```matlab
+cos(a+b) = cos a · cos b - sin a · sin b
+
+Cos² (a) = (1 + cos (2 a) ) / 2
+Sin² (a) = (1 - cos (2 a) ) / 2
+
+sec²θ - tan²θ = 1
+csc²θ - cot²θ = 1
+```
