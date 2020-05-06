@@ -28,12 +28,24 @@ One complete circumference is defined to be
 𝜏 = 2𝜋 
 ```
 
+***
+
 # Trigonometric Functions
-Given a unit circle located on the central axis, we can develop certain trigonometric fnctions.
+
 <img 
 src="https://i.imgur.com/2AvSwEA.gif?noredirect" 
 alt="Rad" 
- width="225" 
-height="225" 
+ width="400" 
+height="400" 
 align="right"
 style="background-color: white">
+
+Given a unit circle located on the central axis, we can develop certain trigonometric functions in regard to the point (𝘹,𝘺) in the circle.
+```matlab
+sin 𝜃 = 𝘺/𝑟
+cos 𝜃 = 𝘹/𝑟
+tan 𝜃 = 𝘺/𝘹
+csc 𝜃 = 𝑟/𝘺
+sec 𝜃 = 𝑟/𝘹
+cot 𝜃 = 𝘹/𝘺
+```
