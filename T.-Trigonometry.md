@@ -78,3 +78,11 @@ We can represent any point in the plane by the distance to the origin and the an
 𝘺 = 𝑟 · sin 𝜃 
 𝘹 = 𝑟 · cos 𝜃 
 ```
+By the pitagorean identity
+```matlab
+ 𝑟² =  𝘹² + 𝘺²
+```
+ we know that:
+```matlab
+ 1 =  sin² 𝜃 + cos² 𝜃 
+```
