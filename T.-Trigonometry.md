@@ -127,3 +127,18 @@ sin(π + θ) = -sen θ
 cos(π + θ) = -cos θ
 tan(π + θ) = tan θ
 ```
+
+## Angulo doble
+```python
+sin(2θ) = 2·sinθ·cosθ
+cos(2θ) = cos²θ - sin²θ
+tan(2θ) = 2·tanθ
+          / 1 tan²θ
+```
+
+## Angulo Mitad
+```python
+sin(θ/2) = 土√(1-cosθ) /2
+cos(θ/2) = 土√(1+cosθ) /2
+tan(θ/2) = 土√(1-cosθ) /√(1+cosθ)
+```
