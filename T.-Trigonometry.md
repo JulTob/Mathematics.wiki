@@ -49,3 +49,13 @@ csc 𝜃 = 𝑟/𝘺
 sec 𝜃 = 𝑟/𝘹
 cot 𝜃 = 𝘹/𝘺
 ```
+
+These functions have a 
+[Period](https://github.com/JulTob/Mathematics/wiki/Fp.-Function-Properties#periodicity)
+of `𝜏`.
+
+Cosine and secant are 
+[Even](https://github.com/JulTob/Mathematics/wiki/Fp.-Function-Properties#even)
+
+Sine and Tangent are 
+[Odd](https://github.com/JulTob/Mathematics/wiki/Fp.-Function-Properties#odd)
