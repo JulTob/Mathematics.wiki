@@ -16,5 +16,8 @@ One radian is the distance from the centre to the arc of the circumference along
 
 Therefore, this relationship always applies:
 ```
-
+𝑠 : Length of the arch
+𝑟 : radius
+𝜃 : angle in radians
+𝑠 ＝ 𝜃·𝑟 
 ```
