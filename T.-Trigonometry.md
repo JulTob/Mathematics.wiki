@@ -8,7 +8,7 @@ alt="Rad"
  width="225" 
 height="225" 
 align="right"
-style="background-color: white">
+style="background-color: blue">
 
 
 
