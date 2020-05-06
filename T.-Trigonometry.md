@@ -70,7 +70,7 @@ Sine and Tangent are
 
 
 *** 
-# Trigonometric Identities
+# Trigonometric Coordinates
 
 <img 
 src="https://lh3.googleusercontent.com/proxy/OW7CdN1mM_-NP5YIAjtsB9bZA396GKX1CEoVbChoIKiVZydD7dDTwHarisFJLQnJ-VIazic9mEutQ7uDB7dwCA" 
@@ -86,6 +86,9 @@ We can represent any point in the plane by the distance to the origin and the an
 𝘺 = 𝑟 · sin 𝜃 
 𝘹 = 𝑟 · cos 𝜃 
 ```
+
+# Trigonometric Identities
+
 By the pitagorean identity
 ```matlab
  𝑟² =  𝘹² + 𝘺²
