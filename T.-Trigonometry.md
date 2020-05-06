@@ -75,5 +75,6 @@ style="background-color: white">
 
 We can represent any point in the plane by the distance to the origin and the angle to a given axis (we assume x, generally)
 ```matlab
-
+𝘺 = 𝑟 · sin 𝜃 
+𝘹 = 𝑟 · cos 𝜃 
 ```
