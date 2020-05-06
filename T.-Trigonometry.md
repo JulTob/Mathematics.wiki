@@ -97,3 +97,33 @@ By the pitagorean identity
 ```matlab
  1 =  sin² 𝜃 + cos² 𝜃 
 ```
+
+
+## Angulos complementarios
+```python
+sin(π/2 - θ) = cos θ
+cos(π/2 - θ) = sin θ
+tan(π/2 - θ) = ctg θ
+```
+
+
+## Angulos Suplementarios
+```python
+sin(π - θ) =  sin θ
+cos(π - θ) = -cos θ
+tan(π - θ) = -tan θ
+```
+
+## Ángulo Recto
+```python
+sin(π/2 + θ) = cos θ
+cos(π/2 + θ) = -sin θ
+tan(π/2 + θ) = -ctg θ
+```
+
+## Ángulo Llano
+```python
+sin(π + θ) = -sen θ
+cos(π + θ) = -cos θ
+tan(π + θ) = tan θ
+```
