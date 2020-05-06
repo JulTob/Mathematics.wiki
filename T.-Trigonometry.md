@@ -67,8 +67,8 @@ Sine and Tangent are
 <img 
 src="https://lh3.googleusercontent.com/proxy/OW7CdN1mM_-NP5YIAjtsB9bZA396GKX1CEoVbChoIKiVZydD7dDTwHarisFJLQnJ-VIazic9mEutQ7uDB7dwCA" 
 alt="XY" 
- width="200" 
-height="150" 
+ width="250" 
+height="175" 
 align="right"
 style="background-color: white">
 
