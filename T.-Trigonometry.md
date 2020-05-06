@@ -75,6 +75,10 @@ Cosine and secant are
 Sine and Tangent are 
 [Odd](https://github.com/JulTob/Mathematics/wiki/Fp.-Function-Properties#odd)
 
+```Python
+cos(a) = cos(–a)
+sen(a) = –sen(–a)
+```
 
 *** 
 # Trigonometric Coordinates
