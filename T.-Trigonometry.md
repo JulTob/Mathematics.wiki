@@ -58,6 +58,13 @@ sec 𝜃 = 𝑟/𝘹
 cot 𝜃 = 𝘹/𝘺
 ```
 
+<img 
+src="https://halcanary.org/images/Circle-trig6.png" 
+alt="NN" 
+ width="288" 
+height="188" 
+align="right">
+
 These functions have a 
 [Period](https://github.com/JulTob/Mathematics/wiki/Fp.-Function-Properties#periodicity)
 of `𝜏`.
