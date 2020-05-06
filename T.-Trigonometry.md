@@ -5,9 +5,10 @@
 <img 
 src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Circle_radians.gif" 
 alt="Rad" 
- width="210" 
-height="205" 
-align="right">
+ width="225" 
+height="225" 
+align="right"
+style="background-color: white">
 
 
 
