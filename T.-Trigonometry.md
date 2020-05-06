@@ -23,7 +23,7 @@ Therefore, this relationship always applies:
 ```
 In a unit circle, where `𝑟:=1`, radians provide the length of the arch too. That's why when omitted radius we assume a unit circle.
 
-One complete circumference is defined to be
+In radians, tne complete circumference is defined to be
 ```Ada
 𝜏 = 2𝜋 
 ```
