@@ -16,7 +16,7 @@ Will have two solutions, of the form
 ```
 
 <img 
-src="https://gifer.com/embed/7oos"
+src="https://i.gifer.com/7oos.gif"
 alt="par" 
  width="188" 
 height="253" 
