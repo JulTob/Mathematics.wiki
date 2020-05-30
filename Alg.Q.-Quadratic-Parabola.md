@@ -18,9 +18,10 @@ Will have two solutions, of the form
 <img 
 src="https://i.gifer.com/7oos.gif"
 alt="par" 
- width="188" 
+width="255" 
 height="253" 
 align="right">
+
 
 A parabola will concentrate parallel rays into a point; or, in reverse, it will produce parallel rays from a point source.
 
