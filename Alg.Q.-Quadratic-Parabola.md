@@ -16,7 +16,7 @@ Will have two solutions, of the form
 ```
 
 <img 
-src="https://i.gifer.com/7oos.gif"
+src="https://www.geogebra.org/resource/w6e2jtwh/g7HYLUHCtBC81kHj/material-w6e2jtwh.png"
 alt="par" 
 width="255" 
 height="253" 
