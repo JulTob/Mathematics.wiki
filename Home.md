@@ -2,6 +2,11 @@
 
 The study of emergent properties, such as patterns and relationships.
 
+Mathematics answers questions with definite answers 
+
+We don’t decide if it’s true, we decide to ask the question.
+
+
 # History
 In prehistoric times humans were already able to quantify. This was very useful for survival (More food, good. Bigger tribe, avoid. Tiger bigger than rabbit.).
 
