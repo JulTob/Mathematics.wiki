@@ -105,8 +105,8 @@ Si una cifra cruza la base, la posición siguiente sube un acarreo.
 1⃣ 0⃣ 5⃣
 2⃣ 2⃣ 6⃣
 +======
-    1⃔1️⃣
- 3️⃣3️⃣1️⃣
+   1⃔1️⃣
+3️⃣3️⃣1️⃣
 
 
 
