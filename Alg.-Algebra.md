@@ -95,17 +95,17 @@ Símbolos:
 
 Posición 
 ×𝟣𝟢⤺ ×𝟣𝟢⤺ ×𝟣𝟢⤺ 
-1⃞0⃞0⃞0⃞0⃞0⃞0⃞0⃞
+1⃞ 0⃞ 0⃞ 0⃞ 0⃞ 0⃞ 0⃞ 0⃞
 ÷𝟣𝟢⤻ ÷𝟣𝟢⤻ ÷𝟣𝟢⤻
 
 Aritmética 
 Cada posición modula de 1 a la base (10)
 Si una cifra cruza la base, la posición siguiente sube un acarreo.
 
-1⃣0⃣5⃣
-2⃣2⃣6⃣
+1⃣ 0⃣ 5⃣
+2⃣ 2⃣ 6⃣
 +======
-          1⃔1️⃣
+    1⃔1️⃣
  3️⃣3️⃣1️⃣
 
 
