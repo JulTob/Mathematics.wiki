@@ -66,7 +66,9 @@ _solving problems._ Georg Cantor
 
 
 # Matemáticas aplicadas
-    Math is everywhere 
+
+Math is everywhere 
+
 ```
 Phones
 Airplanes 
@@ -82,4 +84,4 @@ Science
 Economics
 ```
 
-    Mathematics exists before its applications. It’s essential. 
+Mathematics exists before its applications. It’s essential. 
