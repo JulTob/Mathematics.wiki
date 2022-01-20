@@ -63,3 +63,23 @@ The foundation of mathematics. Strongly related to philosophy.
 
 > _In mathematics, the art of asking questions is more valuable than_
 _solving problems._ Georg Cantor
+
+
+# Matemáticas aplicadas
+    Math is everywhere 
+```
+Phones
+Airplanes 
+Face recognition 
+Disease spread
+Elections
+Casinos
+Universe
+Movement
+Atoms
+Galaxies
+Science
+Economics
+```
+
+    Mathematics exists before its applications. It’s essential. 
