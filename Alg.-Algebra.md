@@ -113,19 +113,19 @@ Si una cifra cruza la base, la posición siguiente sube un acarreo.
 Multiplicación Japonesa
 
 𝗮×𝗯
-         𝗯
-        ﹈
+    𝗯
+    ﹈
 𝗮 ］𝗮×𝗯
 
 
 𝗮×(𝗯+𝗰)
-         𝗯   +   𝗰
-        ﹈       ﹈
+    𝗯   +   𝗰
+    ﹈      ﹈
 𝗮 ］𝗮×𝗯     𝗮×𝗰
 
 (𝗮+𝗱)×(𝗯+𝗰)
-         𝗯   +   𝗰
-        ﹈       ﹈
+    𝗯   +   𝗰
+    ﹈      ﹈
 𝗮 ］𝗮×𝗯     𝗮×𝗰
 𝗱 ］𝗱×𝗯     𝗱×𝗰
 ```
