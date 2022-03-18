@@ -90,3 +90,10 @@ Economics
 ```
 
 Mathematics exists before its applications. It’s essential. 
+
+
+
+
+
+# Breve introducción aclaratoria:
+Estos son apuntes de Cálculo y Álgebra iniciados en Primero de Grado En Tecnologías de Telecomunicaciones, igualmente útiles a cualquiera que le parezca. La fuente principal es el libro Calculus, de Tom M Apostol, algunas partes se limitan a resumir o aclarar fragmentos del libro. Está escrito de forma amena y clara, rehuyendo tecnicismos y redundancias. Algunos ejemplos, siguiendo la linea de Lewis Carroll, son algo chocantes, es para llamar la atención sobre ellos y destacar el significado práctico de las Matemáticas. Ante la opción de poner un ejemplo propio siempre apuesto por el más simple, de estos se puede extrapolar, ya se encargaran los profesores de complicarnos la vida. Está escrito de la manera más clara posible, buscando el concepto base, no los casos más complejos que demuestran varias cosas a la vez. Va paso a paso, pero resumiendo las partes menos útiles. El escritor es Julio Toboso García, son apuntes personales, pero transferibles. Los puedes dejar y pasar a quien quieras, pero no intentes llevarte el mérito, que me he tragado el tostón más matemático del mundo, y ya que estoy aprovecho y ayudo.
