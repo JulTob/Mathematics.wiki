@@ -33,3 +33,9 @@ que quiere decir que para las funciones escalonadas (scaled) la integral es igua
 ```
 Es también la suma de las áreas de los rectángulos formados bajo la gráfica. Si la función varía en un punto la integral permanece constante (el rectángulo formado es de área 0, al ser s(xn-xn).
 
+# Propiedades de las integrales escalonadas
+```Ada
+⌠𝑘b           ⌠b     
+⎮  𝑠(𝑥) 𝖽𝑥 = 𝑘⎮  𝑠(𝑘𝑥) 𝖽𝑥
+⌡𝑘a           ⌡𝒌a 
+```
