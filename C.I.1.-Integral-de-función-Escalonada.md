@@ -20,3 +20,11 @@ En las funciones escalonadas, se define una integral como.
 ⌡a           k=1
 ```
 
+que quiere decir que para las funciones escalonadas (scaled) la integral es igual a la suma de los productos de: el valor de s por el intervalo en el que mantiene ese valor, mientras     a < x < b .
+
+```
+│   ⣶⣶⣶⣶⣶⣶
+│   ⣿⣿⣿⣿⣿⣿⣶⣶┄┄
+│┄⣶⣶⣿⣿⣿⣿⣿⣿⣿⣿
+┼───────────────
+```
