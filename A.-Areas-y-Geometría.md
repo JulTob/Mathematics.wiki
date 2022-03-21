@@ -14,3 +14,4 @@ el área es el producto de la longitud de la base por la longitud de la altura. 
 │ ⎸│││││⎹
 ┼──────────
 ```
+
