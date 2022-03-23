@@ -14,3 +14,14 @@ si  𝑎≤𝑥≤𝑏
 Entonces existe 
 𝐹'(𝑥) := 𝑓(𝑥)
 ```
+
+# Segundo Tma. Fundamental del Cálculo
+```Matlab
+Sea 𝑓(x) una función integrable en [𝑎,𝑏] con  𝑎≤𝒄≤𝑏
+𝐹(𝑥) =  
+ 𝐹(𝑐)
+   +
+ ⌠𝑥
+ ⎮  𝑓(𝑡) 𝖽𝑡   
+ ⌡𝑐
+```
