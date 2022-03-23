@@ -4,7 +4,7 @@
 (f - g)' = f' - g'
 (f · g)' = f·g'  + f'·g
 (f/g)' = [g·f' - f·g']⁄g²
-
+(f∘g)' = f(g(x))' = f'(g(x)) · g'(x)
 ```
 
 # Pendiente
