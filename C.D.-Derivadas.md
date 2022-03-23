@@ -6,15 +6,20 @@ Esta es la segunda rama más importante del cálculo, y se basa en la idea de de
 Otra de las utilidades de la derivada fue el cálculo de velocidades, que desarrolló newton, o el estudio de la variación
 
 # Definición 
-```
- 𝖽 ƒ
-____
+```Matlab
+ 𝖽 ƒ(x)
+＿＿＿＿＿
  𝖽ｘ
 
 =
-Lim  ƒ(ｘ+ Δ𝗑)
-Δ𝗑➝𝟢    / Δ𝗑
-
+Lim    ƒ(𝑥 + Δ𝑥)
+Δ𝑥➝𝟢  ＿＿＿＿＿＿
+         Δ𝑥
+=
+Lim   Δƒ(𝑥)
+Δ𝑥➝𝟢 ＿＿＿＿
+       Δ𝑥
+  
 ```
 # Exponente
 ```
