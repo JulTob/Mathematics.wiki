@@ -1,3 +1,35 @@
+Las funciones Seno, Coseno, Tangente, Cotangente, Secante y Cosecante son las seis funciones básicas de la trigonometría. De estas además obtenemos sus inversas (o arco). Dándose por entendidas según su relación en círculos y triángulos (venga ya, si no te vas al apartado de Trigonometría, ahora paso), estas son funciones muy interesantes y útiles en el cálculo, dado que tienen propiedades, como la periodicidad, que las hacen muy útiles. Estas son:
+
+1. Dominio de definición. _Las funciones seno y coseno están definidas en toda la recta real._
+2. Valores especiales: `cos 0 = sen 𝜋⁄𝟸 =1` `cos 𝜋 = -𝟷`
+3. Coseno de una diferencia
+   - `cos(y-x)= cosy cosx + seny senx`
+4. Desigualdad fundamental: _Para 0<x<𝜋⁄𝟸_
+   - `0< cosx < senx⁄x < 𝟷⁄cosx`
+1. Tambien satisface
+   - `sen²x + cos²x = 𝟷`
+   - `sen 0 = cos 𝜋⁄𝟸  = sen 𝜋 = 0` 
+   - Paridad de coseno: `cos(-x) = cos(x)`
+   - Imparidad de seno: `sen(-x) = -sen(x)`
+   - Correlaciones: ∀x
+      - `sen(x + 𝜋⁄𝟸) = cos(x)`
+      - `cos(x + 𝜋⁄𝟸) = - sen(x)`
+   - Periodicidad `Trig(x) = Trig(x+2𝜋)`
+      - `sen(x) = sen(x+2𝜋)`
+      - `cos(x) = cos(x+2𝜋)`
+   - Adición
+      - `cos(x+y) = cosx cosy - senx seny`
+      - `sen(x+y) = senx cosy + cosx seny`
+   - Diferencia 
+      - `senA - senB = 2 sen( [A-B]⁄2 ) cos( [A+B]⁄2)`
+      - `cosA - cosB = - 2 sen( [A-B]⁄2 ) sen( [A+B]⁄2)`
+   - Monotonía: En 𝑥∈[0,𝜋⁄𝟸]
+      - sen(x) : Estrictamente creciente 
+      - cos(x) : Estrictamente decreciente
+   - Ángulo Doble
+      - `sen 2𝑥 = 2 sen𝑥 cos𝑥`
+      - `cos 2𝑥 = cos²𝑥 - sen²𝑥 = 1- 2 sen²𝑥`
+
 # Angles
 
 | Circulo | Grados | Radians | Sin | Cos | Tan |
@@ -179,9 +211,26 @@ csc²θ - cot²θ = 1
 ```
 
 
+# Integrales Trigonométricas
+```matlab
+⌠𝑎
+⎮ cos𝑥 𝖽𝑥 = cos𝑎
+⌡0
+```
+```matlab
+⌠𝑎
+⎮ sen𝑥 𝖽𝑥 = 1 - cos𝑎
+⌡0
+```
+Con a expresado en forma de radianes.Siempre.
+
+
+
+
+ 
+
 Trigonometry 
 △⍋⍙⎖⏅⏃▶︎▷▹◃▿▵△◭◮◬◢◣◤◥◸◹◺◿∆∇⊾⊴⊳⊲⊵⊿⋈⟓⟔⦛⦝⦞⦠⦡⦵⦶⧎⧋⧌⧍⧊⧖⧨⧩╱╲°º۞⊙⊲⊳⊾⊿⌔⍋⍙◌○●◐◑◒◓◴◷◶◵⟁⟑⟳⟲⦛⦝⦞⦠⦡⦢⦥⦤⦣⦵⦶⬤🌐📐📏📶◠◡◜◝◞◟◜◕◴◵◶◕◷◔◗◐◑◒◓◖◌❍◯⥀↺↻⏦⌓⌔⌒⌖⎊⌽⎋◢☸︎⌜⌝⌞⌟⎖〇⤽⤼⤺⤻⟲↺↻〜⦈⦇
-
 
 
 
