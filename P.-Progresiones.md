@@ -1,8 +1,8 @@
 # Progresión Aritmética 
 de diferencia
-
+```
 𝒙ₙ₊₁= 𝒙ₙ + 𝐝
-
+```
 
 
 # Progresión Geométrica 
