@@ -17,6 +17,13 @@ A⃗⟂B⃗
 ```
  
 ## Componente de A⃗ en dirección u᷍ , un Vector Unitario
+<img 
+src="https://mathinsight.org/media/image/image/dot_product_projection_unit_vector.png" 
+alt="NN" 
+ width="188" 
+height="120" 
+align="right">
+
 ```Ada
 	= |A⃗||u᷍| cosϑ
 	= |A⃗|cosϑ
@@ -39,10 +46,12 @@ Det(A⃗, B⃗) =
 = Area of the Paralelogram 
  A⃗⏥
   B⃗
+```
 
-Determinante Espacial ℝ³
-Volume 
+# Determinante Espacial ℝ³
+## Volume 
 
+```Python
 Det(A⃗, B⃗, 𝐶⃗) =
 ⎪ 𝐚₁ 𝐚₂ 𝐚₃⎥
 ⎪ 𝐛₁ 𝐛₂ 𝐛₃⎜ 
@@ -56,10 +65,25 @@ Det(A⃗, B⃗, 𝐶⃗) =
 +
 𝐚₃⎪ 𝐛₁ 𝐛₂⎜ 
   ⎪ 𝒄₁ 𝒄₂⎪
+```
+
+# Cross Product
+Cross product is a binary operation on two vectors in three-
+dimensional space. It results in a vector that is perpendicular to
+both vectors. The Vector product of two vectors, a and b, is
+denoted by a × b. Its resultant vector is perpendicular to a and b.
+Vector products are also called cross products. Cross product of
+two vectors will give the resultant a vector and calculated using
+the Right-hand Rule.
+<img 
+src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Cross_product_vector.svg/1200px-Cross_product_vector.svg.png" 
+alt="NN" 
+ width="188" 
+height="120" 
+align="right">
 
 
-Cross Product
-
+```Python
 A⃗×B⃗ 
 = 
 ⎪ 𝕚᷍   𝕛᷍  𝕜᷍ ⎥
@@ -87,6 +111,18 @@ Dirección(A⃗×B⃗)
 Right Hand Rule
 
 A⃗×B⃗=-B⃗×A⃗
+
+```
+
+
+
+
+
+
+
+
+
+
 
 
 
