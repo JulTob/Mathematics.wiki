@@ -69,5 +69,17 @@ Lim   Δƒ(𝑥)
 
 ```
 
+# Lista de Derivadas
+```Python
+d(c) = 0
 
+d(xⁿ) = n•xⁿ⁻¹
+
+d(c• f(x) ) = c d(f(x))
+
+d(f(x)ⁿ) = n•f(x)ⁿ⁻¹ d(f(x))
+
+d( f•g) = f•g’ + f’•g
+
+```
 
