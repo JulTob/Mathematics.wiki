@@ -24,3 +24,41 @@ El orden inverso es también válido.
 ∑ 𝚡ᵢ = ∑ 𝚡ᵢ + 𝚡₄ = (𝚡₁ + 𝚡₂ + 𝚡₃) + 𝚡₄
 ⁱ⁼1    ⁱ⁼1
 ```
+
+
+# Convergence Criteria
+
+## Monotone convergence
+Fact:
+```Ada
+If (aₙ) : n∈ℕ
+    is monotonically increasing
+   (aₙ₊₁ ≥ aₙ  for all n)
+    and
+     bounded from above
+        ( the set {aₙ} n∈ℕ  has an upper bound)
+then:
+    (aₙ)n∈ℕ is convergent.
+```
+
+Example:
+```Ada
+ Proof:
+   The sequence 
+   (aₙ)n∈ℕ
+   given by
+aₙ=(1+ ⅟ₙ)ⁿ
+is convergent.
+```
+### Monotonicity:
+```Ada
+<1
+＞
+mon. decreasing
+mon. increasing
+On+1
+=
+On
++
+-
+```
