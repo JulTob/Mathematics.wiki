@@ -1,11 +1,12 @@
-Vectores
+# Vectores
 
 A⃗ = {aᵢ ∈ A} : 𝕂ₙ
 
-Vector unitario
+## Vector unitario
 𝐴̂= A⃗╱|A⃗|
 
-Dot product
+## Dot product
+```Python
 A⃗·B⃗ 
 	= ∑ aᵢ·bᵢ
 	= |A⃗||B⃗| cosϑ
@@ -13,20 +14,22 @@ A⃗·B⃗
 
 A⃗⟂B⃗ 
 ∴ A⃗·B⃗ = 0
-
+```
  
-Componente de A⃗ en dirección u᷍ , un Vector Unitario
+## Componente de A⃗ en dirección u᷍ , un Vector Unitario
+```Ada
 	= |A⃗||u᷍| cosϑ
 	= |A⃗|cosϑ
 	= A⃗ · u᷍
+```
 
 
 
 
 
 
-
-Determinante
+# Determinante
+```Python
 Det(A⃗, B⃗) =
 ⎪ 𝐚₁ 𝐚₂⎥
 ⎪      ⎜
