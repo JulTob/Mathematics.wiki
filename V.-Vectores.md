@@ -77,7 +77,7 @@ two vectors will give the resultant a vector and calculated using
 the Right-hand Rule.
 <img 
 src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Cross_product_vector.svg/1200px-Cross_product_vector.svg.png" 
-alt="NN" 
+alt="The cross product with respect to a right-handed coordinate system" 
  width="188" 
 height="120" 
 align="right">
@@ -126,6 +126,8 @@ A⃗×B⃗=-B⃗×A⃗
 
 
 
-Volumen
+# Volumen
+```Python
 = area(base) • altura
 = |A⃗×B⃗|(A⃗•𝒏⃗᷍)
+```
