@@ -45,7 +45,8 @@ Las funciones Seno, Coseno, Tangente, Cotangente, Secante y Cosecante son las se
    - Producto
        - `sen(a+b) + sen(a-b) = 2 sena cosb `
        - `senA + senB = 2 sen( [A + B]/2 ) cos( [A-B]/2 )  `
-
+       - `cos(a+b) + cos(a-b) = 2 cosa cosb ; cosA + cosB = 2 cos( [A + B]/2 ) cos( [A-B]/2 ) `
+       - `cos(a+b) - cos(a-b) = -2 sena senb ; cosA - cosB = 2 sen( [A + B]/2 ) sen( [A-B]/2 )    `
 
 # Angles
 
