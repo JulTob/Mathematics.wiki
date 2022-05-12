@@ -22,6 +22,8 @@ Las funciones Seno, Coseno, Tangente, Cotangente, Secante y Cosecante son las se
    - Adición
       - `cos(x+y) = cosx cosy - senx seny`
       - `sen(x+y) = senx cosy + cosx seny`
+      - `sen(a-b) = sena cosb - cosa senb`
+      - `cos(a-b) = cosa cosb + sena senb`
    - Diferencia 
       - `senA - senB = 2 sen( [A-B]⁄2 ) cos( [A+B]⁄2)`
       - `cosA - cosB = - 2 sen( [A-B]⁄2 ) sen( [A+B]⁄2)`
@@ -31,6 +33,8 @@ Las funciones Seno, Coseno, Tangente, Cotangente, Secante y Cosecante son las se
    - Ángulo Doble
       - `sen 2𝑥 = 2 sen𝑥 cos𝑥`
       - `cos 2𝑥 = cos²𝑥 - sen²𝑥 = 1- 2 sen²𝑥`
+   - Tangente
+      - `1+tg²(a)= 1 / cos²(a) `
 
 # Angles
 
