@@ -36,6 +36,7 @@ Las funciones Seno, Coseno, Tangente, Cotangente, Secante y Cosecante son las se
    - Cuadrados
       - `1+tg²(a)= 1 / cos²(a) `
       - `cos²a =  [1 + cos(2a) ]/ 2 `
+      - `sen²a =  1 - cos(2a)   ]/ 2 `
 
 
 # Angles
