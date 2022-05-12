@@ -1,4 +1,38 @@
-Divisibilidad 
+# Divisibility
+For an integer m and a nonzero integer n, we say that m is divisible by n or n divides m if there is an integer k such that m = kn; 
+
+We denote this by n | m 
+
+If m is divisible by n, then m is called a multiple of n; and n is called a divisor (or factor) of m. 
+
+Because 0 = 0 · n, it follows that n | 0 for all integers n. 
+
+For a fixed integer n, the multiples of n are 0,±n,±,2n,.... 
+
+If m is not divisible by n, then we write n  m 
+
+
+(a) x | x (reflexivity property); (b) If x | y and y | z, then x | z (transitivity property); (c) If x | y and y =/= 0, then |x|≤|y|; (d) If x | y and x | z, then x | αy+βz  for any integers α and β;    
+(e) If x | y and x | y ±z, then x|z;     
+(f) If x | y and y | x, then |x|=|y|;     
+(g) If x | y and y=/=0, then x/y |y; (h) for z=/=0, x | y if and only if xz | yz.    
+
+
+
+# Division Algorithm 
+For any positive integers a and b there exists a unique pair (q , r ) of nonnegative integers such that b = aq +r and r < a. We say that q is the quotient and r the remainder when b is divided by a.    
+
+(1) Inthiscase,weassumethata>b.Wecansetq=0andr=b<a;that 
+is, (q,r) = (0,b). 
+
+(2) Suppose that a = b. We can set q = 1 and r = 0 < a; that is, (q,r) = 
+(1, 0). 
+
+(3) Finally, assume that a < b. There exist positive integers n such that na > b. Let q be the least positive integer for which (q + 1)a > b. Then qa ≤ b. Let r = b − aq. It follows that b = aq + r and 0 ≤ r < a. 
+
+
+
+# Divisibilidad 
    Un número ｎ es divisible por ｐ si existe un 𝑘 natural tal que:
 ```
 ｎ | ｐ⟺ ｎ＝𝑘p ，𝑘∈ℕ₊
