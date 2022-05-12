@@ -1,7 +1,9 @@
 Las funciones Seno, Coseno, Tangente, Cotangente, Secante y Cosecante son las seis funciones básicas de la trigonometría. De estas además obtenemos sus inversas (o arco). Dándose por entendidas según su relación en círculos y triángulos (venga ya, si no te vas al apartado de Trigonometría, ahora paso), estas son funciones muy interesantes y útiles en el cálculo, dado que tienen propiedades, como la periodicidad, que las hacen muy útiles. Estas son:
 
 1. Dominio de definición. _Las funciones seno y coseno están definidas en toda la recta real._
-2. Valores especiales: `cos 0 = sen 𝜋⁄𝟸 =1` `cos 𝜋 = -𝟷`
+2. Valores especiales: 
+   - `cos 0 = sen 𝜋⁄𝟸 =1` 
+   - `cos 𝜋 = -𝟷`
 3. Coseno de una diferencia
    - `cos(y-x)= cosy cosx + seny senx`
 4. Desigualdad fundamental: _Para 0<x<𝜋⁄𝟸_
