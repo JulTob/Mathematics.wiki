@@ -33,8 +33,10 @@ Las funciones Seno, Coseno, Tangente, Cotangente, Secante y Cosecante son las se
    - Ángulo Doble
       - `sen 2𝑥 = 2 sen𝑥 cos𝑥`
       - `cos 2𝑥 = cos²𝑥 - sen²𝑥 = 1- 2 sen²𝑥`
-   - Tangente
+   - Cuadrados
       - `1+tg²(a)= 1 / cos²(a) `
+      - `cos²a =  [1 + cos(2a) ]/ 2 `
+
 
 # Angles
 
