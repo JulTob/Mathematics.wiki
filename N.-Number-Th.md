@@ -37,8 +37,12 @@ Splitting up quantity of objects into equal sized groups
 ⚪️⚪️⚪️    
 ⚪️⚪️
 
+```
+
 Resto = Leftover = excess
-n / d = m  ∹ r 
+
+`n / d = m  ∹ r `
+
 
 
 Let n∈ ℕ. 
