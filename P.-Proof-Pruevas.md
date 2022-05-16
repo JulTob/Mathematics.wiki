@@ -12,7 +12,7 @@ Less important theorems sometimes are called _propositions_.
 
 Theorems can also be referred to as _facts_ or _results_. 
 
-**We demonstrate that a theorem is true with a proof. **
+**We demonstrate that a theorem is true with a proof.**
 
 A proof is a **valid argument** that establishes the truth of a theorem. 
 
