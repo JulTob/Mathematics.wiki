@@ -1,5 +1,8 @@
-Algebra
-(Sub)Espacios vectoriales
+# Algebra
+
+
+
+## (Sub)Espacios vectoriales
 Un espacio vectorial es una dimensión formada por uno o más vectores (1, recta; 2, superficie; 3 volumen; 4 espacio-tiempo,5 niputaidea), o por una o más limitaciones (que son ecuaciones en las que se marca la existencia del espacio con incógnitas x, y, z, t, …). En estor pueden existir otro(s) espacio(s) vectorial(es) más pequeño(s) o igual(es).
 El sistema es linealmente independiente si
 aV+Bu+…=0
