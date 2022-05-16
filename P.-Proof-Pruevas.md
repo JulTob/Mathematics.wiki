@@ -1,5 +1,7 @@
 # Proofs
 
+> Prove only the things that are true 
+
 A **proof** is a valid argument that establishes the truth of a _mathematical statement_. 
 
 A proof can use the _**hypotheses**_ of the theorem, if any, _**axioms**_ assumed to be true, and previously proven theorems. 
