@@ -44,22 +44,20 @@ Resto = Leftover = excess
 `n / d = m  ∹ r `
 
 
+> * Let n,m ∈ ℕ. 
+> * d divides n into m
+> *  ⇒ d is a divisor of n
 
-Let n∈ ℕ. 
-d divides n 
-d is a divisor of n
+> `if ∃m ⟶ n= dm`
 
-if ∃m ⟶ n= dm
+### d divides n
+`d ∣ n `
 
-d divides n
-d ∣ n 
+####  If not:
+`d ∤ n`
 
-If not:
-d ∤ n
-
-
-
-
+## Rules of divisivility 
+```Ada
 d₁ ∣ n ∧ d₂ ∣ n
 ⇒  d₁ + d₂ ∣ n
 
@@ -75,14 +73,15 @@ d ∣ n ∧ n ∣ m
 n ∣ m  ∧  m ∣ n
 ⇒ n = ± m
 
+```
 
 
 
 
 
 
-
-Proofs
+### Proofs
+```C++
 1)
 d₁ ∣ n ∧ d₂ ∣ n ⇒  d₁ + d₂ ∣ n
 
@@ -166,7 +165,7 @@ q : quotient
 r: reminder
 
 r = 0 ⟺ d ∣ n
-
+```
 
 
 
