@@ -3,10 +3,12 @@
 
 
 ## (Sub)Espacios vectoriales
+
 Un espacio vectorial es una dimensión formada por uno o más vectores (1, recta; 2, superficie; 3 volumen; 4 espacio-tiempo,5 niputaidea), o por una o más limitaciones (que son ecuaciones en las que se marca la existencia del espacio con incógnitas x, y, z, t, …). En estor pueden existir otro(s) espacio(s) vectorial(es) más pequeño(s) o igual(es).
-El sistema es linealmente independiente si
-aV+Bu+…=0
-si y solo si a=0, B=0…
+
+El sistema es linealmente independiente si   
+`aV+Bu+…=0`   
+si y solo si `a=0, B=0…`
 
 
 
@@ -24,6 +26,13 @@ will have m solutions.
     Mathematics answers questions with definite answers 
 
     We don’t decide if it’s true, we decide to ask the question.
+
+## Equality 
+
+### Homogeneity in equality
+Three apples is not 2 lemons and a kiwi,
+is two apples and an apple
+
 
 ## Addition
 ```
