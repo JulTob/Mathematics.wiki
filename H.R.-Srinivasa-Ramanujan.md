@@ -13,8 +13,15 @@ Coming from a poor family, he wrote down in notebooks the results of his dedicat
 
 After some time he refused this allowance and started writing to foreigner mathematicians, among them G.H. Hardy. Hardy encouraged Ramanujan to come to Cambridge. He accepted and travelled to the UK in 1914.
 
-Ramanujan soon became fam()us (or the papers he published in England, IlQl11e of them coauthored with Hardy.
+Ramanujan soon became famous for the papers he published in England, many of them coauthored with Hardy.
 
-Together they launched the field of Probabilistic Number Theory.
+Together they launched the field of Probabilistic Number Theory. 
+
+By the end of his third year in England. Ramanujan was critically ill, and, for the next two years, he was confined to a sanitary· 
+
+Ramanujan's health turned slightly upward when in 1918 he became the second Indian to be elected as a fellow of the Royal Society and the first Indian to be chosen as a fellow of Trinity College. After World War I ended, in 1919, Ramanujan returned home, but his health continued to deteriorate. 
+
+On April 26, 1920, Ramanujan died at the age of 32.
+
 
 
