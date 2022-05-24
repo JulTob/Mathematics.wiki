@@ -7,5 +7,14 @@ At twelve, Ramanujan borrowed a copy of Loney's _Plane Trigonometry_ and worked 
 At fifteen he borrowed G.S.Carr's _A Synopsis of Elementary Results in Pure Mathematics_ from a library. his was his primary source for learning mathematics. 4417 results with few proofs.
 
 
+At the age of sixteen, Ramanujan entered the Government College in Kumbakonam. By that time, Ramanujan was completely devoted to mathematics, but failed all other subjects. He tried twice to get into College, failing twice. 
+
+Coming from a poor family, he wrote down in notebooks the results of his dedication to mathematics. He showed these to the founder of the Indian Mathematical Society, R. Ayyar, who provided a monthly allowance so he could continue his mathematical investigations.
+
+After some time he refused this allowance and started writing to foreigner mathematicians, among them G.H. Hardy. Hardy encouraged Ramanujan to come to Cambridge. He accepted and travelled to the UK in 1914.
+
+Ramanujan soon became fam()us (or the papers he published in England, IlQl11e of them coauthored with Hardy.
+
+
 
 
