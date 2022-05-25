@@ -1,5 +1,8 @@
 >  Notes about the theory of mathematics.
 
+> All mathematicians were very young when they were born.   
+>    － **Ian Steward, David Tall**: _The Fundations of Mathematics_. 
+
 # What is mathematics?
 
 Mathematics, as the subject we are concerned here, is the study of Emergency.
