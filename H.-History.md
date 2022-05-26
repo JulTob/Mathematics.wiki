@@ -17,7 +17,7 @@ The Babylonians were able to represent arbitrarily large numbers or fractions wi
 
 𒐕 𒀸 𒐑𒐄𒐞𒐂𒐥
 
-They later developed works on astronomy too.
+They later developed works on astronomy too. They could predict eclipses and some other astronomical events.
 
 # Euclides
 
