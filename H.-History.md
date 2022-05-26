@@ -9,7 +9,7 @@
 
 The Babylonian civilization flourished in the crescent valley of the Tigris and Euphrates rivers. This civilization lasted from 2000Bc to 300 BC.
 
-Various cuneiform tablets containing mathematical texts have been discovered. Including tables of multiplications, divisions, squares, cubes, and square roots.
+Various cuneiform tablets containing mathematical texts have been discovered. Including tables of multiplications, divisions, squares, cubes, square roots, Pythagorean triples...
 
 The base 60 (sexagesimal, still in common use for time measures) was common.
 
