@@ -6,9 +6,18 @@
 🫱🏼 The early societies would typically have employed their fingers for counting, and as humans have five fingers on each hand and five toes on each foot then the obvious bases would have been 5, 10 and 20. Traces of the earlier use of the base 20 system are still apparent in modern languages such as English and French. This includes phrases such as ‘three score’ in English and ‘quatre vingt’ in French.
 
 # Babylonians
-The base 60 was common in computation in 1500 B.C. One example of the use of base 60 today is the subdivision of hours into 60 min, and the subdivision of minutes into 60 s. The base 60 system (i.e. the sexagesimal system) is inherited from the Babylonians
 
-The Babylonians were able to represent arbitrarily large numbers or fractions with just two symbols.
+The Babylonian civilization flourished in the crescent valley of the Tigris and Euphrates rivers. This civilization lasted from 2000Bc to 300 BC.
+
+Various cuneiform tablets containing mathematical texts have been discovered. Including tables of multiplications, divisions, squares, cubes, and square roots.
+
+The base 60 (sexagesimal, still in common use for time measures) was common.
+
+The Babylonians were able to represent arbitrarily large numbers or fractions with just one marking.𒐕
+
+𒐕 𒀸 𒐑𒐄𒐞𒐂𒐥
+
+They later developed works on astronomy too.
 
 # Euclides
 
