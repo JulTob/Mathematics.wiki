@@ -46,6 +46,8 @@ expressed in numerical ratios of small whole numbers.
 
 📜 Pythagoras' obsession with formality conducted him to develop the first mathematical proof: **The Pythagorean Theorem.**
 
+🔳 It is believed that the first person to prove the existence of irrational numbers was a member of the Sect. Specifically, he built a proof for the square root of 2 not to be rational. He disappeared after going for a walk with other sect members.
+
 # Euclides
 
 🏺 Provided a systematic foundation for geometry. 
