@@ -19,6 +19,11 @@
 
 🌙 They later developed works on astronomy too. They could predict eclipses and some other astronomical events. They associated some bodies with de divine and mapped the zodiac and other night sky areas with mystical undertones. The priests were called Magi, where the word Magic comes from.
 
+# Egipcian
+𓀬 They used symbols for powers of tens as quantity, and repetition for additional units.
+
+𓆾𓍦𓎊𓐀
+
 # Euclides
 
 🏺 Provided a systematic foundation for geometry. 
