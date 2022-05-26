@@ -7,20 +7,20 @@
 
 # Babylonians
 
-The Babylonian civilization flourished in the crescent valley of the Tigris and Euphrates rivers. This civilization lasted from 2000Bc to 300 BC.
+🌾 The Babylonian civilization flourished in the crescent valley of the Tigris and Euphrates rivers. This civilization lasted from 2000Bc to 300 BC.
 
-Various cuneiform tablets containing mathematical texts have been discovered. Including tables of multiplications, divisions, squares, cubes, square roots, Pythagorean triples...
+𒀱 Various cuneiform tablets containing mathematical texts have been discovered. Including tables of multiplications, divisions, squares, cubes, square roots, Pythagorean triples...
 
-The base 60 (sexagesimal, still in common use for time measures) was common.
+🕰 The base 60 (sexagesimal, still in common use for time measures) was common.
 
-The Babylonians were able to represent arbitrarily large numbers or fractions with just one marking.𒐕
+🧙🏼‍♂️ The Babylonians were able to represent arbitrarily large numbers or fractions with just one marking.𒐕
 
 𒐕 𒀸 𒐑𒐄𒐞𒐂𒐥
 
-They later developed works on astronomy too. They could predict eclipses and some other astronomical events. They associated some bodies with de divine and mapped the zodiac and other night sky areas with mystical undertones. The priests were called Magi, where the word Magic comes from.
+🌙 They later developed works on astronomy too. They could predict eclipses and some other astronomical events. They associated some bodies with de divine and mapped the zodiac and other night sky areas with mystical undertones. The priests were called Magi, where the word Magic comes from.
 
 # Euclides
 
-Provided a systematic foundation for geometry. 
+🏺 Provided a systematic foundation for geometry. 
 
-His work is known as ‘The Elements’, and consists of 13 books. The early books are concerned with the construction of geometric figures, number theory and solid geometry.
+📐 His work is known as ‘The Elements’ and consists of 13 books. The early books are concerned with the construction of geometric figures, number theory and solid geometry.
