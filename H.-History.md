@@ -13,16 +13,26 @@
 
 🕰 The base 60 (sexagesimal, still in common use for time measures) was common.
 
-🧙🏼‍♂️ The Babylonians were able to represent arbitrarily large numbers or fractions with just one marking.𒐕
+🧙🏼‍♂️ The Babylonians were able to represent arbitrarily large numbers or fractions with just one marking.`𒐕`
 
-𒐕 𒀸 𒐑𒐄𒐞𒐂𒐥
+> 𒐕 𒀸 𒐑𒐄𒐞𒐂𒐥
 
 🌙 They later developed works on astronomy too. They could predict eclipses and some other astronomical events. They associated some bodies with de divine and mapped the zodiac and other night sky areas with mystical undertones. The priests were called Magi, where the word Magic comes from.
 
 # Egipcian
 𓀬 They used symbols for powers of tens as quantity, and repetition for additional units.
 
-𓆾𓍦𓎊𓐀
+> 𓆐𓆐𓂮𓆾𓍦𓎊𓐀
+
+𓀙𓀗 The Egyptians were familiar with geometry, arithmetic and elementary algebra. They had techniques to find solutions to problems with one or two unknowns.
+
+𓁟 They also represented fractions 
+
+> 𓂋𓎌   
+>  𓍣 𓏿   
+> 1/276   
+
+
 
 # Euclides
 
