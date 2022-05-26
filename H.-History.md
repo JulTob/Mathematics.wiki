@@ -32,7 +32,19 @@
 >  𓍣 𓏿   
 > 1/276   
 
+# The Greeks 
+🏛 The Greeks made major contributions to western civilization including mathematics, logic, astronomy, philosophy, politics, drama and architecture. 
 
+# Pythagoras
+🧔🏽‍♂️ Pythagoras was a philosopher and mathematician 
+who had spent time in Egypt becoming familiar with Egyptian mathematics. ç
+
+🛐 He lived on the island of Samos, and formed a secret society known as the
+Pythagoreans. They included men and women and believed in the transmigration of
+souls, and that number was the essence of all things. They discovered the mathematics for harmony in music with the relationship between musical notes being
+expressed in numerical ratios of small whole numbers.
+
+📜 Pythagoras' obsession with formality conducted him to develop the first mathematical proof: **The Pythagorean Theorem.**
 
 # Euclides
 
