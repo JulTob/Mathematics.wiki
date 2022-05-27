@@ -59,3 +59,15 @@ Ejemplo
 
 ```
 
+
+# Greater Common Divisor
+## Euler Algorithm
+```Ada
+function GCD(a,b) is
+   begin
+   if b=0 return a;
+   else return GCD(b, a mod b);
+   end; 
+
+```
+
