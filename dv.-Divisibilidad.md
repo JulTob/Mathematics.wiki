@@ -65,10 +65,10 @@ Ejemplo
 # Greater Common Divisor
 ## Euler Algorithm
 ```Ada
-function GCD(a,b) is
+function GCD(𝑎,𝑏) is
    begin
-   if b=0 return a;
-   else return GCD(b, a mod b);
+   if 𝑏=𝟶 return 𝑎;
+   else return GCD(𝑏, 𝑎 mod 𝑏);
    end; 
 
 ```
