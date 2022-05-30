@@ -1,3 +1,7 @@
+
+
+
+
 # Vectores
 
 A⃗ = {aᵢ ∈ A} : 𝕂ₙ
@@ -130,4 +134,39 @@ A⃗×B⃗=-B⃗×A⃗
 ```Python
 = area(base) • altura
 = |A⃗×B⃗|(A⃗•𝒏⃗᷍)
+```
+
+
+# Vectors
+
+### What is a vector?
+
+* Arrow (?)
+
+* Magnitude
+* Direction
+
+### **Magnitude**    
+Measured   
+📏📐🔭    
+The way we measure a vector is context-dependent.    
+
+
+### Direction 
+2D
+2 numbers
+
+```Processing
+float x;
+float y;
+[…]
+x = x + xspeed;
+y = y + yspeed;
+
+```
+Is the same as
+```Processing
+PVector position;
+…
+position= position + speed
 ```
