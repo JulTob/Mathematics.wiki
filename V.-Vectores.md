@@ -72,6 +72,14 @@ Det(A⃗, B⃗, 𝐶⃗) =
 ```
 
 # Cross Product
+
+<img 
+src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Cross_product_vector.svg/1200px-Cross_product_vector.svg.png" 
+alt="The cross product with respect to a right-handed coordinate system" 
+ width="188" 
+height="120" 
+align="right">
+
 Cross product is a binary operation on two vectors in three-
 dimensional space. It results in a vector that is perpendicular to
 both vectors. The Vector product of two vectors, a and b, is
@@ -79,12 +87,7 @@ denoted by a × b. Its resultant vector is perpendicular to a and b.
 Vector products are also called cross products. Cross product of
 two vectors will give the resultant a vector and calculated using
 the Right-hand Rule.
-<img 
-src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Cross_product_vector.svg/1200px-Cross_product_vector.svg.png" 
-alt="The cross product with respect to a right-handed coordinate system" 
- width="188" 
-height="120" 
-align="right">
+
 
 
 ```Python
