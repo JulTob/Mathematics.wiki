@@ -72,4 +72,9 @@ expressed in numerical ratios of small whole numbers.
 
 
 
+# MEDIEVAL MATHEMATICIANS
+
+During the Middle Ages, arithmetic was taught in European universities as one of the seven liberal arts, alongside grammar, logic, rhetoric, geometry, music, and astronomy
+
+
 
