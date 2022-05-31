@@ -1,4 +1,21 @@
+# Vectors 
 
+## Arrow Arithmetics
+
+Vector:
+- Magnitude
+- Direction
+- Sense
+
+Example
+Signed numbers
+
+```Ada
+  -3 -2 -1  0  1  2  3
+┄┄─┼──┼──┼──┼──┼──┼──┼┄┄
+   ⇆                 ⇆
+
+```
 
 
 
