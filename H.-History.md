@@ -1,5 +1,7 @@
 # History
 
+🍎 Counting is the most primitive example of mathematics. And it was clearly something humans discovered about the world, rather than invented. The number of apples in a basket obeys the rules of arithmetic. So, if I add one apple, the number in the basket increases by one. This has always been the case, whether people were aware of the fact or not.
+
 
 🦴 Early societies had a limited vocabulary for counting: 
 ‘one, two, three, many’ is associated with some primitive societies, and indicates primitive computation and scientific ability. 
@@ -64,6 +66,10 @@ expressed in numerical ratios of small whole numbers.
 
 # Euclides
 
-🏺 Provided a systematic foundation for geometry. 
+🏺 Provided a systematic foundation for geometry, in around 300 BC. 
 
-📐 His work is known as ‘The Elements’ and consists of 13 books. The early books are concerned with the construction of geometric figures, number theory and solid geometry.
+📐 His work is known as ‘The Elements’ and consists of 13 books. The early books are concerned with the construction of geometric figures, number theory and solid geometry. He set out the fundamental postulates describing the nature of circles, straight lines, and angles. These were constructed by the rules of logic and inference.
+
+
+
+
