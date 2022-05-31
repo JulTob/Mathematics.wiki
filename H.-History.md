@@ -8,13 +8,17 @@
 
 🥖 Oddly enough, the French (who else) use a completely off base, the base 20.  It is to suppose early gales would count with the toes too. 
 
-This can only be shown how ridicule it is with a joke:
+👨🏻‍🎨 This can only be shown how ridicule it is with a joke:
 > The math teacher asked the french teacher to help with maths for an exam. For a simplification exercise `4*20 + 10`, a student left it blank. The French teacher marked it as correct!
 
 # Lebombo bone
 
-“The Lebombo bone, named after the Lebombo Mountains in Africa where it was discovered by archeologists in the 1970s, is a lower leg bone from a baboon. It’s special because, deliberately cut into its length, are twenty-nine notches, believed to be tally marks. The bone’s owner was keeping count of something—perhaps hunting kills, the members of an enemy war party, or simply the passing of days.
-The bone has been radiocarbon dated to around the year 40,000 BC, making it the world’s oldest mathematical artifact.”
+🦴 The Lebombo bone, named after the Lebombo Mountains in Africa where it was discovered by archaeologists in the 1970s, is a lower leg bone from a baboon. It’s special because, deliberately cut into its length, are twenty-nine notches, believed to be tally marks. 
+
+🦣 The bone has been radiocarbon dated to around the year 40,000 BC, making it the world’s oldest mathematical artefact.
+
+🕵🏻‍♀️ The most plausible reason for these markings is counting the days of a menstrual cycle or moon phases. 
+
 # Babylonians
 
 🌾 The Babylonian civilization flourished in the crescent valley of the Tigris and Euphrates rivers. This civilization lasted from 2000Bc to 300 BC.
