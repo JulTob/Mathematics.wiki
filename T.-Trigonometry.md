@@ -1,3 +1,24 @@
+⊿⊾∠⩗⩘⪦⪧⦛⦜⦝⦞⦟⦠⦡⦢⦣⦦⦧⦨⦩⦪⦫⦬⦭⦮⦯⧡
+
+Point(𝒙,𝒚)
+Makes an angle respect to the origin (𝟎𝑥,𝟎𝑦) such as 𝜃
+```Processing
+𝒓 = √(𝒙-𝟎𝑥)²+(𝒚-𝟎𝑦)²] 
+  = √ 𝑐²+𝑠² ] 
+
+𝑐⦨ 𝜃
+𝑠⦬ 𝜃
+
+𝚜𝚒𝚗𝜃 = 𝑠∕𝒓
+𝚌𝚘𝚜𝜃 = 𝑐∕𝒓
+𝚝𝚊𝚗𝜃 = 𝑠∕𝑐
+𝚌𝚘𝚝𝜃 = 𝑐∕𝑠
+𝚌𝚜𝚌𝜃 = 𝒓∕𝑠
+𝚜𝚎𝚌𝜃 = 𝒓∕𝑐
+```
+
+
+
 <img 
 src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Sine.svg/1180px-Sine.svg.png" 
 alt="Sin" 
