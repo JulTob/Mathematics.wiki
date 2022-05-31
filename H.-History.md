@@ -1,10 +1,20 @@
 # History
 
+
 🦴 Early societies had a limited vocabulary for counting: 
 ‘one, two, three, many’ is associated with some primitive societies, and indicates primitive computation and scientific ability. 
 
-🫱🏼 The early societies would typically have employed their fingers for counting, and as humans have five fingers on each hand and five toes on each foot then the obvious bases would have been 5, 10 and 20. Traces of the earlier use of the base 20 system are still apparent in modern languages such as English and French. This includes phrases such as ‘three score’ in English and ‘quatre vingt’ in French.
+🫱🏼 The early societies would typically have employed their fingers for counting. As such, societies that counted fingers have a 5 "influence". Others counted the phalanxes in the fingers (the lines in the fingers) have a tendency for 12. It is remarkable that no society is known to count also fingertips, which could have been a 16 base (so related to binary.
 
+🥖 Oddly enough, the French (who else) use a completely off base, the base 20.  It is to suppose early gales would count with the toes too. 
+
+This can only be shown how ridicule it is with a joke:
+> The math teacher asked the french teacher to help with maths for an exam. For a simplification exercise `4*20 + 10`, a student left it blank. The French teacher marked it as correct!
+
+# Lebombo bone
+
+“The Lebombo bone, named after the Lebombo Mountains in Africa where it was discovered by archeologists in the 1970s, is a lower leg bone from a baboon. It’s special because, deliberately cut into its length, are twenty-nine notches, believed to be tally marks. The bone’s owner was keeping count of something—perhaps hunting kills, the members of an enemy war party, or simply the passing of days.
+The bone has been radiocarbon dated to around the year 40,000 BC, making it the world’s oldest mathematical artifact.”
 # Babylonians
 
 🌾 The Babylonian civilization flourished in the crescent valley of the Tigris and Euphrates rivers. This civilization lasted from 2000Bc to 300 BC.
