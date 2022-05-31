@@ -2,7 +2,9 @@
 
 Point(𝒙,𝒚)
 Makes an angle respect to the origin (𝟎𝑥,𝟎𝑦) such as 𝜃
-```Processing
+
+
+```json
 𝒓 = √(𝒙-𝟎𝑥)²+(𝒚-𝟎𝑦)²] 
   = √ 𝑐²+𝑠² ] 
 
