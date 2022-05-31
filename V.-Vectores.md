@@ -1,4 +1,5 @@
 # Vectors 
+> To the vector belongs the spoils 
 
 ## Arrow Arithmetics
 
