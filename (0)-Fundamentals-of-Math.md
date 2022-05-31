@@ -9,6 +9,8 @@ Mathematics, as the subject we are concerned here, is the study of Emergency.
 
 This is the study of the attributes and objects that emerge from the presence of elements forming certain structures.
 
+> In linguistic terms: The _verbs_ that arise from the interactions **nouns**.
+
 One could argue that this encompasses absolutely everything.
 
 Mathematics is itself a structure, and as such is an object of the study of mathematics.
