@@ -91,7 +91,8 @@ expressed in numerical ratios of small whole numbers.
 # Fibonacci
 *Leonardo da Pisa* (aka Fibonacci), an Italian mathematician, traveller, and tradesman, discovered that the potential of algebraic computations using the Hindu (Arabic) notation for numbers far exceeded the capacities of the Roman numeral system that was standard in Europe at that time.
 
-
+# Descartes
+Descartes was the discovery of relationships between geometric measurements and algebraic methods, now referred to as analytic geometry.
 
 # Pascal
 ⚙️ In 1642, a French mathematician **Blaise Pascal** (1623–1662) invented the first mechanical adding machine. 
