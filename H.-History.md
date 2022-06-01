@@ -71,10 +71,14 @@ expressed in numerical ratios of small whole numbers.
 📐 His work is known as ‘The Elements’ and consists of 13 books. The early books are concerned with the construction of geometric figures, number theory and solid geometry. He set out the fundamental postulates describing the nature of circles, straight lines, and angles. These were constructed by the rules of logic and inference.
 
 
+# CLassical China
+🧮 The earliest known example of what we today recognize as the hand-held abacus was invented in China approximately 5,000 years ago. Consisting of wood and moveable beads, this counting tool assisted its human operator by keeping a running total of items added.
 
-# MEDIEVAL MATHEMATICIANS
+
+# Medieval Europe
 
 During the Middle Ages, arithmetic was taught in European universities as one of the seven liberal arts, alongside grammar, logic, rhetoric, geometry, music, and astronomy
+
 
 
 
