@@ -88,7 +88,10 @@ expressed in numerical ratios of small whole numbers.
 
 ؎ _`Kitab al-Jabr w’al- Muqabala`_, was the first book on Algebra. The word algebra is derived from the term al-jabr, which can be taken to mean “reunion of broken parts,” “reduction,” “connection,” or “completion.” The rest of the title loosely translates to “to set equal to” or “to balance.” 𓍝
 
-۝
+# Fibonacci
+*Leonardo da Pisa* (aka Fibonacci), an Italian mathematician, traveller, and tradesman, discovered that the potential of algebraic computations using the Hindu (Arabic) notation for numbers far exceeded the capacities of the Roman numeral system that was standard in Europe at that time.
+
+
 
 # Pascal
 ⚙️ In 1642, a French mathematician **Blaise Pascal** (1623–1662) invented the first mechanical adding machine. 
