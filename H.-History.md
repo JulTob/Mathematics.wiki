@@ -86,6 +86,9 @@ expressed in numerical ratios of small whole numbers.
 
 🌒  Khawarizmi developed the basis for modern arithmetical notation, based on the Hindu numerals. He was the first to spread the decimal number system, now commonly referred to as Arabic numerals. He also introduced the idea of zero to Arabs and Europeans.
 
+؎ _`Kitab al-Jabr w’al- Muqabala`_, was the first book on Algebra. The word algebra is derived from the term al-jabr, which can be taken to mean “reunion of broken parts,” “reduction,” “connection,” or “completion.” The rest of the title loosely translates to “to set equal to” or “to balance.” 𓍝
+
+۝
 
 # Pascal
 ⚙️ In 1642, a French mathematician **Blaise Pascal** (1623–1662) invented the first mechanical adding machine. 
