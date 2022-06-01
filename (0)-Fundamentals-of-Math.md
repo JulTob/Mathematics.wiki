@@ -3,6 +3,10 @@
 > All mathematicians were very young when they were born.   
 >    － **Ian Steward, David Tall**: _The Fundations of Mathematics_. 
 
+> Many have thought that one could, or that one indeed must, teach all mathematics deductively throughout, by starting with a definite number of axioms and deducing everything from these by means of logic. This method, which some seek to maintain on the authority of Euclid, certainly does not correspond to the historical development of mathematics. In fact, mathematics has grown like a tree, which does not start from its tini- est roots and grow merely upward, but rather sends its roots deeper and deeper at the same time and rate that its branches and leaves are spread- ing upwards. Just so—if we may drop the figure of speech—mathematics began its development from a certain standpoint corresponding to normal human understanding and has progressed, from that point, according to the demands of science itself and of the then prevailing interests, now in one direction toward new knowledge, now in the other through the study of fundamental principles.
+> > Felix Klein
+
+
 # What is mathematics?
 
 Mathematics, as the subject we are concerned here, is the study of Emergency.
