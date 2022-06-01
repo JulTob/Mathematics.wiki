@@ -84,3 +84,5 @@ During the Middle Ages, arithmetic was taught in European universities as one of
 # Pascal
 In 1642, a French mathematician **Blaise Pascal** (1623–1662) invented the first mechanical adding machine. 
 
+
+# Computer Era
