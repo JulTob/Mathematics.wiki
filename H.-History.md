@@ -77,14 +77,15 @@ expressed in numerical ratios of small whole numbers.
 
 # Medieval Europe
 
-During the Middle Ages, arithmetic was taught in European universities as one of the seven liberal arts, alongside grammar, logic, rhetoric, geometry, music, and astronomy
+🗡 During the Middle Ages, arithmetic was taught in European universities as one of the seven liberal arts, alongside grammar, logic, rhetoric, geometry, music, and astronomy
 
 # Al-Khwarizmi, father of Algebra
 👳🏽‍♂️ _**Abu Abdullah Muhammad ibn Musa al-Khwarizmi**_ contributed greatly to the language and concepts of algebra. Around A.D. 820. 
 
 🌘 In addition to his resounding developments in various fields of mathematics, he also contributed greatly to astronomy, geography, the inner workings of clocks, and the degree measurements of angles. 
 
-🌒 Khawarizmi’s writings on arithmetic and algebra have had resounding effects on the fundamental ideas of modern mathematics.
+🌒  Khawarizmi developed the basis for modern arithmetical notation, based on the Hindu numerals. He was the first to spread the decimal number system, now commonly referred to as Arabic numerals. He also introduced the idea of zero to Arabs and Europeans.
+
 
 # Pascal
 ⚙️ In 1642, a French mathematician **Blaise Pascal** (1623–1662) invented the first mechanical adding machine. 
