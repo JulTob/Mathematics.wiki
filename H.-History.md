@@ -18,7 +18,7 @@ New applications got discovered, such as astronomy, navigation, engineering, boo
 
 Approximately 500 BCE the first pure mathematician began to appear in Greece, India, and China.
 
-# History
+
 
 🍎 Counting is the most primitive example of mathematics. And it was clearly something humans discovered about the world, rather than invented. The number of apples in a basket obeys the rules of arithmetic. So, if I add one apple, the number in the basket increases by one. This has always been the case, whether people were aware of the fact or not.
 
