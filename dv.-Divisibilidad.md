@@ -73,3 +73,49 @@ function GCD(𝑎,𝑏) is
 
 ```
 
+
+
+
+
+
+
+
+
+# Divisivilidad de números
+
+
+## de 2
+```Ada
+n is divisible(2)
+   if n mod 10 is divisible(2)
+   -- Last digit is 2,4,6,8,0
+```
+
+
+## de 3
+```Ada
+n is divisible(3)
+   if sum_of_digits(n) is divisible(3)
+   -- Digits sums to 3,6,9
+``` 
+
+## de 5
+```Ada
+n is divisible(5)
+   if n mod 10 is divisible(5)
+   -- Last digit is 5,0
+``` 
+
+## de 9
+```Ada
+n is divisible(9)
+   if sum_of_digits(n) is divisible(9)
+   -- Digits sums to 9
+``` 
+
+## de 10
+```Ada
+n is divisible(10)
+   if n mod 10 is 0
+   -- Last digit is 0
+``` 
