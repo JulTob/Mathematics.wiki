@@ -1,5 +1,9 @@
 # Mathematics
 
+>  _"There’s no royal road to mathematics."_   
+>  Euclides to the pharao Ptolemy I of Egypt
+
+
 The study of emergent properties, such as patterns and relationships.
 
 Mathematics answers questions with **definite** answers 
