@@ -1,7 +1,8 @@
 # Mathematics
 
+
 >  _"There’s no royal road to mathematics."_   
->  Euclides to the pharao Ptolemy I of Egypt
+>  - Euclides to the pharao Ptolemy I of Egypt
 
 
 The study of emergent properties, such as patterns and relationships.
@@ -39,9 +40,10 @@ It also helps to discover the behaviour of equations.
 Studies Shape, size, position, figures...
 
 > ## Trigonometry
-> * The specific field concerned to triangles.
+> * The specific field concerned with triangles.
 
 It has evolved onto 
+
 ## Topology
 > The study of spaces.
 
@@ -83,9 +85,7 @@ Mathematics exists before its applications. It’s essential.
 
 
 
+Estos son apuntes tomados durante estudios en STEM. E
 
-
-# Breve introducción aclaratoria:
-Estos son apuntes tomados durante estudios en STEM. Está escrito de forma amena y clara, rehuyendo tecnicismos y redundancias. Algunos ejemplos, siguiendo la linea de Lewis Carroll, son algo chocantes, es para llamar la atención sobre ellos y destacar el significado práctico de las Matemáticas. Ante la opción de poner un ejemplo propio siempre apuesto por el más simple, de estos se puede extrapolar, ya se encargaran los profesores de complicarnos la vida. Está escrito de la manera más clara posible, buscando el concepto base, no los casos más complejos que demuestran varias cosas a la vez. Va paso a paso, pero resumiendo las partes menos útiles. 
 
 El escritor es Julio Toboso García, son apuntes personales, pero transferibles. Los puedes dejar y pasar a quien quieras, pero no intentes llevarte el mérito, que me he tragado el tostón más matemático del mundo, y ya que estoy aprovecho y ayudo.
