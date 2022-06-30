@@ -18,7 +18,7 @@ Interés = 𝙿rincipal × TasaDeInterés × Tiempo
 ```
 
 El **Balance** es la cantidad total a devolver.
-```Python
+```Ruby
 B = 𝙿+𝙸
   = 𝙿(𝟷＋𝚁×𝚝)
 ```
