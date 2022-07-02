@@ -1,4 +1,7 @@
-A los matemáticos les gusta mucho demostrar cosas, eso todos lo sabemos. Si no puedes demostrar una igualdad, demuestras una desigualdad, y te quedas tan ancho. Pues bien, el método científico determinan que si analizas el comportamiento de una función, o sucesión, o fórmula algebraica, etc, puedes predecir su comportamiento generalizando lo que ya sabes y extrapolando. (Nota práctica, no es un método lógico, se deberían comprobar todos los casos.)
+A los matemáticos les gusta mucho demostrar cosas, eso todos lo sabemos. Si no puedes demostrar una igualdad, demuestras una desigualdad, y te quedas tan ancho. 
+
+Pues bien, el método científico determinan que si analizas el comportamiento de una función, o sucesión, o fórmula algebraica, etc, puedes predecir su comportamiento generalizando lo que ya sabes y extrapolando. 
+
 Por ejemplo 1<2; 2<3; 3<4; Por tanto:
 n<n+1
 
@@ -14,4 +17,5 @@ Es aplicable a cualquier conjunto de enteros.
 
 
 Esto traducido dice que si demuestras en el CONJUNTO S que n1 es verdadero, por inducción de dominó, todos los n mayores a n1 son verdaderos. También que si demuestras el caso siguiente a un caso mayor a n1, denominado k, entonces demuestras que el sistema se comporta de manera uniforme. Es decir, si tiras el primero, se caen todos los siguientes, pero si solo ves que se caen dos piezas de la mitad también puedes inducir que el sistema entero se está cayendo.
-Para determinar que número utilizar como n1 utilizamos un simple principio.
+
+
