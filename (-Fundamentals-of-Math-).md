@@ -31,8 +31,11 @@
 
 🔭 To be is a verb, therefore. 
 
-⚔️ Things are, in essence, interactions.
+⚔️ Things are, in essence, interactions. 
 
+🧩 The essence of constructing new elements is the ordination (and therefore the systemic emergence) from elements. These elements are axioms for a new level of reality, but conclusions from their own birthing plane.
+
+![When you put the lego pieces back, where does the house go?](https://imgs.xkcd.com/comics/lego.png)
 
 
 🗝 Formal structures are the object of study in mathematics, these can have natural interpretations, or rather: Natural phenomena will (always) map to a certain mathematical object (known or unknown).
