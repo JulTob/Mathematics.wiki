@@ -54,4 +54,11 @@
 🦶🏻 The core of maths is operations. Steps.
 
 
+# Math: invented or discovered?
+
+_Axioms_ are choices.   
+We choose the axioms. We invent **systems**.   
+
+_Arithmetics_ reveal inferences. They are discovered.
+
 
