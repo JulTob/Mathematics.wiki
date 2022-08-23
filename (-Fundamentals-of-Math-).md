@@ -33,7 +33,7 @@
 
 ⚔️ Things are, in essence, interactions. 
 
-🧩 The essence of constructing new elements is the ordination (and therefore the systemic emergence) from elements. These elements are axioms for a new level of reality, but conclusions from their own birthing plane.
+🧩 The essence of constructing new elements is the arrangement (and therefore the systemic emergence) from previous elements. These elements are axioms for a new level of reality, but conclusions from their own birthing plane.
 
 ![When you put the lego pieces back, where does the house go?](https://imgs.xkcd.com/comics/lego.png)
 
