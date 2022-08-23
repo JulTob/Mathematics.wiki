@@ -35,7 +35,7 @@
 
 👤 The essence of the self is interaction
 
-🧩 The essence of constructing new elements is the arrangement (and therefore the systemic emergence) from previous elements. These elements are axioms for a new level of reality, but conclusions from their own birthing plane.
+🧩 The essence of constructing new elements is the arrangement (and therefore the systemic emergence) from previous elements. These elements are axioms for a new level of reality, but also conclusions from their own birthing plane.
 
 ![When you put the lego pieces back, where does the house go?](https://imgs.xkcd.com/comics/lego.png)
 
@@ -44,8 +44,14 @@
 
 🪩 The obvious example is that an element from a complete ordered field can correspond to a point in a line or symbolically as an infinite string of decimal digits.
 
-🏷 This is: a number can be a point, but is not just a point, or can be a symbol, but is not the symbol we use for representation.
+🏷 This is: a number can be a point, but is not just a point, or can be a symbol, but is not the symbol we use for representation, or can be an operation. A number can be the result of counting, even counting nothingnesses. 
 
+☝🏻 Numbers are operations:    
+✌🏻 The act of counting   
+🤟🏻 The cardinality of the set as counted   
+🖐🏻 Numbers are produced by verbs, functions.
+
+🦶🏻 The core of maths is operations. Steps.
 
 
 
