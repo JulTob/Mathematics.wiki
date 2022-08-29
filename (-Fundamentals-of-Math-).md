@@ -61,4 +61,14 @@ We choose the axioms. We invent **systems**.
 
 _Arithmetics_ reveal inferences. They are discovered.
 
+# Paradigms
+
+A mathematical theory is the collection of all the facts you can prove from a given set of starting assumptions.
+
+If you can argue from those axioms to reach a conclusion that wasn’t explicit in them already, that conclusion is called a theorem.
+
+The argument used to reach that conclusion is the **proof**. Inspecting the proof allows anyone to verify that, if the axioms are true, your theorem must be too.
+
+Much modern maths works by adopting a set of axioms and seeing what theorems can be proved from them – or sometimes inventing new axioms.
+Assume the axioms to prove the theorems.
 
