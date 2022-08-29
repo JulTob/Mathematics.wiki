@@ -1,6 +1,11 @@
-A los matemáticos les gusta mucho demostrar cosas, eso todos lo sabemos. Si no puedes demostrar una igualdad, demuestras una desigualdad, y te quedas tan ancho. 
+```Ada
+Prove: Nº
 
-Pues bien, el método científico determinan que si analizas el comportamiento de una función, o sucesión, o fórmula algebraica, etc, puedes predecir su comportamiento generalizando lo que ya sabes y extrapolando. 
+Prove: Nⁿ ->   Nⁿ⁺⁺
+```
+
+
+El método científico determinan que si analizas el comportamiento de una función, o sucesión, o fórmula algebraica, etc, puedes predecir su comportamiento generalizando lo que ya sabes y extrapolando. 
 
 Por ejemplo 1<2; 2<3; 3<4; Por tanto:
 n<n+1
