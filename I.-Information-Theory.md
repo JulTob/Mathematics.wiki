@@ -6,6 +6,14 @@ Computers process information,
 but what is information?
 
 Information is related to questions. Represents answers to those questions.
+```mermaid
+graph TD;
+    ?-->Yes;
+    ?-->No;
+    Yes-->I;
+    No-->O;
+```
+
 
 # Shannon's Information
 Reduction of uncertainty obtained by receiving a message.
