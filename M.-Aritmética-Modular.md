@@ -61,7 +61,7 @@ a≡ b mod p ⟺ ∃𝑘∈ ℤ, a-b = 𝑘p
 ```
 
 
-Tma de congruencia
+# Tma de congruencia
 ```Ada
 
 in modulo n:
