@@ -59,3 +59,22 @@ a≡ b mod p ⟺ ∃𝑘∈ ℤ, a-b = 𝑘p
 
 ℤ/p= {0,1,2,…,(p-1)}
 ```
+
+
+Tma de congruencia
+```Ada
+
+in modulo n:
+a is congruent to r
+⟺
+n∣(a-r)
+⟺
+a ≡ r 	mod n
+r̅={r, r±n, r±n²…}
+
+a͞+͞b = a̅ + b̅
+
+
+
+
+```
