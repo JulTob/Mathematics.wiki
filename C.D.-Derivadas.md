@@ -112,6 +112,11 @@ d(c) = 0
 
 d(xⁿ) = n•xⁿ⁻¹
 
+d(ln(x)) = 1:x 
+
+d(sin(x)) =   cos(x)
+d(cos(x)) = - sin(x)
+
 d(c• f(x) ) = c d(f(x))
 
 d(f(x)ⁿ) = n•f(x)ⁿ⁻¹ d(f(x))
