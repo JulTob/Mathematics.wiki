@@ -5,7 +5,24 @@ Esta es la segunda rama más importante del cálculo, y se basa en la idea de de
 ¿Pero que puñetas tiene esto que ver con las integrales? ¿El área con la tangente? Es complicado… Poco a poco.
 Otra de las utilidades de la derivada fue el cálculo de velocidades, que desarrolló newton, o el estudio de la variación
 
-# Definición 
+# Primera Derivada
+La primera derivada de `ƒ(x)` se considera como `la razón de cambio`, `gradiente`, o `inclinación`, o la razón de cambio de `y` cuando cambiamos `x`.
+```Ada
+Leibniz Notation
+
+ 𝖽 ƒ(x)
+＿＿＿＿＿    
+ 𝖽ｘ
+
+ 𝖽 ƒ(x) ∶ 𝖽ｘ
+
+
+Newton Notation
+ẏ  
+
+```
+
+## Definición 
 ```Matlab
  𝖽 ƒ(x)
 ＿＿＿＿＿
