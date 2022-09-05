@@ -5,13 +5,13 @@
 >  - 𓁞 Euclides to the pharao Ptolemy I of Egypt 𓁛
 
 
-The study of emergent properties, such as patterns and relationships.
+🦋 _The study of emergent properties, such as patterns and relationships._
 
-Mathematics answers questions with **definite** answers 
+🌪 Mathematics answers questions with **definite** answers.
 
-We don’t decide if it’s true, we decide to ask the question.
+🔭 We don’t decide if it’s true, we decide to ask the question.
 
-Axioms are built, and the rest is discovered.
+🔩 Axioms are built, and the rest is discovered.
 
 
 
@@ -20,9 +20,9 @@ Axioms are built, and the rest is discovered.
 
 > Arithmetics, from the greek `Arithmos` (_number_), is the study of numbers. 
 
-It was, probably, the first field to appear in mathematics. It relates to numbers, their meaning, properties, and operations that can be applied to numbers: Addition, subtraction, multiplication, division...
+🐏 It was, probably, the first field to appear in mathematics. It relates to numbers, their meaning, properties, and operations that can be applied to numbers: Addition, subtraction, multiplication, division...
 
-Some numbers, such as π or ℯ, have caused a lot of obsessions. People have died over these numbers.
+💫 Some numbers, such as π or ℯ, have caused a lot of obsessions. People have died over these numbers.
 
 
 
@@ -30,32 +30,34 @@ Some numbers, such as π or ℯ, have caused a lot of obsessions. People have di
 
 > The study of structure. How mathematical models are organised. From the Arabic `Al-Jabr` (_"reallocation"_)
 
-It uses symbols to represent values, that may be variable. It explores the rules of mathematics.
+🪬 It uses symbols to represent values, that may be variable. 
 
-It also helps to discover the behaviour of equations.
+👁 It explores the rules of mathematics.
+
+🎯 It also helps to discover the behaviour of equations.
 
 # 📏 Geometry
  > Concerns with Space and relationships of objects in spaces. 
 
-Studies Shape, size, position, figures...
+🧩 Studies Shape, size, position, figures...
 
 > ## 📐 Trigonometry
 > * The specific field concerned with triangles.
 
-It has evolved onto 
 
-## ✂️ Topology
+
+# 🍩 Topology
 > The study of spaces.
 
-# 📊 Calculus
-Concerned with change, rates and accumulation. 
 
+# 📊 Calculus
 > Discovered by Gottfried Leibniz and Isaac Newton.
 
-It is strongly related to geometry.
+🎢 Concerned with change, rates and accumulation. 
+
 
 # 🔎 Logic
-The foundation of mathematics. Strongly related to philosophy.
+🏛 The foundation of mathematics. Strongly related to philosophy.
 
 > _In mathematics, the art of asking questions is more valuable than_
 _solving problems._ 
@@ -81,6 +83,6 @@ Science
 Economics
 ```
 
-Mathematics exists before its applications. It’s essential. 
+♻️ Mathematics exists before its applications. It’s essential. 
 
 
