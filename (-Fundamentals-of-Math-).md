@@ -33,7 +33,7 @@
 
 ⚔️ Things are, in essence, interactions. 
 
-👤 The essence of the self is interaction
+👤 The essence of the self is interaction. We are what we do.
 
 🧩 The essence of constructing new elements is the arrangement (and therefore the systemic emergence) from previous elements. These elements are axioms for a new level of reality, but also conclusions from their own birthing plane.
 
