@@ -54,14 +54,14 @@
 🦶🏻 The core of maths is operations. Steps.
 
 
-# Math: invented or discovered?
+# 🏕 Math: invented or discovered?
 
 💠 _Axioms_ are choices.     
 💎 We choose the axioms. We invent **systems**.   
 
 💍 _Arithmetics_ reveal inferences. They are discovered.
 
-# Paradigms
+# 🏘 Paradigms
 
 🪵 A mathematical theory is the collection of all the facts you can prove from a given set of starting assumptions.
 
