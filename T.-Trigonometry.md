@@ -5,10 +5,10 @@ Razones trigonométricas de un ángulo.
 
 ╋╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 ╋╌╌╌╌╌╌╌╌╌╌╌╱│╌╌╌╌╌╌╌
-╋╌╌╌╌╌╌╌╌╌╌╱‿│╌╌╌╌╌╌╌
-╋╌╌╌╌╌╌╌╌╌╱ A│╌╌╌╌╌╌╌
-╋╌╌╌╌╌╌╌╌╱   │╌╌╌╌╌╌╌
-╋╌╌╌╌╌╌╌╱    │╌╌╌╌╌╌╌
+╋╌╌╌╌╌╌╌╌╌╌╱‿│╌╌╌╌╌╌╌    Sen A=a/c  (Cateto opuesto partido por la hipotenusa)
+╋╌╌╌╌╌╌╌╌╌╱ A│╌╌╌╌╌╌╌    Sen A=a/c  (Cateto opuesto partido por la hipotenusa)
+╋╌╌╌╌╌╌╌╌╱   │╌╌╌╌╌╌╌    TanA = a/b (Cateto opuesto partido por cateto contiguo)
+╋╌╌╌╌╌╌╌╱    │╌╌╌╌╌╌╌         = SenA / CosA (Seno partido por coseno)
 ╋      ╱     │╌╌╌╌╌╌╌
 ╋    c╱      │╌╌╌╌╌╌╌
 ╋    ╱       │b  ╌╌╌╌
