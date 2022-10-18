@@ -66,7 +66,15 @@ _solving problems._
 
 # ⚛️ Matemáticas aplicadas
 
+> ⚙️🔭🧬🔬⚗️💻 Mathematics is the engine that runs the industrial civilization
+> the language of science and technology
+> the code of the information  age
+> 
+
 Math is everywhere 
+
+> 🎹 Music is the pleasure the human soul experiences from counting without being aware that it is counting.
+
 
 ```
 Phones
