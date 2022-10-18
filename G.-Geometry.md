@@ -21,4 +21,40 @@ above the two
 endpoints
 
 
+# Triangle
+
+<img 
+src="https://upload.wikimedia.org/wikipedia/commons/4/49/Triangle_with_notations_2.svg" 
+alt="Triangle" 
+align="right">
+
+```Ada
+A: Area
+P: Perimeter
+
+A := base × hight  : 2
+
+P := 𝑎 + 𝑏 + 𝑐
+
+𝚜 = P ∶ 2 
+  = (𝑎 + 𝑏 + 𝑐) ∶ 2
+
+A = √[ 𝚜 · (𝚜-𝑎) · (𝚜-𝑏) · (𝚜-𝑐) ]
+
+𝛼 + 𝛽 + 𝛾 = 180º
+
+```
+
+## Median
+
+<img 
+src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Triangle.Centroid.svg" 
+alt="Triangle Median" 
+align="right">
+
+```Ada
+CN = AN
+
+m = √[ 𝟤𝑎² + 2𝑐² - 𝑏² ] ∶ 2
+```
 
