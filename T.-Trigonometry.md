@@ -1,5 +1,9 @@
 # Trigonometría.
 
+> These “functions” are defined in terms of the sides of a right-angled triangle. We call them O for Opposite a particular angle, A for Adjacent to it, and H for Hypotenuse, the long side. Then sine = O/H, cosine = A/H, and tangent = O/A. An incredible world of relationships comes out of those three simple definitions. Trigonometry was a development of the greatest importance in the progress of mathematics, astronomy and practical arts such as surveying and fortification.
+> The other three functions are easily to be seen to be the reciprocals of the first three. cosec α = H/O = 1/sin α; sec α = H/A = 1/cos α ; cotan α = A/O = 1/tan α.
+
+
 Razones trigonométricas de un ángulo. 
 ```Ada
 
@@ -56,11 +60,14 @@ Las funciones Seno, Coseno, Tangente, Cotangente, Secante y Cosecante son las se
 
 
 
-
+0. Basics
+   - `tan x = sin x : cos x`
+   - `sec a  = √[1 + tan² a ⎤`
+   - `sin x = a / √1+a²⎤`
 
 1. Dominio de definición. _Las funciones seno y coseno están definidas en toda la recta real._
-   - ∥sin x∥≤１ 
-   - ∥cos x∥≤１
+   - `∥sin x∥≤１` 
+   - `∥cos x∥≤１`
 2. Valores especiales: 
    - `cos 0 = sen 𝜋⁄𝟸 =1` 
    - `cos 𝜋 = -𝟷`
@@ -110,13 +117,13 @@ Las funciones Seno, Coseno, Tangente, Cotangente, Secante y Cosecante son las se
 
 # Angles
 
-| Circulo | Grados | Radians | Sin | Cos | Tan |
-|---------|--------|---------|-----|-----|-----|
-| 0    |  0º | 0   |   0 |    1 | 0 |
-| 1/12 | 30º | π/6 | 1/2 | √3/2 | 1/√3 |
-| 1/8  | 45º | π/4 | √2/2 | √2/2 | 1 |
-| 1/6  | 60º | π/3 | √3/2 | 1/2 | √3 |
-| 1/4  | 90º | π/2 | 1 | 0 | ∞ |
+| Circulo | Grados | Radians | Sin  |  Cos | Tan  |
+|---------|--------|---------|------|------|------|
+| 0       |  0º    | 0       |    0 |    1 | 0    |
+| 1/12    | 30º    | π/6     |  1/2 | √3/2 | 1/√3 |
+| 1/8     | 45º    | π/4     | √2/2 | √2/2 | 1    |
+| 1/6     | 60º    | π/3     | √3/2 |  1/2 | √3   |
+| 1/4     | 90º    | π/2     |   1  |    0 | ∞    |
 
 ## Radians
 
