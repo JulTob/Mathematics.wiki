@@ -118,4 +118,44 @@ Descartes was the discovery of relationships between geometric measurements and 
 ⚙️ In 1642, a French mathematician **Blaise Pascal** (1623–1662) invented the first mechanical adding machine. 
 
 
+# History of Logic
+Thales and Pythagoras applied logical arguments to mathematics.
+
+Socrates and Plato applied similar types of reasoning to philosophical questions.
+
+Logic as a discipline was founded by Aristotle and developed by philosophers for centuries.
+* Aristotle invents syllogistic logic in _Organon_, which means _tool_
+* Using geometry as his model, he saw that science consisted of proofs, proofs of syllogisms, syllogisms of statements, and statements of terms.
+* * Categories: terms
+* * Interpretation: statements
+* * Prior Analytics: syllogisms (argument structures that, by their very design, appear to be indisputably valid.)
+* * Posterior Analytics: proofs.
+
+In a syllogism, the premises and conclusions fit together in such a
+way that, once you accept the premises as true, you must accept that the
+conclusion is true as well — regardless of the content of the actual argument
+being made.
+
+* Premises:
+   * All men are mortal.
+   * Socrates is a man.
+* Conclusion:
+   * Socrates is mortal.
+
+
+But, about 150 years ago, mathemati-
+cians found that logic was an indispensable tool for grounding their work as
+it became more and more abstract.
+
+As a basis for understanding logic, philosopher Bertrand Russell set down
+three laws of thought. These laws all have their basis in ideas dating back to
+Aristotle, who founded classical logic more than 2,300 years ago.
+
+
+
+
+
 # Computer Era
+
+
+
