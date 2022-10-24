@@ -1,7 +1,12 @@
-# Richard Feynamn
+# Richard Phillips Feynman
 
+Richard P. Feynman was born in New York City on the 11th May 1918. 
 
-Richard P. Feynman was born in New York City on the 11th May 1918. He studied at the Massachusetts Institute of Technology where he obtained his B.Sc. in 1939 and at Princeton University where he obtained his Ph.D. in 1942. He was Research Assistant at Princeton (1940-1941), Professor of Theoretical Physics at Cornell University (1945-1950), Visiting Professor and thereafter appointed Professor of Theoretical Physics at the California Institute of Technology (1950-1959). At present he is Richard Chace Tolman Professor of Theoretical Physics at the California Institute of Technology.
+He studied at the Massachusetts Institute of Technology where he obtained his B.Sc. in 1939 and at Princeton University where he obtained his Ph.D. in 1942. 
+
+He was Research Assistant at Princeton (1940-1941), Professor of Theoretical Physics at Cornell University (1945-1950), Visiting Professor and thereafter appointed Professor of Theoretical Physics at the California Institute of Technology (1950-1959). 
+
+At present he is Richard Chace Tolman Professor of Theoretical Physics at the California Institute of Technology.
 
 Professor Feynman is a member of the American Physical Society, the American Association for the Advancement of Science; the National Academy of Science; in 1965 he was elected a foreign member of the Royal Society, London (Great Britain).
 
@@ -23,3 +28,36 @@ MLA style: "Richard P. Feynman - Biography". Nobelprize.org. 23 May 2013 http://
 
 
 It doesn't matter how beautiful your theory is, it doesn't matter how smart you are. If it doesn't agree with experiment, it's wrong.
+
+
+Proyecto Manhattan
+Participó en el Proyecto Manhattan, destinado al desarrollo de la bomba atómica. Vio la prueba de la bomba Trinity sin gafas de protección.
+Trabajó en el departamento teórico y de cálculo. Por aburrimiento, abría las cajas fuertes y dejaba notas graciosas.
+Entabló amistad con J. Robert Oppenheimer y discusiones con Bohr.
+
+
+
+Trabajos como profesor del CalTech
+Investigación en Electrodinámica Cuántica, por la que ganó el Nobel. 
+Desarrollo de los Diagramas de Feynman y de la formula de integrales de camino
+Super-fluidez del helio líquido
+Modelo de desintegración débil
+
+Diagramas de Feynman
+Choque entre un electrón y un positrón (como un electrón moviéndose hacia atrás en el tiempo) liberando una partícula, su antipartícula, y un gluón.
+
+
+El universo de un electrón.
+Mencionado en su discurso del Nobel. Propuesto por su Supervisor de Tesis John Wheeler.
+Explicaría que todos los electrones tengan la misma carga y masa, siendo un único electrón que se manifiesta simultaneamente en todo el universo.
+
+
+Ordenador Cuántico
+Un ordenador que aprovecha las propiedades cuánticas de la materia. 
+Más de un estado para cada qubit: 0 y 1 simultáneamente, acumulado según 2n en n qubits, contra el estado único del bit.
+
+Feynman.com Sobre el pensamiento de Feynman y la divulgación de sus ideas.
+Nobelprize.org 
+http://www.zyvex.com/nanotech/feynman.html Charla sobre Nanotecnología de Feynman ‘Hay mucho sitio en el fondo’ (En Inglés)
+http://www.feynmanlectures.info/ Libro con la recopilación de sus clases de física (En Inglés, más de 2 millones de copias vendidas.)
+Bibliografía: Nobelprize.org (Biografía, Trabajos), Wikipedia.com (Ordenador Cuántico, El Universo de Un Electron), Feynman.com (Biografía, Diagramas de Feynman, Trabajos)
