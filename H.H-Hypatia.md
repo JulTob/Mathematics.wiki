@@ -17,4 +17,8 @@ Alexandria was a prestigious center of learning. Hypatia taught mathematics, ast
 # BRUTAL MURDER
 Hypatia’s philosophical beliefs and reputed political influence made her a target of hatred to some factions. This culminated in her murder in AD 415 by a band of Christian zealots, who dragged her into a church, attacked her with oyster shells, and tore her limb from limb.
 
+# A POWERFUL LEGACY
+Hypatia is regarded as a martyr of philosophy and became a powerful feminist symbol. She inspired writers, painters, philosophers, and scientists for millennia.”
+
+
 Her life is loosely adapted in the movie ***AGORA***
