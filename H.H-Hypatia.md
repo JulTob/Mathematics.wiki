@@ -1,8 +1,8 @@
 # Hypatia
 
-Her name in Greek means “supreme. 
-
 _Famed for being the first known female mathematician, Hypatia was a pioneer who was brutally murdered for her beliefs._
+
+Her name in Greek means “supreme."
 
 Hypatia was born around AD 350, in Alexandria, Egypt.
 
