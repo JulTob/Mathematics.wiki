@@ -41,35 +41,52 @@ i+ = i- = 0
 -- Fuente de corriente independiente de la resistencia de carga
 ```
 
+***
 
 
 
+
+
+
+
+
+
+
+
+Plantee las ecuaciones de malla en términos de las corrientes de malla I1, I2 en el siguiente circuito. Especifique el valor de las tensiones en las bobinas en función de las mismas corrientes I1, I2.
+DATOS: Vs= 180 ∟0° (V); M=4H; L1 =5H; L2 =6H; R=10 Ω; C=1mF; 𝜔=20rad/s
+
+```Ada
+              M
+            ◯⇄🧲⇄◯
+┌───────🟪L1───┬──🟦L2────┐
+🔋∿Vs   𝕀₁⟳   🟩R   𝕀₂⟳  🟨C
+└─────────────┴──────────┘
+```
+```Ada
+VL1 = 𝚒·𝜔·L1·𝕀₁ - 𝚒·𝜔·M·𝕀₂
+    = 𝚒·100·𝕀₁ - 𝚒·80·𝕀₂
+VL2 = 𝚒·𝜔·L2·𝕀₂ - 𝚒·𝜔·M·𝕀₁
+    = 𝚒·120·𝕀₂ - 𝚒·80·𝕀₁
+Malla 1:  -Vs + VL1 + VR = 0
+  -Vs + (𝚒·100·𝕀₁ - 𝚒·80·𝕀₂) + (R(𝕀₁ - 𝕀₂)) = 0
+  🟢 180 = (𝚒·100+10)𝕀₁ + (-10 - 𝚒·80)𝕀₂
+Malla 2: -R(𝕀₁-𝕀₂) + VL2 + Vc = 0 
+  -10(𝕀₁-𝕀₂) + (𝚒·120·𝕀₂ - 𝚒·80·𝕀₁) + 𝕀₂·Zc = 0
+  -10𝕀₁ + 10𝕀₂ + 𝚒·120·𝕀₂ - 𝚒·80·𝕀₁ - 50·𝕀₂ = 0
+  🟢 (-10 - 𝚒·80)𝕀₁ + (10+70𝚒)𝕀₂ =0
+
+```
+
+
+
+***
 
 
 
 
 
 # Transitorio
-
-Plantee las ecuaciones de malla en términos de las corrientes de malla I1, I2 en el siguiente circuito. Especifique el valor de las tensiones en las bobinas en función de las mismas corrientes I1, I2.
-DATOS: Vs= 180 ∟0° (V); M=4H; L1 =5H; L2 =6H; R=10 Ω; C=1mF; w=20rad/s
-
-```Ada
-              M
-            ◯⇄🧲⇄◯
-┌───────🟪L1───┬──🟦L2───┐
-🔋∿Vs         🟩R        🟨C
-└─────────────┴──────────┘
-```
-
-
-
-
-
-
-
-
-
 
 El circuito mostrado ha estado durante mucho tiempo con el interruptor en la posición A. En el instante t=0, el interruptor pasa a la posición B. Calcular como evoluciona la tensión en bornes del condensador Vc(t) para t ≥0.
 
@@ -134,6 +151,7 @@ Vc(t) = 6 + -3·e(-200t) [V]
 
 ```
 
+***
 
 
 
@@ -144,13 +162,3 @@ Vc(t) = 6 + -3·e(-200t) [V]
 
 
 
-a) Obtenga la función de transferencia Z(s)=VS(s)/Ii(s), donde VS(s) es la transformada de Laplace de la tensión vS(t) y Ii(s) es la transformada de Laplace de la corriente Ii(t). Esta función representa la impedancia de entrada. Encuentre el valor de L que hace que dicha impedancia no dependa de s (1,5 puntos)
-
-```Ada
-  Ii⟶
-┌──────────┬──🟦L───┐
-🔋∿Vs      🟩R      │ 
-│          │       🟩R
-│          🟧C      │
-└──────────┴────────┘
-```
