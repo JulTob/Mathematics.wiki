@@ -1,25 +1,43 @@
-El circuito siguiente representa una fuente de corriente controlada por tensión. Obtenga el valor de la corriente Io en función de la tensiónV1 y de las resistencias. ¿Depende la corriente del valor de la carga RL? 
+El circuito siguiente representa una fuente de corriente controlada por tensión. Obtenga el valor de la corriente Io en función de la tensión V1 y de las resistencias. ¿Depende la corriente del valor de la carga RL? 
 
 ```
 🔴 V₁
-│
-🟧2R 
-│
-├🟨R───╮
+│  Ⓐ
+🟧2R  
+│  Ⓑ
+├🟨R───╮ Ⓒ
 │⠀⠀⠀⠀⠀│
 └┤╲⠀ ⠀│
  │∓⟩──┼───🟢V₀
 ┌┤╱ ⠀⠀│
 │⠀⠀⠀⠀⠀│
-├🟨R───╯
-│
+├🟨R───╯ Ⓓ
+│Ⓔ
 ├──────┐↴I₀
 🟧2R   🟦 Rʟ
-│      ⏚
-⏚
+│      ⏚Ⓖ
+⏚Ⓕ
 ```
 
+```Ada
+Con realimentación negativa >> ccv
+v+ = v- = Vx
+i+ = i- = 0
 
+① 🟠IⒶⒷ = 🟡IⒷⒸ
+② 🟡IⒹⒺ = 🟠IⒺⒻ + 🔵IⒺⒼ
+③ 🔵IⒺⒼ = I₀ = Vx/RL
+①→④ 🟠(V₁-Vx):2R = 🟡(Vx-V₀):R
+	④ V₁+2·V₀ = 3·Vx
+②→⑤ 🟡(V₀-Vx):R = 🟠Vx:2R + 🔵Vx:RL
+	⑤ V₀ = Vx + (Vx:2) + Vx(R:RL)
+④&⑤→⑥ V₁ + 2·(Vx + (Vx:2) + Vx(R:RL)) = 3·Vx
+	⑥ V₁ = Vx ( 3 - 2 - 1 - (2R:RL) )
+	⑥ V₁ = Vx ( -2R : RL )
+③ 🔵 I₀ = V₁(RL:(-2R)):RL = V₁(1:(-2R)) = - V₁:2R
+-- No depende de RL
+-- Fuente de corriente independiente de la resistencia de carga
+```
 
 
 
