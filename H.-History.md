@@ -94,6 +94,19 @@ expressed in numerical ratios of small whole numbers.
 # Classical China
 🧮 The earliest known example of what we today recognize as the hand-held abacus was invented in China approximately 5,000 years ago. Consisting of wood and moveable beads, this counting tool assisted its human operator by keeping a running total of items added.
 
+# Classical India
+The oldest known ancestors of the modern symbolic system were found in caves and on coins around Bombay dating back to the 1st century AD
+```
+㆒ 1
+㆓ 2
+㆔ 3
+＋ 4
+Ի 5
+५ 6
+੭ 7
+ᔕ 8 
+𞋶 9
+```
 
 # Medieval Europe
 
