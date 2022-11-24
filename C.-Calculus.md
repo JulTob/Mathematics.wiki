@@ -1,5 +1,13 @@
 # Calculus
 
+> To see a World in a Grain of Sand     
+> And a Heaven in a Wild Flower,    
+> Hold Infinity in the palm of your hand     
+> And Eternity in an hour     
+> - William Blake
+
+
+
 ## Functions
 ```Ada
 𝑓(𝘵)
