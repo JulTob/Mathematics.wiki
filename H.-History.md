@@ -122,7 +122,7 @@ The oldest known ancestors of the modern symbolic system were found in caves and
 ؎ _`Kitab al-Jabr w’al- Muqabala`_, was the first book on Algebra. The word algebra is derived from the term al-jabr, which can be taken to mean “reunion of broken parts,” “reduction,” “connection,” or “completion.” The rest of the title loosely translates to “to set equal to” or “to balance.” 𓍝
 
 # Fibonacci
-*Leonardo da Pisa* (aka Fibonacci), an Italian mathematician, traveller, and tradesman, discovered that the potential of algebraic computations using the Hindu (Arabic) notation for numbers far exceeded the capacities of the Roman numeral system that was standard in Europe at that time.
+*Leonardo da Pisa* (aka Fibonacci)(c. 1170–1250), an Italian mathematician, traveller, and tradesman, discovered that the potential of algebraic computations using the Hindu (Arabic) notation for numbers far exceeded the capacities of the Roman numeral system that was standard in Europe at that time.
 
 # Descartes
 Descartes was the discovery of relationships between geometric measurements and algebraic methods, now referred to as analytic geometry.
