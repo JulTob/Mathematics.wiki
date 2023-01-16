@@ -6,7 +6,7 @@
 > And Eternity in an hour     
 > - William Blake
 
-
+[![Odd Numbers](https://img.youtube.com/vi/U6VBV4QUMu0/maxresdefault.jpg)](https://youtu.be/U6VBV4QUMu0)
 
 ## Functions
 ```Ada
