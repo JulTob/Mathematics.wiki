@@ -13,7 +13,21 @@ The question was to find a walking path, leaving and arriving home, that goes th
 ██░░░░░░║░░░░║░░░░░░░░░░║░░░░░░░░░
 ████████████████████████████████
 ```
-To Prove that there is no such path, he discarded the unnecessary issues of the problem. He realized that this was a _connections_ problem.
+To Prove that there is no such path, he discarded the unnecessary issues of the problem. He realized that this was a _connection_ problem. As such it could be represented as:
 ```mermaid
+flowchart LR
+
+ N[North] 
+ I1[Island1]
+ I2[Island2]
+ S[South]
+
+ N---I1
+ N---I1
+ N---I2
+ I1---I2
+ S---I1
+ S---I1
+ S---I2
 
 ```
