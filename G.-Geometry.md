@@ -11,7 +11,7 @@ geometry:
 
 
 
-## LINE  SEGMENT :
+# LINE  SEGMENT :
 A part of a line
 that has two
 endpoints
@@ -19,6 +19,15 @@ endpoints
 A horizontal bar
 above the two
 endpoints
+
+# Adjacent
+Positioned next to each other. Sharing a common point or side.
+```Ada
+A┌───────┐C   AC and AB are adjacent because they share the point A 
+B└───────┘D   
+```
+
+
 
 
 # Triangle
