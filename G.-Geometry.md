@@ -45,6 +45,9 @@ A = √[ 𝚜 · (𝚜-𝑎) · (𝚜-𝑏) · (𝚜-𝑐) ]
 
 ```
 
+## Acute triangle
+A triangle with all three inside angles being acute.
+
 ## Median
 
 <img 
