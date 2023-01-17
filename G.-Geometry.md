@@ -53,6 +53,19 @@ An angle formed between the horizontal line and the line of sight of an object b
 ←──────┼───────→ horizontal line
 ````
 
+## Bearing
+Angle between a direction and the direction to North.
+````Ada
+ℕ
+↑
+│
+│
+│⦬
+````
+
+
+
+
 # Adjacent
 Positioned next to each other. Sharing a common point or side.
 
