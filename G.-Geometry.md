@@ -122,3 +122,6 @@ CN = AN
 m = √[ 𝟤𝑎² + 2𝑐² - 𝑏² ] ∶ 2
 ```
 
+
+# Apex
+Highest corner. Furthest vertical distance where lines meet.
