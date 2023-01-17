@@ -31,3 +31,5 @@ flowchart LR
  S---I2
 
 ```
+
+This is a graph with four vertices (the territories)
