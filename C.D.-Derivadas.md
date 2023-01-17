@@ -1,5 +1,9 @@
 # Derivadas
 
+> Change is inevitable...   
+> Change is constant.   
+> ❧ Benjamin Disraeli
+
 # Cálculo Diferencial
 
 Esta es la segunda rama más importante del cálculo, y se basa en la idea de derivada. Esta surgió de del problema de hallar la tangente en un punto de una curva. En cada uno de sus puntos la curva tiene una dirección que viene determinada por la tangente. En los puntos donde existe un máximo y un mínimo la  tangente ha de ser horizontal, por tanto se puede descubrir la localización de los máximos y mínimos de una función hallando las tangentes horizontales. Pero, ¿cómo sabemos la dirección de la tangente en un punto cualquiera de la función? Como respuesta a esta cuestión surge la derivada.
