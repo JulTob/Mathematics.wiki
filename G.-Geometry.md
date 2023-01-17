@@ -20,7 +20,9 @@ A horizontal bar
 above the two
 endpoints
 
-
+# Arc
+A part of any curve, most often for a part of a circle.    
+⌒
 
 
 # Angle
@@ -125,3 +127,9 @@ m = √[ 𝟤𝑎² + 2𝑐² - 𝑏² ] ∶ 2
 
 # Apex
 Highest corner. Furthest vertical distance where lines meet.
+
+
+# Area
+The amount of surface, or size of a surface.
+
+Mesured in square units.
