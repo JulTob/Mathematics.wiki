@@ -115,6 +115,10 @@ Las funciones Seno, Coseno, Tangente, Cotangente, Secante y Cosecante son las se
        - `cos(a+b) + cos(a-b) = 2 cosa cosb ; cosA + cosB = 2 cos( [A + B]/2 ) cos( [A-B]/2 ) `
        - `cos(a+b) - cos(a-b) = -2 sena senb ; cosA - cosB = 2 sen( [A + B]/2 ) sen( [A-B]/2 )    `
 
+
+
+
+
 # Angles
 
 | Circulo | Grados | Radians | Sin  |  Cos | Tan  |
@@ -124,6 +128,10 @@ Las funciones Seno, Coseno, Tangente, Cotangente, Secante y Cosecante son las se
 | 1/8     | 45º    | π/4     | √2/2 | √2/2 | 1    |
 | 1/6     | 60º    | π/3     | √3/2 |  1/2 | √3   |
 | 1/4     | 90º    | π/2     |   1  |    0 | ∞    |
+
+> Right: $⦜$ An angle of $90°$ or $π/2$ radians.     
+> Acute: $⦟$ Sharp, Sharply Pointed. An Angle that is less than a right angle.
+
 
 ## Radians
 
