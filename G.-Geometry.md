@@ -58,8 +58,6 @@ Angle between a direction and the direction to North.
 ````Ada
 ℕ
 ↑
-│
-│
 │⦬
 ````
 
