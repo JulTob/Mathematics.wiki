@@ -29,10 +29,10 @@ A part of any curve, most often for a part of a circle.
 
 The space between two straight lines with a common endpoint (_vertex_).
 ```Ada
-   Lined
+   Line
   ╱
  ╱ ⎞ Angle
-∠──┴───→ Line / Ray
+∠──┴───→ Line / Ray / Arm
 Vertex
 ```
 
