@@ -20,6 +20,37 @@ A horizontal bar
 above the two
 endpoints
 
+
+
+
+# Angle
+
+The space between two straight lines with a common endpoint (_vertex_).
+```Ada
+   Lined
+  ╱
+ ╱ ⎞ Angle
+∠──┴───→ Line / Ray
+Vertex
+```
+
+## Angle of Depression  ⦧  ⦫
+An angle formed between the horizontal line and the line of sight of an object below.
+
+````Ada
+←──────┼───────→ horizontal line
+  ⍺°↙
+
+````
+
+## Angle of Elevation  ∠  ⦨
+An angle formed between the horizontal line and the line of sight of an object below.
+
+````Ada
+       ⍺°↗
+←──────┼───────→ horizontal line
+````
+
 # Adjacent
 Positioned next to each other. Sharing a common point or side.
 
@@ -38,9 +69,19 @@ A      B             ∠AOB is adjacent to ∠BOC because they share the line �
      O
 ```
 
+# Angle Sum
 
+The total amount of inside degrees in any polygon:
 
+3. Triangle
+   - $𝑎°﹢𝑏°﹢𝑐°﹦ 𝟷𝟾𝟶° = 𝜋$
 
+4. Quadrilateral
+   - $𝑎°﹢𝑏°﹢𝑐°﹢𝑑°﹦ 𝟹𝟼𝟶° = 𝟤𝜋$
+   
+n. Any Polygon:
+   - $number⠀of⠀vertices⠀⨯⠀𝟷𝟾𝟶°⠀-⠀𝟹𝟼𝟶°$
+   - $(number⠀of⠀vertices -2)⠀⨯⠀𝟷𝟾𝟶°$
 # Triangle
 
 <img 
