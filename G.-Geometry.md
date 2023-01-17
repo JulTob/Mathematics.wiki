@@ -22,9 +22,20 @@ endpoints
 
 # Adjacent
 Positioned next to each other. Sharing a common point or side.
+
+Two sides are adjacent if they share an angle.
 ```Ada
 A┌───────┐C   AC and AB are adjacent because they share the point A 
 B└───────┘D   
+```
+
+Two angles are adjacent if they share a side and a vertex.
+```Ada
+A      B             ∠AOB is adjacent to ∠BOC because they share the line →OB
+⟍      /
+  ⟍   /  
+    ⟍/________  C
+     O
 ```
 
 
