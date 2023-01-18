@@ -1,3 +1,5 @@
+> "Not only does God play dice, but He sometimes confuses us by throwing them where they can't be seen."   
+> Stephen Hawking
 
 # Experimento aleatorio
 Es un experimento en el que
