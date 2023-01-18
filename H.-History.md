@@ -41,6 +41,8 @@ Approximately 500 BCE the first pure mathematician began to appear in Greece, In
 
 🕵🏻‍♀️ The most plausible reason for these markings is counting the days of a menstrual cycle or moon phases. 
 
+🦴 The **Ishango Bone** shines further light into the understanding of early humans of basic arithmetic, such as multiplication and division patterns, as well as some number properties and some primes.
+
 # Babylonians
 
 🌾 The Babylonian civilization flourished in the crescent valley of the Tigris and Euphrates rivers. This civilization lasted from 2000Bc to 300 BC.
