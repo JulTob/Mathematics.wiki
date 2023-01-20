@@ -1,9 +1,5 @@
 # Geometry
 
-INTRODUCTION
-TO
-GEOMETRY
-
 GEOMETRY is the branch of mathematics that deals with
 lines, shapes, and space. Here are some key concepts in
 geometry:
