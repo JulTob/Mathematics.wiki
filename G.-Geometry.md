@@ -7,6 +7,16 @@ geometry:
 [![Maths](https://img.youtube.com/vi/THtc8pDU7J8/0.jpg)](https://youtu.be/THtc8pDU7J8)
 
 
+# Geometric Forms
+
+[![Maths](https://img.youtube.com/vi/JHMB_ob89qs/0.jpg)](https://youtu.be/JHMB_ob89qs)
+
+# POINT
+Basic Element. 
+
+Position in a space.
+
+
 
 # LINE  SEGMENT :
 A part of a line
