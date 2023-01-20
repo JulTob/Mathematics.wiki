@@ -1,24 +1,87 @@
+[<img 
+src="https://img.youtube.com/vi/THtc8pDU7J8/0.jpg"
+alt="Maths" 
+align="right">](https://youtu.be/THtc8pDU7J8)
+
 # Geometry
 
 GEOMETRY is the branch of mathematics that deals with
 lines, shapes, and space. Here are some key concepts in
 geometry:
+![](c)
 
-[![Maths](https://img.youtube.com/vi/THtc8pDU7J8/0.jpg)](https://youtu.be/THtc8pDU7J8)
 
 
 # Geometric Forms
 
-[![Maths](https://img.youtube.com/vi/JHMB_ob89qs/0.jpg)](https://youtu.be/JHMB_ob89qs)
+[<img 
+src="https://img.youtube.com/vi/JHMB_ob89qs/0.jpg"
+alt="Maths" 
+align="right">](https://youtu.be/JHMB_ob89qs)
+
 
 # POINT
 Basic Element. 
 
 Position in a space.
 
+Zero Dimensional.
+
+```Ada
+𝚢↑
+𝟼┼⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+𝟻┼⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+𝟺┼⠀⠀⠀⠀⠀⠀🔴⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+𝟹┼⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+𝟸┼⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+𝟷┼⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+𝟶┼─┼─┼─┼─┼─┼─┼─┼─┼─┼─→𝚡 horizontal axis
+ 𝟶⠀𝟷⠀𝟸 𝟹 𝟺 𝟻 𝟼 𝟽 𝟾 𝟿 
+```
+
+# LINE
+One Dimensional.
+
+An infinite set of points defined by two of its points, extended infinitely in both directions.
+```Ada
+𝚢↑
+𝟼┼⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+𝟻┼⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+𝟺┼🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+𝟹┼⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+𝟸┼⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+𝟷┼⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+𝟶┼─┼─┼─┼─┼─┼─┼─┼─┼─┼─→𝚡 horizontal axis
+ 𝟶⠀𝟷⠀𝟸 𝟹 𝟺 𝟻 𝟼 𝟽 𝟾 𝟿 
+```
+
+## RAY
+A truncated line at one point, extending infinitely only in one direction.
+```Ada
+𝚢↑
+𝟼┼⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+𝟻┼⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+𝟺┼⠀⠀⠀⠀⠀⠀🔴🔴🔴🔴🔴🔴🔴⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+𝟹┼⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+𝟸┼⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+𝟷┼⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+𝟶┼─┼─┼─┼─┼─┼─┼─┼─┼─┼─→𝚡 horizontal axis
+ 𝟶⠀𝟷⠀𝟸 𝟹 𝟺 𝟻 𝟼 𝟽 𝟾 𝟿 
+```
 
 
-# LINE  SEGMENT :
+## LINE  SEGMENT :
+```Ada
+𝚢↑
+𝟼┼⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+𝟻┼⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+𝟺┼⠀⠀⠀🔴🔴🔴🔴⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+𝟹┼⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+𝟸┼⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+𝟷┼⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+𝟶┼─┼─┼─┼─┼─┼─┼─┼─┼─┼─→𝚡 horizontal axis
+ 𝟶⠀𝟷⠀𝟸 𝟹 𝟺 𝟻 𝟼 𝟽 𝟾 𝟿 
+```
 A part of a line
 that has two
 endpoints
@@ -31,8 +94,15 @@ endpoints
 A part of any curve, most often for a part of a circle.    
 ⌒
 
+[<img 
+src="https://img.youtube.com/vi/dA94zyaLuhk/0.jpg"
+alt="Maths" 
+align="right">](https://youtu.be/dA94zyaLuhk)
 
 # Angle
+
+
+
 
 The space between two straight lines with a common endpoint (_vertex_).
 ```Ada
