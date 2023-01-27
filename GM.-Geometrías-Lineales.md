@@ -15,12 +15,33 @@ Si cumple estas propiedades un operador es un tipo de *Producto Escalar*, y se t
 
 Notación alternativa: <u⃗,v⃗>
 
-Tenemos una función distancia
+# Ortogonalidad (independencia lineal)
+Si $u⃗·v⃗=0$ estos vectores son **ortogonales**. Se denota $u⃗⊥v⃗$  ,  $u⃗⦜v⃗$
+
+Un conjunto de vectores forma un  ***conjunto ortogonal*** si cada uno de ellos es ortogonal a todos los demás, y ninguno es $0⃗$
+
+> Si  $u⃗⊥v⃗$  ⟹  $αu⃗⊥v⃗$ 
+
+
+
+
+
+# Norma, Módulo, Distancia
+
+La ***norma*** o ***modulo*** 
+de un vector es 
+> $|v⃗|  = √(v⃗·v⃗)$     
+
+y corresponde con la distancia 
+en espacios físicos.
 
 > $distancia(𝑎⃗,𝑏⃗) = ||𝑎⃗-𝑏⃗|| = √ ∑(𝑎ᵢ-𝑏ᵢ)²$
 
+Propiedades:
+>- $|v⃗|=0 ⟹ v⃗=0⃗$
+
+# Ángulo
 
 En estos espacios se défine al ángulo como:
 
 > $𝜃 = arccos(𝑎⃗·𝑏⃗)$
-
