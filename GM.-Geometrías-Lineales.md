@@ -10,6 +10,8 @@ Propiedades del ***Producto Escalar***
 > 3. Reubicación escalar: $α(u⃗·v⃗) = (αu⃗)·v⃗ = u⃗·(αv⃗)$
 > 4. Definida positiva $v⃗·v⃗ ≥ 0$
 >    - $v⃗·v⃗ = 0$ $⟹ v⃗= 0⃗$
+> 5. Desigualdad de Cauchy-Schwarz
+>    - |u⃗⃗·v⃗|≤|u⃗|·|v⃗|
 
 Si cumple estas propiedades un operador es un tipo de *Producto Escalar*, y se trata de un *Espacio Euclideo*.
 
@@ -18,9 +20,12 @@ Notación alternativa: <u⃗,v⃗>
 # Ortogonalidad (independencia lineal)
 Si $u⃗·v⃗=0$ estos vectores son **ortogonales**. Se denota $u⃗⊥v⃗$  ,  $u⃗⦜v⃗$
 
-Un conjunto de vectores forma un  ***conjunto ortogonal*** si cada uno de ellos es ortogonal a todos los demás, y ninguno es $0⃗$
-
 > Si  $u⃗⊥v⃗$  ⟹  $αu⃗⊥v⃗$ 
+
+
+Un conjunto de vectores forma un  ***conjunto ortogonal*** si cada uno de ellos es ortogonal a todos los demás, y ninguno es $0⃗$. Se le denomina un Conjunto *Linealmente Independiente*
+
+
 
 
 
