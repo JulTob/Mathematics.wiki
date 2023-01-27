@@ -1,0 +1,1 @@
+Un sistema de referencia del plano euclídeo {O;i,j} está formado por un punto O llamado origen, en nuestro caso el (0,0), y un par de vectores que formen base, en nuestro caso los de la base canónica i y j. El vector de posición de un punto A es el que tiene su origen en O y su extremo en A.
