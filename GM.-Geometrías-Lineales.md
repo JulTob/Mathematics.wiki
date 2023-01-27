@@ -39,9 +39,21 @@ en espacios físicos.
 
 Propiedades:
 >- $|v⃗|=0 ⟹ v⃗=0⃗$
+>- $|αv⃗| = α|v⃗|$
+>- Desigualdad Triangular
+>   - |u⃗+v⃗|≤|u⃗|+|v⃗|
+
+
+
+
+
+
+
+
+
 
 # Ángulo
 
 En estos espacios se défine al ángulo como:
 
-> $𝜃 = arccos(𝑎⃗·𝑏⃗)$
+> $𝜃 = arccos(𝑎⃗·𝑏⃗ : |𝑎⃗||𝑏⃗|)$
