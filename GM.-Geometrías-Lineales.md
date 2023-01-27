@@ -1,8 +1,21 @@
+# Espacio Vectorial
+Conjunto Lineal de tuplas de tamaño 𝚗
+
+> $ℝ⨯ℝ⨯ℝ⨯ℝ...⨯ℝ$  : 𝚗 veces    
+
+> $𝑥 = (𝑥₁, 𝑥₂, .,. 𝑥ₙ)$    
+> $𝑥+𝑦 = ( 𝑥₁+𝑦₁, 𝑥₂+𝑦₂, .,, 𝑥ₙ+𝑦ₙ)$    
+> $𝜆·𝑥 = (𝜆·𝑥₁, 𝜆·𝑥₂, .,. 𝜆·𝑥ₙ)$     
+  
+
+
+
+
 # Espacio Euclidiano
 
 Es un espacio vectorial con ***Producto Escalar*** como *norma* del espacio.
 
-> # $Producto Escalar(𝑎⃗,𝑏⃗)$  $= 𝑎⃗·𝑏⃗ = ∑𝑎ₙ·𝑏ₙ$
+> ##  $Producto Escalar(𝑎⃗,𝑏⃗)$  $= 𝑎⃗·𝑏⃗ = ∑𝑎ₙ·𝑏ₙ$
 
 Propiedades del ***Producto Escalar***
 > 1. Conmutativa: $u⃗·v⃗ = v⃗·u⃗$
