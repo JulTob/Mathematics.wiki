@@ -75,3 +75,36 @@ Propiedades:
 En estos espacios se défine al ángulo como:
 
 > $𝜃 = arccos(𝑎⃗·𝑏⃗ : |𝑎⃗||𝑏⃗|)$
+
+
+
+
+****
+
+# Ejercicios
+
+Sea $𝔼$ un espacio euclidiano de dimensión 4
+y $ℜ$ un sistema de referencia euclidiano 
+de $𝔼$.
+
+Consideremos dos planos $𝑴$ y $𝑵$ en $𝔼$
+cuyas ecuaciones respecto al sistema de 
+referencia $ℜ$ son:
+
+> $𝑴$ : 
+> ```Ada
+>     𝑥₂           = 0  ⎱
+>          𝑥₃ - 𝑥₄ = 0  ⎰
+> ```
+
+> $𝑵$ : 
+> ```Ada
+> 𝑥₁ - 𝑥₂           = 0   ⎱
+>           𝑥₃ - 𝑥₄ = -1  ⎰
+> ```
+
+
+1. Obtener una base para el subespacio vectorial de 
+$E⃗ : (M⃗+N⃗)⊥$
+
+> 
