@@ -33,4 +33,4 @@ Los morfismos que tienen a un objeto a a como dominio y codominio, $f : a → a$
 # Subespacios invariantes de Endomorfismos Vectoriales
 Transformaciones, aplicaciones, o funciones que aplicadas a un espacio vectorial, produce un objeto de ese mismo espacio vectorial: Un vector de las mismas características.
 
-Toda aplicación endomorfica tiene como producto sobre un espacio a un **espacio invariante**.
+Toda aplicación endomorfica sobre un espacio tiene como producto a un **espacio invariante**.
