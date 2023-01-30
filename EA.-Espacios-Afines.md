@@ -34,6 +34,8 @@ Los morfismos que tienen a un objeto a a como dominio y codominio, $f : a → a$
 Un endomorfismo es una aplicación lineal
 donde el espacio vectorial inicial y final 
 coinciden $t : U ⟶ U$ .
+
+La matriz de un endomorfismo es cuadrada $n⨯n$, donde $n$ es la dimensión de $U$.
 ***
 
 # Subespacios invariantes de Endomorfismos Vectoriales
