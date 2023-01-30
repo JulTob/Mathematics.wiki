@@ -14,3 +14,13 @@ Propiedades del espacio afín:
 
 
 
+***
+
+
+# Espacio Invariante
+
+
+
+Un subespacio $S$ de ${\displaystyle \mathbb {V} }$ es un **subespacio invariante** por $f$ (o f-invariante) si para todo vector ${\displaystyle \mathbf {s} \in S}$ se cumple que  ${\displaystyle f(\mathbf {s} )\in S}$.
+
+
