@@ -1,3 +1,5 @@
+
+***
 # Espacio Afín
  
 Dos planos vectoriales son afines si se pueden trasladar los resultados entre ellos.
@@ -24,3 +26,11 @@ Propiedades del espacio afín:
 Un subespacio $S$ de ${\displaystyle \mathbb {V} }$ es un **subespacio invariante** por $f$ (o f-invariante) si para todo vector ${\displaystyle \mathbf {s} \in S}$ se cumple que  ${\displaystyle f(\mathbf {s} )\in S}$.
 
 
+# Endomorfismos 
+Los morfismos que tienen a un objeto a a como dominio y codominio, $f : a → a$, se llaman endomorfismos de $a$.
+***
+
+# Subespacios invariantes de Endomorfismos Vectoriales
+Transformaciones, aplicaciones, o funciones que aplicadas a un espacio vectorial, produce un objeto de ese mismo espacio vectorial: Un vector de las mismas características.
+
+Toda aplicación endomorfica tiene como producto sobre un espacio a un **espacio invariante**.
