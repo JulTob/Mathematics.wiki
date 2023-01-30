@@ -27,6 +27,11 @@ Propiedades del espacio afín:
 
 Un subespacio $S$ de ${\displaystyle \mathbb {V} }$ es un **subespacio invariante** por $f$ (o f-invariante) si para todo vector ${\displaystyle \mathbf {s} \in S}$ se cumple que  ${\displaystyle f(\mathbf {s} )\in S}$.
 
+> $f (U ) ⊂ U$
+
+### Reducible:
+Si se puede descomponer en subespacios invariantes ***no triviales***
+
 
 # Endomorfismos 
 Los morfismos que tienen a un objeto a a como dominio y codominio, $f : a → a$, se llaman endomorfismos de $a$.
