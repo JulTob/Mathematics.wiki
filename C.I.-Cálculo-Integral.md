@@ -37,6 +37,12 @@ Dejando a un lado los desamoríos de quién hizo qué antes, pasemos a explicar 
 
 # Teoría de la integración.
 
+<img 
+src="https://media2.giphy.com/media/l2vK7msJ65XF6y2w22/giphy.gif?cid=790b761190f767649b81b79785288e3f1bc2579f17d4e7d2&rid=giphy.gif&ct=g"
+alt="DD" 
+width= 300
+align="right">
+
 Si recuerdas esa gran idea de tomar rectángulos de base infinitesimal, como Newton decía, entonces ya te estarás haciendo una idea de como se aplica a la integración de funciones en general.
 
 El sumatorio de rectángulos de área toma su forma de integral generalizada cuando los rectángulos son de valor
