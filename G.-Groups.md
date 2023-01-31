@@ -19,7 +19,7 @@ A group $G$ denoted by { $𝔾,⋅$ } is a set under some operations $(⋅)$ if 
 - I - Identity  `a·i = a : i∈𝔾`
 - N - iNverse   `a·ä = i : ä∈𝔾`
 
-> $(⋅)$ is a binary operation $a,b,c ∈𝔾$: $⋅(a,b)⟶c$ 
+> $(⋅)$ is a binary operation $a,b ∈𝔾$: $⋅(a,b)⟶c$ 
 
 [<img 
 src="https://img.youtube.com/vi/8TjYHK804mU/0.jpg"
