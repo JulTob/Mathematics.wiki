@@ -26,6 +26,13 @@ A Succession 𝚂 is the ordered set of numbers where the elements 𝚜ₙ are w
 𝑥⟶𝟶
 ```
 
+
+<img 
+src="https://media4.giphy.com/media/SSWc7YkkexDVu0oUwu/giphy.gif?cid=790b7611fa014d9345aefb95558273b1c894cbf4caa00937&rid=giphy.gif&ct=g" 
+alt="NN" 
+ width="300" 
+align="right">
+
 What is the average speed, or more technically, “velocity”, of our vehicle? It is given by the distance travelled, △x, divided by the time taken to travel it, `△t`. Or:
 `△x / △t = f(t + △t) -f(t) / △t`
 
