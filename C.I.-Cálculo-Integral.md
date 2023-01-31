@@ -12,8 +12,7 @@ el área es el producto de la longitud de la base por la longitud de la altura. 
 <img 
 src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Integral_approximations.svg/1920px-Integral_approximations.svg.png" 
 alt="NN" 
- width="188" 
-height="120" 
+ width="300" 
 align="right">
 
 
@@ -26,8 +25,7 @@ También lo invento Leibnitz de manera independiente (su notación es la general
 <img 
 src="https://imgs.xkcd.com/comics/newton_and_leibniz.png" 
 alt="NN" 
- width="388" 
-height="120" 
+ width="400" 
 align="right">
 
 
