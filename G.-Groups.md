@@ -29,3 +29,12 @@ A group $G$ denoted by { $𝔾,⋅$ } is a set under some operations $(⋅)$ if 
 # Abelian Groups
 
 A group is abelian if $a⋅b = b⋅a$
+
+
+
+
+[<img 
+src="https://img.youtube.com/vi/QudbrUcVPxk/0.jpg"
+alt="Maths" 
+width = 300
+align="right">](https://youtu.be/QudbrUcVPxk)
