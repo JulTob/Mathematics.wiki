@@ -1,3 +1,9 @@
+<img 
+src="https://media1.giphy.com/media/fefK8LD9TAFiuOrPOZ/giphy.gif?cid=790b761135f98f16044a2b8e942391037d18b7c54689ae6f&rid=giphy.gif&ct=g"
+alt="DD" 
+width= 300
+align="right">
+
 # Trigonometría.
 
 > These “functions” are defined in terms of the sides of a right-angled triangle. We call them O for Opposite a particular angle, A for Adjacent to it, and H for Hypotenuse, the long side. Then sine = O/H, cosine = A/H, and tangent = O/A. An incredible world of relationships comes out of those three simple definitions. Trigonometry was a development of the greatest importance in the progress of mathematics, astronomy and practical arts such as surveying and fortification.
@@ -50,8 +56,7 @@ Makes an angle respect to the origin (𝟎𝑥,𝟎𝑦) such as 𝜃.
 <img 
 src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Sine.svg/1180px-Sine.svg.png" 
 alt="Sin" 
- width="350" 
-height="125" 
+ width="300" 
 align="right"
 style="background-color: white">
 
@@ -138,8 +143,7 @@ Las funciones Seno, Coseno, Tangente, Cotangente, Secante y Cosecante son las se
 <img 
 src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Circle_radians.gif" 
 alt="Rad" 
- width="225" 
-height="225" 
+ width="300" 
 align="right"
 style="background-color: white">
 
@@ -168,8 +172,7 @@ In radians, tne complete circumference is defined to be
 <img 
 src="https://i.imgur.com/2AvSwEA.gif?noredirect" 
 alt="Rad" 
- width="400" 
-height="400" 
+ width="300" 
 align="right"
 style="background-color: white">
 
@@ -186,8 +189,7 @@ cot 𝜃 = 𝘹/𝘺
 <img 
 src="https://halcanary.org/images/Circle-trig6.png" 
 alt="NN" 
- width="288" 
-height="188" 
+ width="300" 
 align="right">
 
 These functions have a 
@@ -211,8 +213,7 @@ sen(a) = –sen(–a)
 <img 
 src="https://lh3.googleusercontent.com/proxy/OW7CdN1mM_-NP5YIAjtsB9bZA396GKX1CEoVbChoIKiVZydD7dDTwHarisFJLQnJ-VIazic9mEutQ7uDB7dwCA" 
 alt="XY" 
- width="250" 
-height="175" 
+ width="300" 
 align="right"
 style="background-color: white">
 
