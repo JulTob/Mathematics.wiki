@@ -1,5 +1,12 @@
 # AUGUSTA ADA, COUNTESS OF LOVELACE (1815–1852) 
 
+<img 
+src="https://media1.giphy.com/media/uBdrbmG9FpQwJpp4m8/giphy.gif?cid=790b7611da8b1fbc8612227fb16b22302d8a65065de26579&rid=giphy.gif&ct=g"
+alt="DD" 
+width= 300
+align="right">
+
+
 Augusta Ada was the only child from the marriage of the flamboyant and notorious poet Lord Byron and Lady Byron, Annabella Millbanke, who separated when Ada was 1 month old, because of Lord Byron’s scandalous affair with his half sister.
 
 The Lord Byron had quite a reputation, being described by one of his lovers as “mad, bad, and dangerous to know.” 
