@@ -1,5 +1,11 @@
 # Hypatia
 
+<img 
+src="https://media3.giphy.com/media/60rGLNA1atpf3WJv8U/giphy.gif?cid=ecf05e47h1yzg8y2z38k0xjz360cb7tl6cqa0jyx1pr28aq7&rid=giphy.gif&ct=g"
+alt="DD" 
+width= 300
+align="right">
+
 _Famed for being the first known female mathematician, Hypatia was a pioneer who was brutally murdered for her beliefs._
 
 Her name in Greek means “supreme."
