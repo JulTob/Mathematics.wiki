@@ -1,10 +1,16 @@
 # Groups
 
+[<img 
+src="https://img.youtube.com/vi/8TjYHK804mU/0.jpg"
+alt="Maths" 
+width = 300
+align="right">](https://youtu.be/8TjYHK804mU)
+
 A group $G$ denoted by { $𝔾,⋅$ } is a set under some operations $(⋅)$ if it satisfais the $CAIN$ properties
-- C - Closure
-- A - Associative
-- I - Identity
-- N - iNverse
+- C - Closure  `a⋅b ∈𝔾`
+- A - Associative  `a⋅b⋅c = (a⋅b)·c = a·(b·c)`
+- I - Identity  `a·i = a : i∈𝔾`
+- N - iNverse   `a·ä = i : ä∈𝔾`
 
 > $(⋅)$ is a binary operation $a,b,c ∈𝔾$: $⋅(a,b)⟶c$ 
 
