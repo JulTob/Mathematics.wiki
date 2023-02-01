@@ -17,5 +17,5 @@ definida por:
 > $h∶ X∋ x ⟶ c + λc x⃗ ∈ X$
 > c: Centro      
 > λ: factor de escala   
-> > `>1` se hacen más grandes
-> > `0..1` se hacen más pequeñas
+> > `>1` se hacen más grandes   
+> > `0..1` se hacen más pequeñas     
