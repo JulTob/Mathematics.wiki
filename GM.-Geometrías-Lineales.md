@@ -108,3 +108,12 @@ referencia $ℜ$ son:
 $E⃗ : (M⃗+N⃗)⊥$
 
 > 
+
+
+
+****
+
+Sean $a$, $b$ dos puntos distintos del espacio afín euclidiano $E$, el segmento definido por ambos es por definición:
+> $[a,b] = {(1-λ)a+λb : 0≤λ≤1}$    
+
+Sea $x$ un punto de $E$. Probar que si $d(a,b) = d(a,x)+ d(x,b)$ entonces $x∈[a,b]$
