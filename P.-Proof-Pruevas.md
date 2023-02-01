@@ -31,6 +31,11 @@ Theorems can also be referred to as _facts_ or _results_.
 
 A proof is a **valid argument** that establishes the truth of a theorem. 
 
+[<img 
+src="https://img.youtube.com/vi/iNACH6Fkdrs/0.jpg"
+alt="Maths" 
+width = 300
+align="right">](https://youtu.be/iNACH6Fkdrs)
 
 The statements used in a proof can include **axioms (or postulates)**, which are statements we _assume to be true_.
 
@@ -42,7 +47,11 @@ A **conjecture** is a statement that is being proposed to be a true statement, u
 
 When a proof of a conjecture is found, the conjecture becomes a theorem. 
 
-
+[<img 
+src="https://img.youtube.com/vi/iNACH6Fkdrs/0.jpg"
+alt="Maths" 
+width = 300
+align="right">](https://youtu.be/iNACH6Fkdrs)
 
 
 
