@@ -15,3 +15,7 @@ y razón $𝜆$
 , a la transformación $h=h(c,𝜆)$
 definida por:
 > $h∶ X∋ x ⟶ c + λc x⃗ ∈ X$
+> c: Centro      
+> λ: factor de escala   
+> > `>1` se hacen más grandes
+> > `0..1` se hacen más pequeñas
