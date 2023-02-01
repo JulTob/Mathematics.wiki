@@ -14,6 +14,13 @@ A proof can use the _**hypotheses**_ of the theorem, if any, _**axioms**_ assume
 
 Using these ingredients and rules of inference, the final step of the proof **establishes the truth of the statement** being proved. 
 
+[<img 
+src="https://img.youtube.com/vi/ua-OJVY1id8/0.jpg"
+alt="Maths" 
+width = 300
+align="right">](https://youtu.be/ua-OJVY1id8)
+
+
 A **theorem** is a statement that can be shown to be true 
 
 Less important theorems sometimes are called _propositions_. 
