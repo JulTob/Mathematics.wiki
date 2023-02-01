@@ -26,3 +26,10 @@ definida por:
 > λ: factor de escala   
 > > `>1` se hacen más grandes   
 > > `0..1` se hacen más pequeñas     
+
+
+[<img 
+src="https://img.youtube.com/vi/w4Akj3mzTwM/0.jpg"
+alt="Maths" 
+width = 300
+align="right">](https://youtu.be/w4Akj3mzTwM)
