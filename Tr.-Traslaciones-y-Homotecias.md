@@ -9,4 +9,9 @@ Es una transformación afín:
 
 
 # Homotecia
-Dado un punto $c$ del espacio afín $X$, y $𝜆 ∈𝕂∶｛ 0,1｝$
+Dado un punto $c$ del espacio afín $X$, y $𝜆 ∈𝕂∶｛ 0,1｝$  
+llamamos homotecia afín de centro $c$
+y razón $𝜆$
+, a la transformación $h=h(c,𝜆)$
+definida por:
+> $h∶ X∋ x ⟶ c + λc x⃗ ∈ X$
