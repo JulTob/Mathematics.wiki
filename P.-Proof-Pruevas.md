@@ -1,5 +1,11 @@
 # Proofs
 
+[<img 
+src="https://img.youtube.com/vi/Ol5BoUV6SjA/0.jpg"
+alt="Maths" 
+width = 300
+align="right">](https://youtu.be/Ol5BoUV6SjA)
+
 > Prove only the things that are true 
 
 A **proof** is a valid argument that establishes the truth of a _mathematical statement_. 
