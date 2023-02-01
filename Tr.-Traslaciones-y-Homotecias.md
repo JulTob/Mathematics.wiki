@@ -9,6 +9,13 @@ Es una transformación afín:
 
 
 # Homotecia
+[<img 
+src="https://img.youtube.com/vi/_gipdotzMnc/0.jpg"
+alt="Maths" 
+width = 300
+align="right">](https://youtu.be/_gipdotzMnc)
+
+
 Dado un punto $c$ del espacio afín $X$, y $𝜆 ∈𝕂∶｛ 0,1｝$  
 llamamos homotecia afín de centro $c$
 y razón $𝜆$
