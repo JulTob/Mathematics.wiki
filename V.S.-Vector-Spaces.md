@@ -1,6 +1,10 @@
 # Vector Spaces and Subspaces 
 
-
+[<img 
+src="https://img.youtube.com/vi/ozwodzD5bJM/0.jpg"
+alt="Maths" 
+width = 300
+align="right">](https://youtu.be/ozwodzD5bJM)
 
 
 ## Spaces of Vectors 
