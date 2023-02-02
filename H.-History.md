@@ -133,6 +133,15 @@ Descartes was the discovery of relationships between geometric measurements and 
 ⚙️ In 1642, a French mathematician **Blaise Pascal** (1623–1662) invented the first mechanical adding machine. 
 
 
+# Complex Numbers (Reinazanse..) 
+[<img 
+src="https://img.youtube.com/vi/cUzklzVXJwo/0.jpg"
+alt="Maths" 
+width = 300
+align="right">](https://youtu.be/cUzklzVXJwo)
+
+
+
 # History of Logic
 Thales and Pythagoras applied logical arguments to mathematics.
 
