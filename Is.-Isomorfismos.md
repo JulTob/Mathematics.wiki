@@ -1,3 +1,9 @@
+[<img 
+src="https://img.youtube.com/vi/rV7WjNWHOsI/maxresdefault.jpg"
+alt="Maths" 
+width = 300
+align="right">](https://youtu.be/rV7WjNWHOsI)
+
 # Problema 1
 
 > Estudiar si $f : (ℚ⁺,⋅)⟶(ℚ⁺,⋅)$, definida por $𝑓(𝑥) = 3𝑥$ es un isomorfismo entre
