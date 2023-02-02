@@ -1,5 +1,5 @@
 
-# History
+# History of Mathematics & Logic 
 In prehistoric times humans were already able to quantify. This was very useful for survival (More food, good. Bigger tribe, avoid. Tiger bigger than rabbit.).
 
 They also were able to identify different shapes and sizes and had some numeric concepts. Counting, addition, subtraction...
@@ -73,6 +73,10 @@ Approximately 500 BCE the first pure mathematician began to appear in Greece, In
 # The Greeks 
 🏛 The Greeks made major contributions to western civilization including mathematics, logic, astronomy, philosophy, politics, drama and architecture. 
 
+Thales and Pythagoras applied logical arguments to mathematics.
+
+Socrates and Plato applied logical types of reasoning to philosophical questions.
+
 # Pythagoras
 🧔🏽‍♂️ Pythagoras was a philosopher and mathematician 
 who had spent time in Egypt becoming familiar with Egyptian mathematics. ç
@@ -86,11 +90,32 @@ expressed in numerical ratios of small whole numbers.
 
 🔳 It is believed that the first person to prove the existence of irrational numbers was a member of the Sect. Specifically, he built a proof for the square root of 2 not to be rational. He disappeared after going for a walk with other sect members.
 
+
 # Euclides
 
 🏺 Provided a systematic foundation for geometry, in around 300 BC. 
 
 📐 His work is known as ‘The Elements’ and consists of 13 books. The early books are concerned with the construction of geometric figures, number theory and solid geometry. He set out the fundamental postulates describing the nature of circles, straight lines, and angles. These were constructed by the rules of logic and inference.
+
+# Aristoteles
+Logic as a discipline was founded by Aristotle and developed by philosophers for centuries.
+* Aristotle invents syllogistic logic in _Organon_, which means _tool_
+* Using geometry as his model, he saw that science consisted of proofs, proofs of syllogisms, syllogisms of statements, and statements of terms.
+* * Categories: terms
+* * Interpretation: statements
+* * Prior Analytics: syllogisms (argument structures that, by their very design, appear to be indisputably valid.)
+* * Posterior Analytics: proofs.
+
+In a syllogism, the premises and conclusions fit together in such a
+way that, once you accept the premises as true, you must accept that the
+conclusion is true as well — regardless of the content of the actual argument
+being made.
+
+* Premises:
+   * All men are mortal.
+   * Socrates is a man.
+* Conclusion:
+   * Socrates is mortal.
 
 
 # Classical China
@@ -132,8 +157,10 @@ Descartes was the discovery of relationships between geometric measurements and 
 # Pascal
 ⚙️ In 1642, a French mathematician **Blaise Pascal** (1623–1662) invented the first mechanical adding machine. 
 
+# Renaissance
 
-# Complex Numbers (Reinazanse..) 
+
+# Complex Numbers  
 [<img 
 src="https://img.youtube.com/vi/cUzklzVXJwo/0.jpg"
 alt="Maths" 
@@ -141,35 +168,12 @@ width = 300
 align="right">](https://youtu.be/cUzklzVXJwo)
 
 
+Modern mathematics
 
-# History of Logic
-Thales and Pythagoras applied logical arguments to mathematics.
-
-Socrates and Plato applied similar types of reasoning to philosophical questions.
-
-Logic as a discipline was founded by Aristotle and developed by philosophers for centuries.
-* Aristotle invents syllogistic logic in _Organon_, which means _tool_
-* Using geometry as his model, he saw that science consisted of proofs, proofs of syllogisms, syllogisms of statements, and statements of terms.
-* * Categories: terms
-* * Interpretation: statements
-* * Prior Analytics: syllogisms (argument structures that, by their very design, appear to be indisputably valid.)
-* * Posterior Analytics: proofs.
-
-In a syllogism, the premises and conclusions fit together in such a
-way that, once you accept the premises as true, you must accept that the
-conclusion is true as well — regardless of the content of the actual argument
-being made.
-
-* Premises:
-   * All men are mortal.
-   * Socrates is a man.
-* Conclusion:
-   * Socrates is mortal.
-
-
-But, about 150 years ago, mathemati-
-cians found that logic was an indispensable tool for grounding their work as
-it became more and more abstract.
+About 150 years ago, mathematicians 
+found that logic was an indispensable 
+tool for grounding their work as it 
+became more and more abstract.
 
 As a basis for understanding logic, philosopher Bertrand Russell set down
 three laws of thought. These laws all have their basis in ideas dating back to
