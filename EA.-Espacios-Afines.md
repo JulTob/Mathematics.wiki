@@ -1,9 +1,12 @@
 
-***
 
-***
 # Espacio Afín
- 
+Un espacio afín es una estructura que surge al olvidar el punto distinguido (
+[origen](https://es.wikipedia.org/wiki/Origen_de_coordenadas)
+) de un 
+[espacio vectorial](https://es.wikipedia.org/wiki/Espacio_vectorial)
+.
+
 Dos planos vectoriales son afines si se pueden trasladar los resultados entre ellos.
 
 Propiedades del espacio afín:
