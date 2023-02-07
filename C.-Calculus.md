@@ -1,5 +1,8 @@
 # Calculus
 
+   <img src="https://d3d00swyhr67nd.cloudfront.net/w944h944/collection/LLR/LCNGR/LLR_LCNGR_1995_3806-001.jpg"
+width= 300 align="right">
+
 > To see a World in a Grain of Sand     
 > And a Heaven in a Wild Flower,    
 > Hold Infinity in the palm of your hand     
