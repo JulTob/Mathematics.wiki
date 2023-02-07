@@ -72,6 +72,8 @@ width= 300 align="right">
 
 🎢 Concerned with change, rates and accumulation. 
 
+   <img src="https://drscdn.500px.org/photo/1061239677/m%3D900/v2?sig=0247268e40fef6ae9a906c087fe70035a7b8bf176a770380312584ca7defb0a7"
+width= 300 align="right">
 
 # 🔎 Logic
 🏛 The foundation of mathematics. Strongly related to philosophy.
