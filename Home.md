@@ -1,5 +1,10 @@
+
+
+
+
 # 🧮 Mathematics
 
+  <img src='https://upload.wikimedia.org/wikipedia/commons/9/91/Head_of_Ptolemy_II_or_III_MET_EG66.99.134.jpeg' width=100 align=right>
 
 >  _"There’s no royal road to mathematics."_   
 >  - 𓁞 Euclides to the pharao Ptolemy I of Egypt 𓁛
@@ -14,7 +19,7 @@
 🔩 Axioms are built, and the rest is discovered.
 
 
-
+  <img src='https://drscdn.500px.org/photo/156643821/m%3D900/v2?sig=2c7787c8c33bbfeb449f158fc0b5d24db4c43b399ce092d07ca496d7ded899ac' width=300 align=right>
 
 # 🫘 Arithmetics
 
