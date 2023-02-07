@@ -19,9 +19,11 @@
 🔩 Axioms are built, and the rest is discovered.
 
 
-  <img src='https://drscdn.500px.org/photo/156643821/m%3D900/v2?sig=2c7787c8c33bbfeb449f158fc0b5d24db4c43b399ce092d07ca496d7ded899ac' width=300 align=right>
+
 
 # 🫘 Arithmetics
+
+  <img src='https://drscdn.500px.org/photo/156643821/m%3D900/v2?sig=2c7787c8c33bbfeb449f158fc0b5d24db4c43b399ce092d07ca496d7ded899ac' width=300 align=right>
 
 > Arithmetics, from the greek `Arithmos` (_number_), is the study of numbers. 
 
@@ -43,12 +45,14 @@
 🎯 It also helps to discover the behaviour of equations.
 
 
-   <img src="https://images.unsplash.com/photo-1440342359743-84fcb8c21f21?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
-width= 300 align="right">
 
 
 
 # 📏 Geometry
+   <img src="https://images.unsplash.com/photo-1440342359743-84fcb8c21f21?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+width= 300 align="right">
+
+
  > Concerns with Space and relationships of objects in spaces. 
 
 🧩 Studies Shape, size, position, figures...
@@ -66,12 +70,15 @@ width= 300 align="right">
 
 
 # 📊 Calculus
+
+   <img src="https://drscdn.500px.org/photo/1061239677/m%3D900/v2?sig=0247268e40fef6ae9a906c087fe70035a7b8bf176a770380312584ca7defb0a7"
+width= 300 align="right">
+
 > Discovered by Gottfried Leibniz and Isaac Newton.
 
 🎢 Concerned with change, rates and accumulation. 
 
-   <img src="https://drscdn.500px.org/photo/1061239677/m%3D900/v2?sig=0247268e40fef6ae9a906c087fe70035a7b8bf176a770380312584ca7defb0a7"
-width= 300 align="right">
+
 
 # 🔎 Logic
 🏛 The foundation of mathematics. Strongly related to philosophy.
