@@ -30,8 +30,7 @@
 💫 Some numbers, such as π or ℯ, have caused a lot of obsessions. People have died over these numbers.
 
 
-   <img src="https://images.unsplash.com/photo-1440342359743-84fcb8c21f21?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
-width= 300 align="right">
+
 
 # ⚖️ Algebra
 
@@ -43,6 +42,12 @@ width= 300 align="right">
 
 🎯 It also helps to discover the behaviour of equations.
 
+
+   <img src="https://images.unsplash.com/photo-1440342359743-84fcb8c21f21?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+width= 300 align="right">
+
+
+
 # 📏 Geometry
  > Concerns with Space and relationships of objects in spaces. 
 
@@ -50,6 +55,11 @@ width= 300 align="right">
 
 > ## 📐 Trigonometry
 > * The specific field concerned with triangles.
+
+
+
+  <img src="https://drscdn.500px.org/photo/1061231064/m%3D900/v2?sig=c0f009ec2d769e2f1e2571c6dcdb7c320ab702ebbc8a62d8224fb73404f1c701"
+width= 300 align="right">
 
 
 
