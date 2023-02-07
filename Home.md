@@ -58,8 +58,6 @@ width= 300 align="right">
 
 
 
-  <img src="https://drscdn.500px.org/photo/1061231064/m%3D900/v2?sig=c0f009ec2d769e2f1e2571c6dcdb7c320ab702ebbc8a62d8224fb73404f1c701"
-width= 300 align="right">
 
 
 
@@ -84,6 +82,10 @@ _solving problems._
 
 
 # ⚛️ Matemáticas aplicadas
+
+
+  <img src="https://drscdn.500px.org/photo/1061231064/m%3D900/v2?sig=c0f009ec2d769e2f1e2571c6dcdb7c320ab702ebbc8a62d8224fb73404f1c701"
+width= 300 align="right">
 
 > ⚙️🔭🧬🔬⚗️💻 Mathematics is the engine that runs the industrial civilization
 > the language of science and technology
