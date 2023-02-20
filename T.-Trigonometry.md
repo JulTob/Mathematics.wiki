@@ -108,9 +108,11 @@ Las funciones Seno, Coseno, Tangente, Cotangente, Secante y Cosecante son las se
 
 5. Tambien satisface
    - # $sen²x + cos²x = 𝟷$
-   - `sen 0 = cos 𝜋⁄𝟸  = sen 𝜋 = 0` 
-   - Paridad de coseno: `cos(-x) = cos(x)`
-   - Imparidad de seno: `sen(-x) = -sen(x)`
+   - ##  $sen (0) = cos( 𝜋⁄𝟸) = sen (𝜋) = 0$
+   - ## Paridad de coseno: 
+     - ###  $cos(-x) = cos(x)$
+   - ## Imparidad de seno: 
+     - ###  $sen(-x) = -sen(x)$
 
    - Correlaciones: ∀x
       - `sen(x + 𝜋⁄𝟸) = cos(x)`
