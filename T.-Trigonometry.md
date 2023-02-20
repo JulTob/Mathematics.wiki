@@ -36,20 +36,41 @@ $Point(𝒙,𝒚)$
 Makes an angle respect to the origin $(𝟎𝑥,𝟎𝑦)$ such as $𝜃$.
 
 
-```maths
-𝒓 = √(𝒙-𝟎𝑥)²+(𝒚-𝟎𝑦)²] 
-  = √ 𝑐²+𝑠² ] 
+```math
+\begin{split}
 
-𝑐⦨ 𝜃
-𝑠⦬ 𝜃
+𝒓 = \sqrt{(𝒙-𝟎𝑥)²+(𝒚-𝟎𝑦)²}   \\
+  = \sqrt{ 𝑐²+𝑠² }          \\
 
-𝚜𝚒𝚗𝜃 = 𝑠∕𝒓
-𝚌𝚘𝚜𝜃 = 𝑐∕𝒓
-𝚝𝚊𝚗𝜃 = 𝑠∕𝑐
-𝚌𝚘𝚝𝜃 = 𝑐∕𝑠
-𝚌𝚜𝚌𝜃 = 𝒓∕𝑠
-𝚜𝚎𝚌𝜃 = 𝒓∕𝑐
+\end{split}
 ```
+
+
+```math
+\begin{split}
+
+𝑐⦨ 𝜃                     \\
+𝑠⦬ 𝜃                      \\
+
+\end{split}
+```
+
+
+
+```math
+\begin{split}
+
+𝚜𝚒𝚗𝜃 = 𝑠∕𝒓           \\
+𝚌𝚘𝚜𝜃 = 𝑐∕𝒓            \\
+𝚝𝚊𝚗𝜃 = 𝑠∕𝑐             \\
+𝚌𝚘𝚝𝜃 = 𝑐∕𝑠              \\
+𝚌𝚜𝚌𝜃 = 𝒓∕𝑠               \\
+𝚜𝚎𝚌𝜃 = 𝒓∕𝑐                \\
+
+\end{split}
+```
+
+
 
 
 
@@ -60,8 +81,9 @@ alt="Sin"
 align="right"
 style="background-color: white">
 
-
 Las funciones Seno, Coseno, Tangente, Cotangente, Secante y Cosecante son las seis funciones básicas de la trigonometría. De estas además obtenemos sus inversas (o arco). Dándose por entendidas según su relación en círculos y triángulos (venga ya, si no te vas al apartado de Trigonometría, ahora paso), estas son funciones muy interesantes y útiles en el cálculo, dado que tienen propiedades, como la periodicidad, que las hacen muy útiles. Estas son:
+
+
 
 
 
@@ -73,38 +95,49 @@ Las funciones Seno, Coseno, Tangente, Cotangente, Secante y Cosecante son las se
 1. Dominio de definición. _Las funciones seno y coseno están definidas en toda la recta real._
    - `∥sin x∥≤１` 
    - `∥cos x∥≤１`
+
 2. Valores especiales: 
    - `cos 0 = sen 𝜋⁄𝟸 =1` 
    - `cos 𝜋 = -𝟷`
+
 3. Coseno de una diferencia
    - `cos(y-x)= cosy cosx + seny senx`
+
 4. Desigualdad fundamental: _Para 0<x<𝜋⁄𝟸_
-   - `0< cosx < senx⁄x < 𝟷⁄cosx`
-1. Tambien satisface
-   - `sen²x + cos²x = 𝟷`
+   - `0 < cosx < senx⁄x < 𝟷⁄cosx`
+
+5. Tambien satisface
+   - # $sen²x + cos²x = 𝟷$
    - `sen 0 = cos 𝜋⁄𝟸  = sen 𝜋 = 0` 
    - Paridad de coseno: `cos(-x) = cos(x)`
    - Imparidad de seno: `sen(-x) = -sen(x)`
+
    - Correlaciones: ∀x
       - `sen(x + 𝜋⁄𝟸) = cos(x)`
       - `cos(x + 𝜋⁄𝟸) = - sen(x)`
+
    - Periodicidad `Trig(x) = Trig(x+2𝜋)`
       - `sen(x) = sen(x+2𝜋)`
       - `cos(x) = cos(x+2𝜋)`
+
    - Adición
       - `cos(x+y) = cosx cosy - senx seny`
       - `sen(x+y) = senx cosy + cosx seny`
       - `sen(a-b) = sena cosb - cosa senb`
       - `cos(a-b) = cosa cosb + sena senb`
+
    - Diferencia 
       - `senA - senB = 2 sen( [A-B]⁄2 ) cos( [A+B]⁄2)`
       - `cosA - cosB = - 2 sen( [A-B]⁄2 ) sen( [A+B]⁄2)`
+
    - Monotonía: En 𝑥∈[0,𝜋⁄𝟸]
       - sen(x) : Estrictamente creciente 
       - cos(x) : Estrictamente decreciente
+
    - Ángulo Doble
       - `sen 2𝑥 = 2 sen𝑥 cos𝑥`
       - `cos 2𝑥 = cos²𝑥 - sen²𝑥 = 1- 2 sen²𝑥`
+
    - Angulo mitad
       - `cos²(a/2) = [ 1+cos(a)]/2 `
       - `sen²(a/2) = [ 1-cos(a)]/2 `
@@ -120,6 +153,9 @@ Las funciones Seno, Coseno, Tangente, Cotangente, Secante y Cosecante son las se
        - `cos(a+b) + cos(a-b) = 2 cosa cosb ; cosA + cosB = 2 cos( [A + B]/2 ) cos( [A-B]/2 ) `
        - `cos(a+b) - cos(a-b) = -2 sena senb ; cosA - cosB = 2 sen( [A + B]/2 ) sen( [A-B]/2 )    `
 
+   - Cotrigonométrics
+       - $sec²θ - tan²θ = 1$
+       - $csc²θ - cot²θ = 1$
 
 
 
@@ -300,8 +336,7 @@ cos(a+b) = cos a · cos b - sin a · sin b
 Cos² (a) = (1 + cos (2 a) ) / 2
 Sin² (a) = (1 - cos (2 a) ) / 2
 
-sec²θ - tan²θ = 1
-csc²θ - cot²θ = 1
+
 ```
 
 
