@@ -25,7 +25,7 @@
 
   <img src='https://drscdn.500px.org/photo/156643821/m%3D900/v2?sig=2c7787c8c33bbfeb449f158fc0b5d24db4c43b399ce092d07ca496d7ded899ac' width=300 align=right>
 
-> Arithmetics, from the greek `Arithmos` (_number_), is the study of numbers. 
+> Arithmetics, from the greek `Arithmos` (_number_), is the study of numbers and it's operations. 
 
 🐏 It was, probably, the first field to appear in mathematics. It relates to numbers, their meaning, properties, and operations that can be applied to numbers: Addition, subtraction, multiplication, division...
 
