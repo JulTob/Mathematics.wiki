@@ -142,3 +142,17 @@ If we call the Position Point $\color{ProcessBlue}𝖷(x,y,z)$ :
 )
 = 0
 ```
+
+# General Conic Equation
+```math
+\color{Emerald}
+A·x^2 + C·y^2 + Dx + Ey + F = 0
+```
+- $A = 0$  OR  $C=0$ 
+  - Parabola
+- $A = C$ 
+  - Circunference
+- $sign(A) = sign(C)$ 
+  - Elipse
+- $sign(A) = -sign(C)$ 
+  - Hiperbola
