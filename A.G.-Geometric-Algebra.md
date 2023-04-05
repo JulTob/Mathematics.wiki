@@ -1,37 +1,37 @@
 # Vectors
-```Ada
+```math
 𝐯⃗ 
 ```
 Ordered List of elements that are part of a Vector Space.      
-```Ada
+```math
 ⟮𝑣₁,𝑣₂,𝑣₃ .,. 𝑣ₙ⟯ ∈ 𝕌ⁿ
 ```
 
 
 # Length , magnitude, norm
-```
-|𝐯⃗|≔ √∑ 𝑣ₙ²
+```math
+|𝐯⃗|≔ \sqrt{∑ 𝑣ₙ² }
 ```
 
 
 # Vector Space
 Defined from an origin 
-```
+```math
 𝟎⃗
 ```
 
 
 # Unit vector
 
-𝐯̂ :⟶
-*  |𝐯̂|=1
-* 𝐯̂∥𝐯⃗
+$𝐯̂$ :
+* $|𝐯̂|=1$
+* $𝐯̂∥𝐯⃗$
 
 
 # Scaling 
-𝛂𝐯⃗ :⟶
-*  | 𝛂𝐯⃗ |= 𝛂| 𝐯⃗ |
-* 𝛂𝐯⃗ ∥𝐯⃗
+$𝛂𝐯⃗$ :
+* $| 𝛂𝐯⃗ |= 𝛂| 𝐯⃗ |$
+* $𝛂𝐯⃗ ∥𝐯⃗$
 
 # Adding 
 𝐮⃗+𝐯⃗ = 𝐰⃗
@@ -102,4 +102,20 @@ Equation of a Sphere.
 ```math
 \color{Cyan}
 |𝖯-𝖢| = r   ⠀⠀⠀𝖯,𝖢∈ℝⁿ ; r≥0 ∈ℝ
+```
+
+# Straight Line
+Given a Point  $\color{BlueGreen} 𝖯(x_0,y_0,z_0)$ and a vector $\color{CornflowerBlue}𝐯⃗ = ⟨v_x, v_y, v_z⟩$
+a line can be described  by the equations:
+```math
+\left\{\begin{matrix}
+x = x_0 + v_x·t \\
+y = y_0 + v_y·t \\
+z = z_0 + v_z·t 
+\end{matrix}\right.
+```
+Or in general
+```math
+\color{Cyan} 
+ℒ⃗ = {\color{BlueGreen} 𝖯} + {\color{silver}t} · {\color{CornflowerBlue}𝐯⃗}
 ```
