@@ -166,3 +166,20 @@ A·x^2 + Bxy + C·y^2 + Dx + Ey + F = 0
   - Elipse
 - $B^2 - 4AC > 0$ 
   - Hiperbola
+
+
+With $\color{Cerulean}𝖥$ the fixed point, Focus,
+$\color{NavyBlue}𝓁$ the straight line, Directrix,
+and 
+$\color{RedOrange}ℯ$ a factor called Excentricity, 
+then
+the set of all points $\color{ProcessBlue}𝑃$ such as
+```math
+\color{Cyan}
+\frac{
+ distance({\color{ProcessBlue}𝑃}, {\color{Cerulean}𝖥})
+}{
+ distance({\color{ProcessBlue}𝑃}, {\color{NavyBlue}𝓁})
+}
+= {\color{RedOrange}ℯ}
+```
