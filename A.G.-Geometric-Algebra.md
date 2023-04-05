@@ -156,3 +156,13 @@ A·x^2 + C·y^2 + Dx + Ey + F = 0
   - Elipse
 - $sign(A) = -sign(C)$ 
   - Hiperbola
+```math
+\color{Emerald}
+A·x^2 + Bxy + C·y^2 + Dx + Ey + F = 0
+```
+- $B^2 - 4AC = 0$ 
+  - Parabola
+- $B^2 - 4AC < 0$ 
+  - Elipse
+- $B^2 - 4AC > 0$ 
+  - Hiperbola
