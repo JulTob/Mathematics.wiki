@@ -96,10 +96,10 @@ Equation of a Sphere.
 - Centre: $𝖢(h,k,l)$
 - Point: $𝖯(x,y,z)$
 ```math
-\color{Cerulean}
+\color{Cyan}
 (x-h)² + (y-k)² + (z-l)² = r²
 ```
 ```math
-\color{Cerulean}
+\color{Cyan}
 |𝖯-𝖢| = r   ⠀⠀⠀𝖯,𝖢∈ℝⁿ ; r≥0 ∈ℝ
 ```
