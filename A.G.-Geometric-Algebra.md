@@ -119,3 +119,26 @@ Or in general
 \color{Cyan} 
 ℒ⃗ = {\color{BlueGreen} 𝖯} + {\color{silver}t} · {\color{CornflowerBlue}𝐯⃗}
 ```
+
+
+# Plane
+
+Given a Point  $\color{BlueGreen} 𝖯_0(x_0,y_0,z_0)$ of the plane
+and the ___Normal Vector___ to the surface $\color{LightBlue}𝐧⃗ = ⟨n_x, n_y, n_z⟩$
+the Plane is defined by
+```math
+\color{SkyBlue}
+a(x-x_0) + b(y-y_0) + c(z-z_0) = 0
+```
+If we call the Position Point $\color{ProcessBlue}𝖷(x,y,z)$ :
+```math
+\color{SkyBlue}
+{ \color{LightBlue}𝐧⃗ } 
+·
+( 
+{\color{ProcessBlue}𝖷}
+-
+{\color{BlueGreen} 𝖯_0}
+)
+= 0
+```
