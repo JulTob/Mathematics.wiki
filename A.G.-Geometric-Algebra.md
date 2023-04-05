@@ -183,3 +183,7 @@ the set of all points $\color{ProcessBlue}𝑃$ such as
 }
 = {\color{RedOrange}ℯ}
 ```
+With:
+- ${\color{RedOrange}ℯ} = 1$ for Parábolas
+- ${\color{RedOrange}ℯ} < 1$ for Elipses 
+- ${\color{RedOrange}ℯ} > 1$ for Hiperbola 
