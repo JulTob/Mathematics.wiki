@@ -25,7 +25,7 @@
 
   <img src='https://drscdn.500px.org/photo/156643821/m%3D900/v2?sig=2c7787c8c33bbfeb449f158fc0b5d24db4c43b399ce092d07ca496d7ded899ac' width=300 align=right>
 
-> Arithmetics, from the greek $Arithmos$ (_number_), is the study of numbers. 
+> Arithmetics, from the greek $\color{#42BFDD}Arithmos$ (_number_), is the study of $\color{#BBE6E4}numbers$. 
 
 🐏 It was, probably, the first field to appear in mathematics. It relates to numbers, their meaning, properties, and operations that can be applied to numbers: Addition, subtraction, multiplication, division...
 
@@ -36,7 +36,7 @@
 
 # ⚖️ Algebra
 
-> The study of structure. How mathematical models are organised. From the Arabic `Al-Jabr` (_"reallocation"_)
+> The study of structure. How mathematical models are organised. From the Arabic $\color{#4ECDC4}Al‒Jabr$ (_"reallocation"_)
 
 🪬 It uses symbols to represent values, that may be variable. 
 
@@ -71,8 +71,6 @@ width= 300 align="right">
 
 # 📊 Calculus
 
-   <img src="https://drscdn.500px.org/photo/1061239677/m%3D900/v2?sig=0247268e40fef6ae9a906c087fe70035a7b8bf176a770380312584ca7defb0a7"
-width= 300 align="right">
 
 > Discovered by Gottfried Leibniz and Isaac Newton.
 
