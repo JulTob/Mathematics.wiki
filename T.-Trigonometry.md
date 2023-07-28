@@ -4,13 +4,17 @@ alt="DD"
 width= 300
 align="right">
 
-<img width="401" alt="Screenshot 2023-02-20 at 09 20 17" src="https://github.com/JulTob/Mathematics/assets/25106693/1aa27fa1-92a9-4da6-8c85-f30c3d190dca">
+
 
 
 # Trigonometría.
 
 > These “functions” are defined in terms of the sides of a right-angled triangle. We call them O for Opposite a particular angle, A for Adjacent to it, and H for Hypotenuse, the long side. Then sine = O/H, cosine = A/H, and tangent = O/A. An incredible world of relationships comes out of those three simple definitions. Trigonometry was a development of the greatest importance in the progress of mathematics, astronomy and practical arts such as surveying and fortification.
 > The other three functions are easily to be seen to be the reciprocals of the first three. cosec α = H/O = 1/sin α; sec α = H/A = 1/cos α ; cotan α = A/O = 1/tan α.
+
+
+
+<img width="401" alt="Screenshot 2023-02-20 at 09 20 17" src="https://github.com/JulTob/Mathematics/assets/25106693/1aa27fa1-92a9-4da6-8c85-f30c3d190dca">
 
 
 Razones trigonométricas de un ángulo. 
