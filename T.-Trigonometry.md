@@ -366,6 +366,8 @@ Con a expresado en forma de radianes.Siempre.
 
 
  
+<img width="399" alt="Screenshot 2023-02-20 at 09 20 25" src="https://github.com/JulTob/Mathematics/assets/25106693/bdce8ba9-dba4-4f0f-be25-b2c6a52402f6">
+
 
 Trigonometry 
 ⊿⊾∠⩗⩘⪦⪧⦛⦜⦝⦞⦟⦠⦡⦢⦣⦦⦧⦨⦩⦪⦫⦬⦭⦮⦯⧡
