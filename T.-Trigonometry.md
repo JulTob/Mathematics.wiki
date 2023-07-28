@@ -369,6 +369,11 @@ Con a expresado en forma de radianes.Siempre.
 <img width="399" alt="Screenshot 2023-02-20 at 09 20 25" src="https://github.com/JulTob/Mathematics/assets/25106693/bdce8ba9-dba4-4f0f-be25-b2c6a52402f6">
 
 
+<img width="422" alt="Screenshot 2023-02-20 at 09 20 32" src="https://github.com/JulTob/Mathematics/assets/25106693/476ab82e-00ad-4ffd-a4f7-c9d0f91d058e">
+
+
+<img width="363" alt="Screenshot 2023-02-20 at 09 20 53" src="https://github.com/JulTob/Mathematics/assets/25106693/6b6ed11e-5c94-4906-9416-948122e93ef2">
+
 Trigonometry 
 ⊿⊾∠⩗⩘⪦⪧⦛⦜⦝⦞⦟⦠⦡⦢⦣⦦⦧⦨⦩⦪⦫⦬⦭⦮⦯⧡
 △⍋⍙⎖⏅⏃▶︎▷▹◃▿▵△◭◮◬◢◣◤◥◸◹◺◿∆∇⊾⊴⊳⊲⊵⊿⋈⟓⟔⦛⦝⦞⦠⦡⦵⦶⧎⧋⧌⧍⧊⧖⧨⧩╱╲°º۞⊙⊲⊳⊾⊿⌔⍋⍙◌○●◐◑◒◓◴◷◶◵⟁⟑⟳⟲⦛⦝⦞⦠⦡⦢⦥⦤⦣⦵⦶⬤🌐📐📏📶◠◡◜◝◞◟◜◕◴◵◶◕◷◔◗◐◑◒◓◖◌❍◯⥀↺↻⏦⌓⌔⌒⌖⎊⌽⎋◢☸︎⌜⌝⌞⌟⎖〇⤽⤼⤺⤻⟲↺↻〜⦈⦇
