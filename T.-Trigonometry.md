@@ -78,7 +78,7 @@ Makes an angle with respect to the origin $(𝟎𝑥,𝟎𝑦)$ such as $𝜃$.
 \end{split}
 ```
 
-If the point (x,y) of the circle satisfies
+If the point (x,y) of the circle (centered in the origin) satisfies
 $x^2 + y^2 = 1$
 ,then $x=𝑐$ and $y=𝑠$.
 
