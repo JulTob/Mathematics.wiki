@@ -21,7 +21,7 @@
 
 
 
-# 🫘 Arithmetics
+##  🫘 Arithmetics
 
   <img src='https://drscdn.500px.org/photo/156643821/m%3D900/v2?sig=2c7787c8c33bbfeb449f158fc0b5d24db4c43b399ce092d07ca496d7ded899ac' width=300 align=right>
 
@@ -29,12 +29,12 @@
 
 🐏 It was, probably, the first field to appear in mathematics. It relates to numbers, their meaning, properties, and operations that can be applied to numbers: Addition, subtraction, multiplication, division...
 
-💫 Some numbers, such as π or ℯ, have caused a lot of obsessions. People have died over these numbers.
+💫 Some numbers, such as π or ℯ, have caused a lot of obsessions. People have died over these numbers. why? Well, π (pi) is irrational and transcendental, and ℯ (Euler's number) is the base of the natural logarithm and has many important properties in mathematics.
 
 
 
 
-# ⚖️ Algebra
+##  ⚖️ Algebra
 
 > The study of structure. How mathematical models are organised. From the Arabic $\color{#4ECDC4}Al‒Jabr$ (_"reallocation"_)
 
@@ -48,7 +48,7 @@
 
 
 
-# 📏 Geometry
+##  📏 Geometry
    <img src="https://images.unsplash.com/photo-1440342359743-84fcb8c21f21?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
 width= 300 align="right">
 
@@ -57,7 +57,7 @@ width= 300 align="right">
 
 🧩 Studies Shape, size, position, figures...
 
-> ## 📐 Trigonometry
+> ###  📐 Trigonometry
 > * The specific field concerned with triangles.
 
 
@@ -65,28 +65,32 @@ width= 300 align="right">
 
 
 
-# 🍩 Topology
+##  🍩 Topology
 > The study of spaces.
 
 
-# 📊 Calculus
+##  📊 Calculus
 
 
 > Discovered by Gottfried Leibniz and Isaac Newton.
 
-🎢 Concerned with change, rates and accumulation. 
+🎢 Concerned with change, rates, and accumulation. 
+
+⛰️ The two main concepts are differentiation (rates of change) and integration (accumulation).
 
 
 
-# 🔎 Logic
-🏛 The foundation of mathematics. Strongly related to philosophy.
+##  🔎 Logic
+🏛 The foundation of mathematics. Strongly related to philosophy. It deals with the principles of reasoning and inference. In mathematics, logic helps us ensure the soundness of arguments, proofs, and mathematical reasoning, enabling mathematicians to establish the validity of statements and proofs.
+
+🧠 Logical thinking allows mathematicians to create and follow precise steps to arrive at valid conclusions. 
 
 > _In mathematics, the art of asking questions is more valuable than_
 _solving problems._ 
 > - _Georg Cantor_
 
 
-# ⚛️ Matemáticas aplicadas
+# ⚛️ Applied Maths
 
 
   <img src="https://drscdn.500px.org/photo/1061231064/m%3D900/v2?sig=c0f009ec2d769e2f1e2571c6dcdb7c320ab702ebbc8a62d8224fb73404f1c701"
@@ -103,7 +107,7 @@ Math is everywhere
 
 
 ```
-Phones
+Phones (signal processing)
 Airplanes 
 Face recognition 
 Disease spread
