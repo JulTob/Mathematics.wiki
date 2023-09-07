@@ -6,7 +6,7 @@
      - #### [Divisibility & Fractions](https://github.com/JulTob/Mathematics/wiki/0.3.1.-%F0%9F%8C%96-Divisibility-&-Fractions-arithmetics)
      - #### [Exponents](https://github.com/JulTob/Mathematics/wiki/0.3.2.-Ex%E1%B4%A9%E1%B4%8F%C9%B4%E1%B4%87%C9%B4%E1%B4%9B%E1%B4%87%EA%9C%B1)
      - #### [Logarithms](https://github.com/JulTob/Mathematics/wiki/0.3.3.-Logarithms)
-   - Pre-Algebra
+   - ### [Pre-Algebra](https://github.com/JulTob/Mathematics/wiki/0.4.-%F0%9F%8D%8F--P%CA%80%E1%B4%87-A%CA%9F%C9%A2%E1%B4%87%CA%99%CA%80%E1%B4%80)
 
 2. ## Geometry
    - Circles and Angles
