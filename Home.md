@@ -1,3 +1,104 @@
+# Mathematics
+1. ## Fundamentals of Math
+   - Problem Solving
+   - Sets
+   - Basic Arithmetic
+     - Divisibility & Fractions
+     - Exponents
+     - Logarithms
+   - Pre-Algebra
+
+2. ## Geometry
+   - Circles and Angles
+   - Triangles
+   - Polygons
+   - Area
+   - Three-Dimensional Polyhedra
+
+3. ## Algebra
+   - Algebraic Formulas
+   - Vectors
+   - Matrices
+     - Matrix Algebra
+     - Determinant of a Matrix
+     - Inverse Matrices
+     - Matrices of Linear Systems
+   - Vector Spaces
+
+4. ## Calculus
+   - Linear Functions
+   - Absolute Value
+   - Mean Value of a Function
+   - Factorial and Binomial Coefficients
+   - Exponents
+   - Logarithms
+   - Sequences
+   - Real Numbers
+   - Limits
+     - Limits of Functions
+     - L'Hopital's Rule
+   - Topology of ℝ
+   - Continuous Functions
+   - Composite Functions
+   - Differentiable Functions
+   - Integrals
+   - Taylor's Theorem
+
+5. ## Statistics
+   - Variables & Experiments
+   - Data: Range, Mean, Median, Mode
+
+6. ## Applied Mathematics
+
+# Arithmetics
+1. Zero
+2. Fractions
+3. Natural Numbers
+4. Integers
+5. Rational Numbers
+   - Irrational Numbers
+6. Real Numbers
+7. Complex Numbers
+8. Prime Numbers
+
+# Trigonometry
+1. Trigonometric Functions
+2. Trigonometric Identities
+3. Solving Trigonometric Equations
+4. Trigonometric Functions in Real-Life Applications
+
+# Topology
+
+# Logic
+1. Sentential Logic
+2. Categorical Statements
+3. Logical Analysis
+
+# Applied Maths
+1. Algorithms
+2. Geometric Algebra
+3. Abstract Algebra
+4. Linear Systems
+5. Chaos Theory
+6. Calculating Pi
+7. Probability and Statistics
+8. Programming and Optimization
+9. Physics
+   - Waves
+   - Electricity
+
+# Additional Topics 
+1. Language of Mathematics
+2. Matemáticas Discretas (Discrete Mathematics)
+3. Induction
+4. Information Theory
+5. Number Theory
+6. Proofs
+7. Pythagoras' Theorem
+8. Financial Mathematics
+9. Fuzzy Mathematics
+10. History of Mathematics
+
 
 
 
