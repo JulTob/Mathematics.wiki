@@ -5,7 +5,7 @@
    - ### [Basic Arithmetic](https://github.com/JulTob/Mathematics/wiki/0.3.-%E2%9C%8C%F0%9F%8F%BC-Basic-Arithmetics)
      - #### [Divisibility & Fractions](https://github.com/JulTob/Mathematics/wiki/0.3.1.-%F0%9F%8C%96-Divisibility-&-Fractions-arithmetics)
      - #### [Exponents](https://github.com/JulTob/Mathematics/wiki/0.3.2.-Ex%E1%B4%A9%E1%B4%8F%C9%B4%E1%B4%87%C9%B4%E1%B4%9B%E1%B4%87%EA%9C%B1)
-     - Logarithms
+     - #### [Logarithms](https://github.com/JulTob/Mathematics/wiki/0.3.3.-Logarithms)
    - Pre-Algebra
 
 2. ## Geometry
