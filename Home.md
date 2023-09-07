@@ -1,8 +1,8 @@
 # [Mathematics](https://github.com/JulTob/Mathematics/wiki#-mathematics)
 1. ## [Fundamentals of Math](https://github.com/JulTob/Mathematics/wiki/0.-%F0%9F%8F%97--F%E1%B4%9C%C9%B4%E1%B4%85%E1%B4%80%E1%B4%8D%E1%B4%87%C9%B4%E1%B4%9B%E1%B4%80%CA%9F%EA%9C%B1-%E1%B4%8F%EA%9C%B0-M%E1%B4%80%E1%B4%9B%CA%9C#fundamentals-of-math)
-   - [Problem Solving](https://github.com/JulTob/Mathematics/wiki/0.1.-%F0%9F%9B%A0%EF%B8%8F-P%CA%80%E1%B4%8F%CA%99%CA%9F%E1%B4%87%E1%B4%8D-S%E1%B4%8F%CA%9F%E1%B4%A0%C9%AA%C9%B4%C9%A2)
-   - [Sets](https://github.com/JulTob/Mathematics/wiki/0.2.-S%E1%B4%87%E1%B4%9B%EA%9C%B1)
-   - [Basic Arithmetic](https://github.com/JulTob/Mathematics/wiki/0.3.-%E2%9C%8C%F0%9F%8F%BC-Basic-Arithmetics)
+   - ### [Problem Solving](https://github.com/JulTob/Mathematics/wiki/0.1.-%F0%9F%9B%A0%EF%B8%8F-P%CA%80%E1%B4%8F%CA%99%CA%9F%E1%B4%87%E1%B4%8D-S%E1%B4%8F%CA%9F%E1%B4%A0%C9%AA%C9%B4%C9%A2)
+   - ### [Sets](https://github.com/JulTob/Mathematics/wiki/0.2.-S%E1%B4%87%E1%B4%9B%EA%9C%B1)
+   - ### [Basic Arithmetic](https://github.com/JulTob/Mathematics/wiki/0.3.-%E2%9C%8C%F0%9F%8F%BC-Basic-Arithmetics)
      - Divisibility & Fractions
      - Exponents
      - Logarithms
