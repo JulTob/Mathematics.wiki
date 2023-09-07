@@ -8,12 +8,25 @@
      - #### [Logarithms](https://github.com/JulTob/Mathematics/wiki/0.3.3.-Logarithms)
    - ### [Pre-Algebra](https://github.com/JulTob/Mathematics/wiki/0.4.-%F0%9F%8D%8F--P%CA%80%E1%B4%87-A%CA%9F%C9%A2%E1%B4%87%CA%99%CA%80%E1%B4%80)
 
+
+# Arithmetics
+   1. Zero
+   2. Fractions
+   3. Natural Numbers
+   4. Integers
+   5. Rational Numbers
+      - Irrational Numbers
+   6. Real Numbers
+   7. Complex Numbers
+   8. Prime Numbers
+
 1. ## Geometry
    - Circles and Angles
    - Triangles
    - Polygons
    - Area
    - Three-Dimensional Polyhedra
+
 
 3. ## Algebra
    - Algebraic Formulas
@@ -50,16 +63,7 @@
 
 6. ## Applied Mathematics
 
-# Arithmetics
-1. Zero
-2. Fractions
-3. Natural Numbers
-4. Integers
-5. Rational Numbers
-   - Irrational Numbers
-6. Real Numbers
-7. Complex Numbers
-8. Prime Numbers
+
 
 # Trigonometry
 1. Trigonometric Functions
