@@ -9,7 +9,7 @@
    - ### [Pre-Algebra](https://github.com/JulTob/Mathematics/wiki/0.4.-%F0%9F%8D%8F--P%CA%80%E1%B4%87-A%CA%9F%C9%A2%E1%B4%87%CA%99%CA%80%E1%B4%80)
 
 
-# Arithmetics
+1. ## Arithmetics
    1. Zero
    2. Fractions
    3. Natural Numbers
