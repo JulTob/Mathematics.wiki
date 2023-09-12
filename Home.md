@@ -1,7 +1,7 @@
 # [Mathematics](https://github.com/JulTob/Mathematics/wiki#-mathematics)
 0. ## [Fundamentals of Math](https://github.com/JulTob/Mathematics/wiki/0.-%F0%9F%8F%97--F%E1%B4%9C%C9%B4%E1%B4%85%E1%B4%80%E1%B4%8D%E1%B4%87%C9%B4%E1%B4%9B%E1%B4%80%CA%9F%EA%9C%B1-%E1%B4%8F%EA%9C%B0-M%E1%B4%80%E1%B4%9B%CA%9C)
 
-1. ## Mathematical Language & Logic
+1. ## [Mathematical Language & Logic](https://github.com/JulTob/Mathematics/wiki/1.--%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%8F%AB-Mathematical-Language)
 
 1. ## Arithmetics
 
