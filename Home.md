@@ -62,9 +62,17 @@ width= 300 align="right">
 
 3. ## [Functions](https://github.com/JulTob/Mathematics/wiki/5.-%F0%9F%92%89-Functions)
 
-4. ## Calculus
+4. ## 📊Calculus
 
-5. ## Topology
+   > Discovered by Gottfried Leibniz and Isaac Newton.
+
+   🎢 Concerned with change, rates, and accumulation. 
+
+   ⛰️ The two main concepts are differentiation (rates of change) and integration (accumulation).
+
+5. ## 🍩 Topology
+
+   > The study of spaces.
 
 5. ## Probability and Statistics
 
@@ -113,18 +121,9 @@ width= 300 align="right">
 
 
 
-##  🍩 Topology
-> The study of spaces.
 
 
-##  📊 Calculus
 
-
-> Discovered by Gottfried Leibniz and Isaac Newton.
-
-🎢 Concerned with change, rates, and accumulation. 
-
-⛰️ The two main concepts are differentiation (rates of change) and integration (accumulation).
 
 
 
