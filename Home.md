@@ -9,7 +9,7 @@
 
 1. ## Geometry
 
-2. # Trigonometry
+2. ###  Trigonometry
 
 3. ## Algebra
 
