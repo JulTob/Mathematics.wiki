@@ -9,7 +9,7 @@
 
 2. ###  [Trigonometry](https://github.com/JulTob/Mathematics/wiki/3T.-Trigonometry)
 
-3. ## Algebra
+3. ## [Algebra](https://github.com/JulTob/Mathematics/wiki/4.-Algebra)
 
 4. ## Calculus
 
