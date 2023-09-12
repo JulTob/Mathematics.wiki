@@ -19,13 +19,29 @@
 
 1. ## [Mathematical Language & Logic](https://github.com/JulTob/Mathematics/wiki/1.--%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%8F%AB-Mathematical-Language)
 
-1. ## [Arithmetics](https://github.com/JulTob/Mathematics/wiki/2.-Arithmetics)
+1. ## 🫘 [Arithmetics](https://github.com/JulTob/Mathematics/wiki/2.-Arithmetics)
+
+    <img src='https://drscdn.500px.org/photo/156643821/m%3D900/v2?sig=2c7787c8c33bbfeb449f158fc0b5d24db4c43b399ce092d07ca496d7ded899ac' width=300 align=right>
+
+    > Arithmetics, from the greek $\color{#42BFDD}Arithmos$ (_number_), is the study of $\color{#BBE6E4}numbers$. 
+
+    🐏 It was, probably, the first field to appear in mathematics. It relates to numbers, their meaning, properties, and operations that can be applied to numbers: Addition, subtraction, multiplication, division...
+
+     💫 Some numbers, such as π or ℯ, have caused a lot of obsessions. People have died over these numbers. why? Well, π (pi) is irrational and transcendental, and ℯ (Euler's number) is the base of the natural logarithm and has many important properties in mathematics.
 
 1. ## [Geometry](https://github.com/JulTob/Mathematics/wiki/3.-%F0%9F%93%90-G%E1%B4%87%E1%B4%8F%E1%B4%8D%E1%B4%87%E1%B4%9B%CA%80y)
 
 2. ###  [Trigonometry](https://github.com/JulTob/Mathematics/wiki/3T.-Trigonometry)
 
-3. ## [Algebra](https://github.com/JulTob/Mathematics/wiki/4.-Algebra)
+3. ## ⚖️ [Algebra](https://github.com/JulTob/Mathematics/wiki/4.-Algebra)
+
+    > The study of structure. How mathematical models are organised. From the Arabic $\color{#4ECDC4}Al‒Jabr$ (_"reallocation"_)
+
+    🪬 It uses symbols to represent values, that may be variable. 
+
+    👁 It explores the rules of mathematics.
+
+    🎯 It also helps to discover the behaviour of equations.
 
 3. ## [Functions](https://github.com/JulTob/Mathematics/wiki/5.-%F0%9F%92%89-Functions)
 
@@ -63,28 +79,11 @@
 
 
 
-##  🫘 Arithmetics
-
-  <img src='https://drscdn.500px.org/photo/156643821/m%3D900/v2?sig=2c7787c8c33bbfeb449f158fc0b5d24db4c43b399ce092d07ca496d7ded899ac' width=300 align=right>
-
-> Arithmetics, from the greek $\color{#42BFDD}Arithmos$ (_number_), is the study of $\color{#BBE6E4}numbers$. 
-
-🐏 It was, probably, the first field to appear in mathematics. It relates to numbers, their meaning, properties, and operations that can be applied to numbers: Addition, subtraction, multiplication, division...
-
-💫 Some numbers, such as π or ℯ, have caused a lot of obsessions. People have died over these numbers. why? Well, π (pi) is irrational and transcendental, and ℯ (Euler's number) is the base of the natural logarithm and has many important properties in mathematics.
 
 
 
 
-##  ⚖️ Algebra
 
-> The study of structure. How mathematical models are organised. From the Arabic $\color{#4ECDC4}Al‒Jabr$ (_"reallocation"_)
-
-🪬 It uses symbols to represent values, that may be variable. 
-
-👁 It explores the rules of mathematics.
-
-🎯 It also helps to discover the behaviour of equations.
 
 
 
