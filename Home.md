@@ -3,7 +3,7 @@
 
 1. ## [Mathematical Language & Logic](https://github.com/JulTob/Mathematics/wiki/1.--%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%8F%AB-Mathematical-Language)
 
-1. ## Arithmetics
+1. ## [Arithmetics](https://github.com/JulTob/Mathematics/wiki/2.-Arithmetics)
 
 1. ## Geometry
 
