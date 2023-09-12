@@ -7,7 +7,7 @@
 
 1. ## [Geometry](https://github.com/JulTob/Mathematics/wiki/3.-%F0%9F%93%90-G%E1%B4%87%E1%B4%8F%E1%B4%8D%E1%B4%87%E1%B4%9B%CA%80y)
 
-2. ###  Trigonometry
+2. ###  [Trigonometry](https://github.com/JulTob/Mathematics/wiki/3T.-Trigonometry)
 
 3. ## Algebra
 
