@@ -1,4 +1,20 @@
-# [Mathematics](https://github.com/JulTob/Mathematics/wiki#-mathematics)
+# [🧮 Mathematics](https://github.com/JulTob/Mathematics/wiki#-mathematics) 
+
+  <img src='https://upload.wikimedia.org/wikipedia/commons/9/91/Head_of_Ptolemy_II_or_III_MET_EG66.99.134.jpeg' width=150 align=right>
+
+>  _"There’s no royal road to mathematics."_   
+>  - 𓁞 Euclides to the pharao Ptolemy I of Egypt 𓁛
+
+
+🦋 _The study of emergent properties, such as patterns and relationships._
+
+🌪 Mathematics answers questions with **definite** answers.
+
+🔭 We don’t decide if it’s true, we decide to ask the question.
+
+🔩 Axioms are built, and the rest is discovered.
+
+
 0. ## [Fundamentals of Math](https://github.com/JulTob/Mathematics/wiki/0.-%F0%9F%8F%97--F%E1%B4%9C%C9%B4%E1%B4%85%E1%B4%80%E1%B4%8D%E1%B4%87%C9%B4%E1%B4%9B%E1%B4%80%CA%9F%EA%9C%B1-%E1%B4%8F%EA%9C%B0-M%E1%B4%80%E1%B4%9B%CA%9C)
 
 1. ## [Mathematical Language & Logic](https://github.com/JulTob/Mathematics/wiki/1.--%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%8F%AB-Mathematical-Language)
@@ -37,27 +53,12 @@
 6. ### Proofs
 8. ###  Financial Mathematics
 9. ### Fuzzy Mathematics
-10. ###  History of Mathematics
+10. ###  [History of Mathematics](https://github.com/JulTob/Mathematics/wiki/%F0%9D%93%97.-History)
 
 
 
 
 
-# 🧮 Mathematics
-
-  <img src='https://upload.wikimedia.org/wikipedia/commons/9/91/Head_of_Ptolemy_II_or_III_MET_EG66.99.134.jpeg' width=150 align=right>
-
->  _"There’s no royal road to mathematics."_   
->  - 𓁞 Euclides to the pharao Ptolemy I of Egypt 𓁛
-
-
-🦋 _The study of emergent properties, such as patterns and relationships._
-
-🌪 Mathematics answers questions with **definite** answers.
-
-🔭 We don’t decide if it’s true, we decide to ask the question.
-
-🔩 Axioms are built, and the rest is discovered.
 
 
 
