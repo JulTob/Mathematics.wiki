@@ -11,6 +11,8 @@
 
 3. ## [Algebra](https://github.com/JulTob/Mathematics/wiki/4.-Algebra)
 
+3. ## [Functions](https://github.com/JulTob/Mathematics/wiki/5.-%F0%9F%92%89-Functions)
+
 4. ## Calculus
 
 5. ## Topology
