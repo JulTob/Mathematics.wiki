@@ -17,7 +17,14 @@
 
 0. ## [Fundamentals of Math](https://github.com/JulTob/Mathematics/wiki/0.-%F0%9F%8F%97--F%E1%B4%9C%C9%B4%E1%B4%85%E1%B4%80%E1%B4%8D%E1%B4%87%C9%B4%E1%B4%9B%E1%B4%80%CA%9F%EA%9C%B1-%E1%B4%8F%EA%9C%B0-M%E1%B4%80%E1%B4%9B%CA%9C)
 
-1. ## [Mathematical Language & Logic](https://github.com/JulTob/Mathematics/wiki/1.--%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%8F%AB-Mathematical-Language)
+1. ## 🔎[Mathematical Language & Logic](https://github.com/JulTob/Mathematics/wiki/1.--%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%8F%AB-Mathematical-Language)
+
+   🏛 The foundation of mathematics. Strongly related to philosophy. It deals with the principles of reasoning and inference. In mathematics, logic helps us ensure the soundness of arguments, proofs, and mathematical reasoning, enabling mathematicians to establish the validity of statements and proofs.
+
+    🧠 Logical thinking allows mathematicians to create and follow precise steps to arrive at valid conclusions. 
+
+    > _In mathematics, the art of asking questions is more valuable than_ _solving problems._ 
+    > - _Georg Cantor_
 
 1. ## 🫘 [Arithmetics](https://github.com/JulTob/Mathematics/wiki/2.-Arithmetics)
 
@@ -121,14 +128,6 @@ width= 300 align="right">
 
 
 
-##  🔎 Logic
-🏛 The foundation of mathematics. Strongly related to philosophy. It deals with the principles of reasoning and inference. In mathematics, logic helps us ensure the soundness of arguments, proofs, and mathematical reasoning, enabling mathematicians to establish the validity of statements and proofs.
-
-🧠 Logical thinking allows mathematicians to create and follow precise steps to arrive at valid conclusions. 
-
-> _In mathematics, the art of asking questions is more valuable than_
-_solving problems._ 
-> - _Georg Cantor_
 
 
 # ⚛️ Applied Maths
