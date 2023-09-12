@@ -1,113 +1,43 @@
 # [Mathematics](https://github.com/JulTob/Mathematics/wiki#-mathematics)
 0. ## [Fundamentals of Math](https://github.com/JulTob/Mathematics/wiki/0.-%F0%9F%8F%97--F%E1%B4%9C%C9%B4%E1%B4%85%E1%B4%80%E1%B4%8D%E1%B4%87%C9%B4%E1%B4%9B%E1%B4%80%CA%9F%EA%9C%B1-%E1%B4%8F%EA%9C%B0-M%E1%B4%80%E1%B4%9B%CA%9C#fundamentals-of-math)
-   - ### [Problem Solving](https://github.com/JulTob/Mathematics/wiki/0.1.-%F0%9F%9B%A0%EF%B8%8F-P%CA%80%E1%B4%8F%CA%99%CA%9F%E1%B4%87%E1%B4%8D-S%E1%B4%8F%CA%9F%E1%B4%A0%C9%AA%C9%B4%C9%A2)
-   - ### [Sets](https://github.com/JulTob/Mathematics/wiki/0.2.-S%E1%B4%87%E1%B4%9B%EA%9C%B1)
-   - ### [Basic Arithmetic](https://github.com/JulTob/Mathematics/wiki/0.3.-%E2%9C%8C%F0%9F%8F%BC-Basic-Arithmetics)
-     - #### [Exponents](https://github.com/JulTob/Mathematics/wiki/0.3.2.-Ex%E1%B4%A9%E1%B4%8F%C9%B4%E1%B4%87%C9%B4%E1%B4%9B%E1%B4%87%EA%9C%B1)
-     - #### [Logarithms](https://github.com/JulTob/Mathematics/wiki/0.3.3.-Logarithms)
-   - ### [Pre-Algebra](https://github.com/JulTob/Mathematics/wiki/0.4.-%F0%9F%8D%8F--P%CA%80%E1%B4%87-A%CA%9F%C9%A2%E1%B4%87%CA%99%CA%80%E1%B4%80)
-
 
 1. ## Mathematical Language
-   - Logic
-   - Sentential Logic
-   - Categorical Statements
-   - Logical Analysis
-   - Fuzzy Logic
+
+1. ## Language of Mathematics & Logics
 
 1. ## Arithmetics
-   1. Zero
-   2. Fractions
-   3. Natural Numbers
-   4. Integers
-   5. Rational Numbers
-      - Irrational Numbers
-   6. Real Numbers
-   7. Complex Numbers
-   8. Prime Numbers
 
 1. ## Geometry
-   - Circles and Angles
-   - Triangles
-   - Polygons
-   - Area
-   - Three-Dimensional Polyhedra
 
+2. # Trigonometry
 
 3. ## Algebra
-   - Algebraic Formulas
-   - Vectors
-   - Matrices
-     - Matrix Algebra
-     - Determinant of a Matrix
-     - Inverse Matrices
-     - Matrices of Linear Systems
-   - Vector Spaces
 
 4. ## Calculus
-   - Linear Functions
-   - Absolute Value
-   - Mean Value of a Function
-   - Factorial and Binomial Coefficients
-   - Exponents
-   - Logarithms
-   - Sequences
-   - Real Numbers
-   - Limits
-     - Limits of Functions
-     - L'Hopital's Rule
-   - Topology of ℝ
-   - Continuous Functions
-   - Composite Functions
-   - Differentiable Functions
-   - Integrals
-   - Taylor's Theorem
 
-5. ## Statistics
-   - Variables & Experiments
-   - Data: Range, Mean, Median, Mode
+5. ## Topology
 
-6. ## Applied Mathematics
+5. ## Probability and Statistics
 
+1. ###  Algorithms
 
+2. ### Geometric Algebra
+3. ### Abstract Algebra
+4. ###  Linear Systems
+5. ### Chaos Theory
+6. ### Applied Maths
+8. ###  Programming and Optimization
+9. ### Physics
 
-# Trigonometry
-1. Trigonometric Functions
-2. Trigonometric Identities
-3. Solving Trigonometric Equations
-4. Trigonometric Functions in Real-Life Applications
+2. ### Discrete Mathematics
+5. ### Number Theory
+3. ### Induction
+4. ### Information Theory
 
-# Topology
-
-# Logic
-1. Sentential Logic
-2. Categorical Statements
-3. Logical Analysis
-
-# Applied Maths
-1. Algorithms
-2. Geometric Algebra
-3. Abstract Algebra
-4. Linear Systems
-5. Chaos Theory
-6. Calculating Pi
-7. Probability and Statistics
-8. Programming and Optimization
-9. Physics
-   - Waves
-   - Electricity
-
-# Additional Topics 
-1. Language of Mathematics
-2. Matemáticas Discretas (Discrete Mathematics)
-3. Induction
-4. Information Theory
-5. Number Theory
-6. Proofs
-7. Pythagoras' Theorem
-8. Financial Mathematics
-9. Fuzzy Mathematics
-10. History of Mathematics
+6. ### Proofs
+8. ###  Financial Mathematics
+9. ### Fuzzy Mathematics
+10. ###  History of Mathematics
 
 
 
