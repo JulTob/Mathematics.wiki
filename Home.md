@@ -62,7 +62,7 @@ width= 300 align="right">
 
 3. ## [Functions](https://github.com/JulTob/Mathematics/wiki/5.-%F0%9F%92%89-Functions)
 
-4. ## 📊Calculus
+4. ## [📊Calculus](https://github.com/JulTob/Mathematics/wiki/6.-Calculus)
 
    > Discovered by Gottfried Leibniz and Isaac Newton.
 
