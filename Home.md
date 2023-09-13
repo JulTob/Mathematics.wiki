@@ -84,7 +84,7 @@ width= 300 align="right">
 5. ### Chaos Theory
 6. ### Applied Maths
 8. ###  Programming and Optimization
-9. ### Physics
+9. ### [Physics](https://github.com/JulTob/Mathematics/wiki/%F0%9D%9C%91.-Physics)
 
 2. ### Discrete Mathematics
 5. ### Number Theory
