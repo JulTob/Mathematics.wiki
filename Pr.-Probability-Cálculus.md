@@ -389,3 +389,48 @@ Usando la fórmula:
 Por lo tanto, hay una probabilidad de $\( \frac{2}{3} \)$ de que el estudiante seleccionado lleve gafas o zapatos rojos (o ambos).
 
 Estas fórmulas son muy útiles, especialmente cuando tratas con eventos complejos y superpuestos en problemas de probabilidad.
+
+# Extensiones del modelo matemático
+
+Esto se refieren a cómo podemos ampliar y adaptar el modelo básico de probabilidad para tratar con situaciones más complejas o con ciertas características específicas que no se abordan en el marco básico.
+
+### 1. **Probabilidades Condicionadas**:
+Una de las extensiones más comunes y útiles del modelo básico es la idea de probabilidad condicionada. La probabilidad condicionada de un evento $\(A\)$ dado que otro evento $\(B\)$ ha ocurrido se denota por $\(P(A|B)\)$ y se define como:
+
+```math
+[ P(A|B) = \frac{P(A \cap B)}{P(B)} ]
+```
+siempre que
+```math
+ (P(B) > 0)
+```
+
+Esta fórmula nos dice cómo reevaluar la probabilidad de $\(A\)$ en función de la nueva información de que $\(B\)$ ha ocurrido.
+
+### 2. **Teorema de Bayes**:
+El teorema de Bayes es una herramienta poderosa que relaciona las probabilidades condicionadas de dos eventos. Se basa en la definición de probabilidad condicionada y se formula como:
+```math
+[ P(A|B) = \frac{P(B|A) \cdot P(A)}{P(B)} ]
+```
+
+Este teorema es fundamental en estadística bayesiana y tiene aplicaciones en una amplia variedad de campos.
+
+### 3. **Independencia**:
+
+Dos eventos $\(A\)$ y $\(B\)$ son independientes si y solo si:
+
+```math
+[ P(A \cap B) = P(A) \cdot P(B) ]
+```
+Esto significa que la ocurrencia de $\(A\)$ no afecta la probabilidad de $\(B\)$ , y viceversa.
+
+### 4. **Variables Aleatorias**:
+Una variable aleatoria es una función que asigna un valor numérico a cada resultado en el espacio muestral. Esta extensión nos permite trabajar con valores numéricos asociados a eventos aleatorios, lo que facilita el análisis y el cálculo en muchos problemas prácticos.
+
+### 5. **Esperanza y Varianza**:
+La esperanza (o valor esperado) y la varianza son medidas que describen las características de las distribuciones de probabilidad de las variables aleatorias. La esperanza nos da una idea del "valor promedio" de una variable aleatoria, mientras que la varianza nos dice cuánto se desvía esta variable de su promedio.
+
+### 6. **Distribuciones Conjuntas**:
+A veces, estamos interesados en cómo se relacionan varias variables aleatorias entre sí. Las distribuciones conjuntas nos permiten estudiar la probabilidad de que varias variables aleatorias tomen valores específicos simultáneamente.
+
+Estas son solo algunas de las extensiones más comunes del modelo matemático de probabilidad. Estas herramientas y conceptos amplían nuestra capacidad para modelar y analizar una amplia variedad de situaciones aleatorias en la vida real y en la investigación.
