@@ -434,3 +434,62 @@ La esperanza (o valor esperado) y la varianza son medidas que describen las cara
 A veces, estamos interesados en cómo se relacionan varias variables aleatorias entre sí. Las distribuciones conjuntas nos permiten estudiar la probabilidad de que varias variables aleatorias tomen valores específicos simultáneamente.
 
 Estas son solo algunas de las extensiones más comunes del modelo matemático de probabilidad. Estas herramientas y conceptos amplían nuestra capacidad para modelar y analizar una amplia variedad de situaciones aleatorias en la vida real y en la investigación.
+
+# Probabilidad condicionada
+
+La probabilidad condicionada es un concepto central en la teoría de la probabilidad y se utiliza para revisar o actualizar las probabilidades basadas en nueva información.
+
+La **probabilidad condicionada** de un evento $\(A\)$ dado que otro evento $\(B\)$ ha ocurrido se denota $\(P(A|B)\)$ y se define como:
+
+```math
+[ P(A|B) = \frac{P(A \cap B)}{P(B)} ]
+```
+
+Aquí, $\(P(B) > 0\)$ es esencial para que la definición tenga sentido.
+
+#### Interpretación:
+
+Imagina que tienes un saco lleno de bolas de colores. Si te preguntas cuál es la probabilidad de sacar una bola roja, calcularías la proporción de bolas rojas en relación con todas las bolas en el saco.
+
+Sin embargo, si te dijera que ya he observado que la bola seleccionada es brillante (y solo algunas bolas rojas y otras bolas de otros colores son brillantes), entonces la probabilidad de que la bola sea roja podría cambiar. Ahora **solo considerarías las bolas brillantes** en el saco y calcularías la proporción de bolas rojas brillantes **en relación con todas las bolas brillantes**. Eso es esencialmente la probabilidad condicionada.
+
+### Propiedades:
+
+1. **Multiplicativa**:
+```math
+[ P(A \cap B) = P(A|B) \cdot P(B) = P(B|A) \cdot P(A) ]
+```
+Esto significa que la probabilidad de que ambos $\(A\)$ y $\(B\)$ ocurran es igual a la probabilidad de $\(A\)$ dado $\(B\)$ multiplicado por la probabilidad de $\(B\)$ .
+
+2. **Ley Total de la Probabilidad**:
+Si tenemos un conjunto $\( \{ B_1, B_2, \dots, B_n \} \)$ de eventos mutuamente excluyentes y exhaustivos (es decir, uno y solo uno de ellos puede ocurrir y su unión es el espacio muestral completo), entonces para cualquier evento $\(A\)$ :
+```math
+[ P(A) = \sum_{i=1}^{n} P(A|B_i) \cdot P(B_i) ]
+```
+
+3. **Teorema de Bayes**:
+Es una consecuencia directa de la definición de probabilidad condicionada. Permite invertir las condiciones en una probabilidad condicional:
+
+```math
+[ P(A|B) = \frac{P(B|A) \cdot P(A)}{P(B)} ]
+```
+
+Aquí, $\(P(B) \)$ puede calcularse utilizando la Ley Total de la Probabilidad si es necesario.
+
+#### Ejemplo:
+
+Supongamos que una enfermedad rara afecta al 1% de una población $(\(P(D)=0.01\))$ . Hay una prueba para detectar la enfermedad, pero la prueba no es perfecta. Si una persona tiene la enfermedad, la prueba da positivo el 99% de las veces $(\(P(\text{Positivo}|D) = 0.99\))$ . Sin embargo, la prueba también da falsos positivos en el 2% de los casos en personas que no tienen la enfermedad $(\(P(\text{Positivo}|\text{No D}) = 0.02\))$.
+
+Si una persona da positivo en la prueba, ¿cuál es la probabilidad de que realmente tenga la enfermedad? Usando el Teorema de Bayes:
+
+```math
+[ P(D|\text{Positivo}) = \frac{P(\text{Positivo}|D) \cdot P(D)}{P(\text{Positivo})} \]
+```
+Donde:
+```math
+[ P(\text{Positivo}) = P(\text{Positivo}|D) \cdot P(D) + P(\text{Positivo}|\text{No D}) \cdot P(\text{No D}) ]
+```
+
+Al resolver, obtendrás la probabilidad de que alguien con un resultado positivo realmente tenga la enfermedad, y verás que no es tan alta como podrías inicialmente pensar.
+
+En resumen, la probabilidad condicionada nos permite actualizar nuestras creencias basadas en nueva información, y es una herramienta fundamental en estadísticas, ciencias de la información, y muchas otras áreas.
