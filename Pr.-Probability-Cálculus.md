@@ -535,3 +535,60 @@ Donde:
 Por lo tanto, si una persona obtiene un resultado positivo en la prueba, hay aproximadamente un (33.31%) de probabilidad de que realmente tenga la enfermedad. Esto es significativamente más bajo que lo que podríamos asumir inicialmente basándonos solo en la precisión de la prueba (99%) , y destaca la importancia de considerar la prevalencia de la enfermedad y la tasa de falsos positivos al interpretar los resultados de la prueba.
 
 En resumen, la probabilidad condicionada nos permite actualizar nuestras creencias basadas en nueva información, y es una herramienta fundamental en estadísticas, ciencias de la información, y muchas otras áreas.
+
+
+
+***
+
+
+# Variable Aleatoria
+
+Una **variable aleatoria** es una función que asigna un valor numérico a cada resultado en un espacio muestral. Básicamente, es una manera de representar numéricamente los resultados de un experimento aleatorio.
+
+Las variables aleatorias pueden ser de dos tipos:
+
+1. **Discreta**: Toma un número finito o un número infinito contable de valores. Por ejemplo, el número de veces que sale cara al lanzar una moneda 10 veces es una variable aleatoria discreta.
+
+2. **Continua**: Toma un rango infinito no contable de valores. Por ejemplo, la cantidad de lluvia que cae en un día es una variable aleatoria continua.
+
+### Distribución de Probabilidad
+
+Asociado a cada variable aleatoria hay una **distribución de probabilidad** que describe la probabilidad de que la variable aleatoria tome un valor específico.
+
+1. **Función de Probabilidad de Masa (fpm)**: Para variables aleatorias discretas, es una función que asigna a cada posible valor de la variable aleatoria una probabilidad.
+```math
+[ P(X = x_i) = p_i ]
+```
+Donde $\( p_i \)$ es la probabilidad de que $\(X\)$ tome el valor $\(x_i\)$ .
+
+2. **Función de Densidad de Probabilidad (fdp)**: Para variables aleatorias continuas, describe la probabilidad relativa de que la variable aleatoria tome un valor dado. Toma en cuenta que para variables continuas, la probabilidad en un punto específico es cero; en cambio, nos enfocamos en la probabilidad en intervalos.
+```math
+[ P(a \leq X \leq b) = \int_a^b f(x) \, dx ]
+```
+Donde $\( f(x) \)$ es la $fdp$ .
+
+3. **Función de Distribución Acumulativa (FDA)**: Esta función nos dice la probabilidad de que la variable aleatoria tome un valor menor o igual a un valor dado.
+```math
+[ F(x) = P(X \leq x) ]
+```
+
+Para variables discretas, es la suma acumulativa de la $fpm$ . Para variables continuas, es la integral de la $fdp$ .
+
+### Ejemplo:
+
+Imagina que lanzas un dado justo de seis caras. Define $\(X\)$ como el valor que obtienes al lanzar el dado.
+
+1. **Variable Aleatoria**: $\(X\)$ puede tomar valores en el conjunto $\(\{1,2,3,4,5,6\}\)$ .
+
+2. **Función de Probabilidad de Masa $(fpm)$ **:
+```math
+[ P(X = x_i) = \frac{1}{6} ]
+```
+Para cualquier $\(x_i\)$ en $\(\{1,2,3,4,5,6\}\)$ .
+
+3. **Función de Distribución Acumulativa $(FDA)$ :**
+```math
+[ F(3) = P(X \leq 3) = P(X=1) + P(X=2) + P(X=3) = \frac{1}{6} + \frac{1}{6} + \frac{1}{6} = \frac{1}{2} ]
+```
+
+En resumen, una variable aleatoria nos ayuda a cuantificar los resultados de experimentos aleatorios y sus distribuciones asociadas nos permiten entender cómo se distribuyen las probabilidades de estos resultados. Las variables aleatorias y sus distribuciones son fundamentales en estadística y en la modelización de procesos estocásticos en diversas disciplinas.
