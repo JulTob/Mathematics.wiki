@@ -490,6 +490,48 @@ Donde:
 [ P(\text{Positivo}) = P(\text{Positivo}|D) \cdot P(D) + P(\text{Positivo}|\text{No D}) \cdot P(\text{No D}) ]
 ```
 
-Al resolver, obtendrás la probabilidad de que alguien con un resultado positivo realmente tenga la enfermedad, y verás que no es tan alta como podrías inicialmente pensar.
+Vamos a resolverlo paso a paso.
+
+#### Datos del problema:
+1. Probabilidad de tener la enfermedad: $\(P(D) = 0.01\)$
+2. Probabilidad de que la prueba dé positivo si tienes la enfermedad: $\(P(\text{Positivo}|D) = 0.99\)$
+3. Probabilidad de que la prueba dé positivo si NO tienes la enfermedad (falso positivo): $\(P(\text{Positivo}|\text{No D}) = 0.02\)$
+
+Estamos interesados en la probabilidad de que alguien realmente tenga la enfermedad si la prueba da positivo: $\(P(D|\text{Positivo})\)$ .
+
+#### Teorema de Bayes:
+```math
+[ P(D|\text{Positivo}) = \frac{P(\text{Positivo}|D) \cdot P(D)}{P(\text{Positivo})} \]
+```
+
+Donde:
+```math
+[ P(\text{Positivo}) = P(\text{Positivo}|D) \cdot P(D) + P(\text{Positivo}|\text{No D}) \cdot P(\text{No D}) ]
+```
+
+#### Paso 1: Calculemos \(P(\text{Positivo})\)
+```math
+[ P(\text{Positivo}) = 0.99 \times 0.01 + 0.02 \times 0.99 ]
+```
+```math
+[ P(\text{Positivo}) = 0.0099 + 0.0198 ]
+```
+```math
+[ P(\text{Positivo}) = 0.0297 ]
+```
+
+#### Paso 2: Usando la fórmula del Teorema de Bayes:
+
+```math
+[ P(D|\text{Positivo}) = \frac{0.99 \times 0.01}{0.0297} ]
+```
+```math
+[ P(D|\text{Positivo}) = \frac{0.0099}{0.0297} ]
+```
+```math
+[ P(D|\text{Positivo}) \approx 0.3331 ]
+```
+
+Por lo tanto, si una persona obtiene un resultado positivo en la prueba, hay aproximadamente un $\(33.31\%\)$ de probabilidad de que realmente tenga la enfermedad. Esto es significativamente más bajo que lo que podríamos asumir inicialmente basándonos solo en la precisión de la prueba $(\(99\%\))$ , y destaca la importancia de considerar la prevalencia de la enfermedad y la tasa de falsos positivos al interpretar los resultados de la prueba.
 
 En resumen, la probabilidad condicionada nos permite actualizar nuestras creencias basadas en nueva información, y es una herramienta fundamental en estadísticas, ciencias de la información, y muchas otras áreas.
