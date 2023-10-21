@@ -339,3 +339,53 @@ Imagina que lanzas un dado de seis caras.
 ```
 
 Estas reglas y propiedades nos aseguran que las probabilidades que asignamos tienen sentido y son coherentes. Nos dan un marco para razonar lógicamente acerca de eventos inciertos y sus posibilidades relativas de ocurrencia.
+
+# Las fórmulas de inclusión-exclusión
+
+Las fórmulas de inclusión-exclusión son herramientas matemáticas que nos permiten calcular la probabilidad de la unión de varios eventos, especialmente cuando estos eventos se superponen.
+
+La idea básica detrás de estas fórmulas es considerar todas las formas posibles en que los eventos pueden ocurrir, pero evitando contar las superposiciones más de una vez.
+
+### Fórmulas de Inclusión-Exclusión
+
+**Para dos eventos $(A)$ y $(B)$ :**
+
+La probabilidad de que ocurra $(A)$ o $(B)$ (o ambos) es la suma de sus probabilidades individuales menos la probabilidad de que ocurran ambos al mismo tiempo (la intersección).
+
+```math
+[ P(A \cup B) = P(A) + P(B) - P(A \cap B) ]
+```
+
+**Para tres eventos $(A)$ , $(B)$ , y $(C)$ :**
+
+```math
+[ P(A \cup B \cup C) = P(A) + P(B) + P(C) - P(A \cap B) - P(A \cap C) - P(B \cap C) + P(A \cap B \cap C) ]
+```
+
+La idea general detrás de estas fórmulas es:
+- Primero, **incluyes** las probabilidades de los eventos individuales.
+- Luego, **excluyes** las probabilidades de las intersecciones de dos eventos (para evitar contarlas dos veces).
+- Si estás considerando tres eventos, finalmente **reincluyes** la probabilidad de que los tres eventos ocurran al mismo tiempo (porque la excluiste demasiado al restar las intersecciones de dos eventos).
+
+Esta alternancia entre inclusión y exclusión continúa para más eventos.
+
+### Ejemplo con dos eventos:
+
+Imagina que estás en una clase con 30 estudiantes. 
+- 15 estudiantes llevan gafas.
+- 10 estudiantes llevan zapatos rojos.
+- 5 estudiantes llevan gafas y zapatos rojos al mismo tiempo.
+
+Si eliges a un estudiante al azar, ¿cuál es la probabilidad de que lleve gafas o zapatos rojos (o ambos)?
+
+Usando la fórmula:
+```math
+[ P(\text{Gafas} \cup \text{Zapatos Rojos}) = P(\text{Gafas}) + P(\text{Zapatos Rojos}) - P(\text{Gafas} \cap \text{Zapatos Rojos}) ]
+```
+```math
+[ = \frac{15}{30} + \frac{10}{30} - \frac{5}{30} = \frac{20}{30} = \frac{2}{3} ]
+```
+
+Por lo tanto, hay una probabilidad de $\( \frac{2}{3} \)$ de que el estudiante seleccionado lleve gafas o zapatos rojos (o ambos).
+
+Estas fórmulas son muy útiles, especialmente cuando tratas con eventos complejos y superpuestos en problemas de probabilidad.
