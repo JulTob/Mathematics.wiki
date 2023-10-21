@@ -173,27 +173,27 @@ Por otro lado, $( \mathcal{F} )$ es como una lista de combinaciones de platos qu
 Entonces, el espacio muestral $( \Omega )$ es la lista completa de opciones, y la sigma-álgebra $( \mathcal{F} )$ es la colección de subconjuntos de esas opciones a las que estás dispuesto a asignar una probabilidad o tomar en consideración.
 
 > ¿Qué es una sigma-álgebra (𝓕)?
-
+>
 > Imagina que estás creando una lista de tareas que hacer. Pero eres muy meticuloso y tienes reglas específicas sobre cómo puedes agregar tareas a esa lista.
-
+>
 > - La Tarea Obligatoria: Siempre debes tener en tu lista la tarea de "Completar la lista". No importa qué más esté en tu lista, "Completar la lista" siempre debe estar ahí.
-
+>
 > - Tarea Inversa: Si decides, por ejemplo, "Lavar la ropa" como una tarea, automáticamente debes considerar "No lavar la ropa" como otra tarea potencial. Si tienes una tarea, su "opuesto" también está en consideración.
-
+>
 > - Combinando Tareas: Si creas tareas individuales como "Lavar la ropa", "Cocinar cena", "Limpiar la casa", entonces automáticamente estás considerando hacer múltiples tareas a la vez, como "Lavar la ropa y cocinar cena".
-
+>
 > El conjunto de todas las tareas posibles, incluidas las combinaciones y las tareas "opuestas", es tu sigma-álgebra. Es como tu lista maestra de tareas posibles basada en reglas específicas.
-
+>
 > **¿Por qué "sigma"?**
-
+>
 > La razón por la que se utiliza la palabra "sigma" (que en matemáticas a menudo representa sumas) es porque, en este contexto, se refiere a la idea de que puedes "sumar" o "agregar" infinitamente muchas tareas y sus combinaciones a tu lista.
-
+>
 > **¿Por qué "álgebra"?**
-
+>
 > La palabra "álgebra" en este contexto no se refiere a resolver ecuaciones, sino a la idea de combinar cosas según ciertas reglas. Aquí, significa que estás combinando tareas (eventos) de maneras específicas (usando las reglas que mencioné).
-
+>
 > En resumen:
-
+>
 > Una sigma-álgebra es como tu lista maestra de tareas posibles basada en reglas específicas. Te permite organizar y estructurar los posibles resultados de algo (como un experimento o, en nuestra analogía, tareas) de una manera lógica y coherente.
 
 
