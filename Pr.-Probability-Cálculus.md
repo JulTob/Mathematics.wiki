@@ -1,0 +1,266 @@
+# Concepto Básico de Probabilidad:
+
+La probabilidad nace de la observación de fenómenos que son impredecibles o que contienen elementos de azar. La idea básica es que, aunque no podamos predecir el resultado específico de un evento individual, podemos analizar la frecuencia con la que ciertos resultados ocurren en un gran número de repeticiones.
+
+##  1. Experimento aleatorio
+Es una situación o procedimiento que, bajo las mismas condiciones iniciales, puede producir diferentes resultados, y no es posible predecir cuál de ellos ocurrirá en un intento particular.
+
+Ejemplo: Lanzar un dado justo. Aunque sabemos que saldrá un número entre 1 y 6, no podemos predecir con certeza cuál será en un lanzamiento particular.
+
+```math
+\textbf{Ejemplo: } \textit{Lanzar un dado justo.}
+```
+La probabilidad mide cuán probable es que ocurra un evento determinado. Se representa con un número entre 0 y 1, donde 0 indica que el evento es imposible y 1 indica que el evento es seguro.
+
+Ejemplo: Si lanzamos un dado justo, la probabilidad de que salga un 3 es 1/6, ya que hay 6 posibles resultados y solo 1 de ellos es un 3.
+
+
+##  2. Espacio Muestral (Ω):
+
+Es el conjunto de todos los posibles resultados de un experimento aleatorio.
+
+Ejemplo: Si lanzamos un dado, el espacio muestral es Ω = {1,2,3,4,5,6}.
+```math
+\Omega = \{1,2,3,4,5,6\}
+```
+
+##  3. Evento:
+
+Un evento es cualquier conjunto de resultados dentro del espacio muestral.
+
+Puede consistir en un solo resultado, varios resultados o ningún resultado (evento imposible).
+
+Ejemplo: El evento "obtener un número par al lanzar un dado" se representa como E = {2,4,6}.
+```math
+E = \{2,4,6\}
+```
+
+##  4. Operaciones con Eventos:
+Podemos realizar operaciones con eventos como la unión, intersección, y complemento.
+
+Ejemplo: Si A = "obtener un número menor que 4" y B = "obtener un número par", entonces:
+
+   - $A ∪ B$ = "obtener un número menor que 4 O un número par" = {1,2,3,4,6}
+   - $A ∩ B$ = "obtener un número menor que 4 Y un número par" = {2}
+   - $A^c$ = "no obtener un número menor que 4" = {4,5,6}
+
+##  5. Frecuencia relativa: 
+Es el cociente entre el número de veces que se produce un evento y el número total de repeticiones del experimento. A medida que aumenta el número de repeticiones, la frecuencia relativa de un evento tiende a estabilizarse alrededor de un valor que llamamos probabilidad.
+
+Ejemplo: Si lanzas un dado 100 veces y obtienes 16 cuatros, la frecuencia relativa de obtener un cuatro es:
+```math
+f(E) = \frac{16}{100} = 0.16
+```
+
+El concepto de frecuencia relativa nos lleva a la definición clásica de probabilidad: 
+> Si un experimento aleatorio tiene $n$ posibles resultados igualmente probables y un evento $E$ puede ocurrir de $m$ maneras, entonces la probabilidad $P$ de $E$ es:
+
+```math
+P(E) = \frac{m}{n}
+```
+
+
+##  6. Probabilidad Condicional:
+La probabilidad de que ocurra un evento A dado que ha ocurrido otro evento B se denota P(A|B) y se calcula como:
+```math 
+[ P(A|B) = \frac{P(A ∩ B)}{P(B)} ]
+```
+
+
+##  **7. Independencia:**
+Dos eventos A y B son independientes si la ocurrencia de uno no afecta la probabilidad del otro.
+
+##  **8. Teorema de Bayes:**
+Nos permite encontrar la probabilidad de que ocurra un evento A dado B, sabiendo la probabilidad de que ocurra B dado A.
+```math
+ P(A|B) = \frac{P(B|A)P(A)}{P(B)} 
+```
+
+
+# El modelo matemático de la probabilidad
+
+Para formalizar y estudiar los fenómenos aleatorios, los matemáticos desarrollaron un modelo que consta de tres componentes: el espacio muestral, los eventos y una función de probabilidad. Este modelo permite realizar cálculos y análisis detallados sobre fenómenos aleatorios.
+
+## 1. **Espacio Muestral (Ω):**
+   Ya hemos discutido anteriormente que el espacio muestral es el conjunto de todos los posibles resultados de un experimento aleatorio. 
+
+   *Ejemplo:* Para un lanzamiento de moneda, el espacio muestral es:
+   ```math
+   \Omega = \{\text{cara}, \text{cruz}\}
+   ```
+
+## 2. **Sigma-Álgebra (ℱ):**
+Definición: Una sigma-álgebra ℱ es un conjunto de subconjuntos (o eventos) del espacio muestral Ω que satisface tres propiedades fundamentales.
+
+   Es una colección de subconjuntos de Ω (eventos) que cumple con tres propiedades:
+   - El espacio muestral Ω está en ℱ.
+   - Si un evento $( A )$ está en ℱ, su complemento $( A^c )$ también lo está.
+   - La unión numerable de eventos en ℱ también está en ℱ.
+
+
+### 1. **El espacio muestral está en 𝓕.**
+Esto simplemente significa que el conjunto que contiene todos los posibles resultados del experimento (el espacio muestral completo) es un evento que podemos medir o asignar una probabilidad.
+
+   *Ejemplo*: Si lanzamos un dado, nuestro espacio muestral es:
+   ```math
+   \Omega = \{1, 2, 3, 4, 5, 6\}
+   ```
+
+   Esto implica que $( \Omega )$ es un evento en nuestra sigma-álgebra $( \mathcal{F} )$. 
+
+
+### Espacio Muestral  Ω y Sigma-Álgebra 𝓕
+
+Primero, para clarificar, $( \mathcal{F} )$ es la notación comúnmente utilizada para denotar una sigma-álgebra. Una sigma-álgebra $( \mathcal{F} )$ es una colección de subconjuntos del espacio muestral $( \Omega )$ que cumple con ciertas propiedades, como mencioné anteriormente.
+
+Uno de los requisitos fundamentales de una sigma-álgebra $( \mathcal{F} )$ es que el espacio muestral completo $( \Omega )$ debe estar contenido en $( \mathcal{F} )$ .
+
+### ¿Por qué el espacio muestral Ω debe estar en 𝓕 ?
+
+El espacio muestral $( \Omega )$ representa todos los posibles resultados de un experimento aleatorio. La razón por la que $( \Omega )$ debe ser un elemento de $( \mathcal{F} )$ es que queremos ser capaces de asignar una probabilidad a la "certeza" de que ocurra algún resultado del experimento. Dado que el experimento debe producir algún resultado, la probabilidad de que ocurra algún resultado en $( \Omega )$ es 1. En otras palabras, estamos completamente seguros (probabilidad 1) de que el resultado estará en $( \Omega )$ .
+
+Si el espacio muestral $( \Omega )$ no estuviera en $( \mathcal{F} )$ , no podríamos asignarle una probabilidad, lo que no tendría sentido ya que $( \Omega )$ engloba todos los posibles resultados del experimento.
+
+### Ejemplo con el dado:
+
+Para un dado de seis caras, el espacio muestral $( \Omega )$ es:
+```math
+\Omega = \{1, 2, 3, 4, 5, 6\}
+```
+
+Si estamos creando una sigma-álgebra $( \mathcal{F} )$ que contiene eventos relacionados con los resultados del lanzamiento de un dado, $( \Omega )$ definitivamente debe ser uno de esos eventos, porque representa la certeza de que obtendremos algún número entre 1 y 6 cuando lancemos el dado. Por lo tanto, podemos asignar una probabilidad de 1 a $( \Omega )$ .
+
+```math
+P( \Omega ) = 1
+```
+
+En resumen, incluir $( \Omega )$ en $( \mathcal{F} )$ nos permite asignarle una probabilidad de 1, reflejando la certeza de que el resultado del experimento estará en $( \Omega )$ . Es una de las bases fundamentales en la construcción matemática de la teoría de probabilidad.
+
+
+### Ejemplo: Pronóstico del Tiempo
+
+Imagina que eres un meteorólogo y quieres hacer un pronóstico muy básico para mañana. Solo te interesa si va a llover o no.
+
+1. **Espacio Muestral $( \Omega )$ **:
+   El espacio muestral es simplemente la lista de todos los posibles resultados. En este caso, tenemos dos resultados posibles:
+   - Lloverá mañana.
+   - No lloverá mañana.
+
+   Representando esto de manera matemática, nuestro espacio muestral es:
+   ```math
+   \Omega = \{\text{Lluvia}, \text{No Lluvia}\}
+   ```
+
+2. **Sigma-Álgebra $( \mathcal{F} )$ **:
+   Aquí es donde las cosas se ponen un poco más abstractas, pero vamos a mantenerlo simple. Piensa en $( \mathcal{F} )$ como una lista de "preguntas" o "afirmaciones" que puedes hacer sobre el clima de mañana y a las que puedes asignar una probabilidad. Por ejemplo:
+   - ¿Lloverá mañana?
+   - ¿No lloverá mañana?
+   - ¿Lloverá o no lloverá mañana? (Esta pregunta abarca todo el espacio muestral).
+
+   La sigma-álgebra que representa estas preguntas es:
+   ```math
+   \mathcal{F} = \{\emptyset, \text{Lluvia}, \text{No Lluvia}, \Omega\}
+   ```
+
+   Aquí, $( \emptyset )$ representa el conjunto vacío (ninguno de los resultados ocurre, lo cual es imposible en este caso) y $( \Omega )$ representa el conjunto completo de resultados (algún resultado definitivamente ocurrirá).
+
+### Analogía
+
+Imagina que $( \Omega )$ es como el menú completo en un restaurante. Cada posible plato que el restaurante ofrece está en el menú.
+
+Por otro lado, $( \mathcal{F} )$ es como una lista de combinaciones de platos que estás considerando ordenar. Por supuesto, siempre tienes la opción de considerar todo el menú (eso es $( \Omega )$ en $( \mathcal{F} )$ o no ordenar nada (eso es $( \emptyset )$ .
+
+Entonces, el espacio muestral $( \Omega )$ es la lista completa de opciones, y la sigma-álgebra $( \mathcal{F} )$ es la colección de subconjuntos de esas opciones a las que estás dispuesto a asignar una probabilidad o tomar en consideración.
+
+> ¿Qué es una sigma-álgebra (𝓕)?
+
+> Imagina que estás creando una lista de tareas que hacer. Pero eres muy meticuloso y tienes reglas específicas sobre cómo puedes agregar tareas a esa lista.
+
+>     La Tarea Obligatoria: Siempre debes tener en tu lista la tarea de "Completar la lista". No importa qué más esté en tu lista, "Completar la lista" siempre debe estar ahí.
+
+>     Tarea Inversa: Si decides, por ejemplo, "Lavar la ropa" como una tarea, automáticamente debes considerar "No lavar la ropa" como otra tarea potencial. Si tienes una tarea, su "opuesto" también está en consideración.
+
+>     Combinando Tareas: Si creas tareas individuales como "Lavar la ropa", "Cocinar cena", "Limpiar la casa", entonces automáticamente estás considerando hacer múltiples tareas a la vez, como "Lavar la ropa y cocinar cena".
+
+> El conjunto de todas las tareas posibles, incluidas las combinaciones y las tareas "opuestas", es tu sigma-álgebra. Es como tu lista maestra de tareas posibles basada en reglas específicas.
+
+> **¿Por qué "sigma"?**
+
+> La razón por la que se utiliza la palabra "sigma" (que en matemáticas a menudo representa sumas) es porque, en este contexto, se refiere a la idea de que puedes "sumar" o "agregar" infinitamente muchas tareas y sus combinaciones a tu lista.
+
+> **¿Por qué "álgebra"?**
+
+> La palabra "álgebra" en este contexto no se refiere a resolver ecuaciones, sino a la idea de combinar cosas según ciertas reglas. Aquí, significa que estás combinando tareas (eventos) de maneras específicas (usando las reglas que mencioné).
+
+> En resumen:
+
+> Una sigma-álgebra es como tu lista maestra de tareas posibles basada en reglas específicas. Te permite organizar y estructurar los posibles resultados de algo (como un experimento o, en nuestra analogía, tareas) de una manera lógica y coherente.
+
+
+
+2. **Los complementos están en $( \mathcal{F} )$ :** 
+ Si un conjunto $( A )$ es un evento (es decir, $( A )$ está en $( \mathcal{F} )$ ), entonces su complemento $( A^c )$ también debe ser un evento. El complemento de $( A )$ son todos los resultados en $( \Omega )$ que no están en $( A )$ .
+
+   *Ejemplo*: Supongamos que consideramos el evento de obtener un número impar al lanzar un dado:
+   ```math
+   A = \{1, 3, 5\}
+   ```
+
+   Entonces, su complemento, los números pares, es:
+   ```math
+   A^c = \{2, 4, 6\}
+   ```
+
+   Si $( A )$ es parte de nuestra sigma-álgebra $( \mathcal{F} )$ , entonces $( A^c )$ también debe ser parte de $( \mathcal{F} )$ .
+
+3. **Las uniones numerables están en $( \mathcal{F} ) :** Si tienes una colección (incluso infinita) de eventos $( A_1, A_2, \dots )$ que pertenecen a $( \mathcal{F} )$ , entonces su unión también debe pertenecer a $( \mathcal{F} )$ .
+
+   *Ejemplo*: Imagina que tenemos eventos para cada número en un dado:
+   ```math
+   A_1 = \{1\}
+   A_2 = \{2\}
+   \dots
+   A_6 = \{6\}
+   ```
+
+   Si cada $( A_i )$ está en $( \mathcal{F} )$, entonces la unión de cualquier combinación de estos eventos también debe estar en $( \mathcal{F} )$ . Por ejemplo:
+   ```math
+   A_1 \cup A_3 = \{1, 3\}
+   ```
+
+### ¿Por qué es importante la Sigma-Álgebra?
+
+Aunque puede parecer abstracto, la sigma-álgebra es esencial para definir de manera rigurosa qué conjuntos (o eventos) pueden ser "medidos" o asignados con una probabilidad. En muchos contextos prácticos, simplemente usamos la "sigma-álgebra potencia", que incluye todos los subconjuntos posibles de $( \Omega )$ , pero en contextos más avanzados y teóricos, ser selectivo sobre qué conjuntos se incluyen es crucial para evitar paradojas y problemas.
+
+
+
+   Básicamente, la sigma-álgebra nos permite definir qué subconjuntos del espacio muestral consideraremos como "eventos legítimos" para asignarles probabilidades.
+
+## 3. **Función de Probabilidad (P):**
+   Es una función que asigna a cada evento $( A )$ en ℱ una probabilidad $( P(A) )$ . Esta función debe cumplir con tres axiomas:
+
+   **Axioma 1:** Para cualquier evento $( A )$ en ℱ:
+   ```math
+   0 \leq P(A) \leq 1
+   ```
+
+   **Axioma 2:** La probabilidad del espacio muestral es 1:
+   ```math
+   P(\Omega) = 1
+   ```
+
+   **Axioma 3:** Si tenemos eventos mutuamente excluyentes $( A_1, A_2, \dots )$ (es decir, no pueden ocurrir simultáneamente), entonces:
+   ```math
+   P\left(\bigcup_{i=1}^{\infty} A_i\right) = \sum_{i=1}^{\infty} P(A_i)
+   ```
+
+   *Ejemplo:* Si $( P(\text{cara}) = 0.5 \) y \( P(\text{sello}) = 0.5 )$ para el lanzamiento de una moneda justa, entonces la probabilidad de obtener cara o cruz es:
+   ```math
+   P(\text{cara} \cup \text{sello}) = P(\text{cara}) + P(\text{sello}) = 1
+   ```
+
+Estos tres componentes (Ω, ℱ, P) conforman el **espacio de probabilidad**, que es la estructura fundamental en la que se basa la teoría de la probabilidad. Permite formalizar y analizar rigurosamente los fenómenos aleatorios.
+
+Con este modelo matemático en su lugar, estamos equipados para explorar y analizar una amplia variedad de fenómenos aleatorios y realizar cálculos precisos sobre sus probabilidades.
+
+
