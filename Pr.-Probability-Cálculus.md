@@ -176,11 +176,11 @@ Entonces, el espacio muestral $( \Omega )$ es la lista completa de opciones, y l
 
 > Imagina que estás creando una lista de tareas que hacer. Pero eres muy meticuloso y tienes reglas específicas sobre cómo puedes agregar tareas a esa lista.
 
->     La Tarea Obligatoria: Siempre debes tener en tu lista la tarea de "Completar la lista". No importa qué más esté en tu lista, "Completar la lista" siempre debe estar ahí.
+> - La Tarea Obligatoria: Siempre debes tener en tu lista la tarea de "Completar la lista". No importa qué más esté en tu lista, "Completar la lista" siempre debe estar ahí.
 
->     Tarea Inversa: Si decides, por ejemplo, "Lavar la ropa" como una tarea, automáticamente debes considerar "No lavar la ropa" como otra tarea potencial. Si tienes una tarea, su "opuesto" también está en consideración.
+> - Tarea Inversa: Si decides, por ejemplo, "Lavar la ropa" como una tarea, automáticamente debes considerar "No lavar la ropa" como otra tarea potencial. Si tienes una tarea, su "opuesto" también está en consideración.
 
->     Combinando Tareas: Si creas tareas individuales como "Lavar la ropa", "Cocinar cena", "Limpiar la casa", entonces automáticamente estás considerando hacer múltiples tareas a la vez, como "Lavar la ropa y cocinar cena".
+> - Combinando Tareas: Si creas tareas individuales como "Lavar la ropa", "Cocinar cena", "Limpiar la casa", entonces automáticamente estás considerando hacer múltiples tareas a la vez, como "Lavar la ropa y cocinar cena".
 
 > El conjunto de todas las tareas posibles, incluidas las combinaciones y las tareas "opuestas", es tu sigma-álgebra. Es como tu lista maestra de tareas posibles basada en reglas específicas.
 
