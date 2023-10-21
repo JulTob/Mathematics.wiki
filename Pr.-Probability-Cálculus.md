@@ -532,6 +532,6 @@ Donde:
 [ P(D|\text{Positivo}) \approx 0.3331 ]
 ```
 
-Por lo tanto, si una persona obtiene un resultado positivo en la prueba, hay aproximadamente un $\(33.31\%\)$ de probabilidad de que realmente tenga la enfermedad. Esto es significativamente más bajo que lo que podríamos asumir inicialmente basándonos solo en la precisión de la prueba $(\(99\%\))$ , y destaca la importancia de considerar la prevalencia de la enfermedad y la tasa de falsos positivos al interpretar los resultados de la prueba.
+Por lo tanto, si una persona obtiene un resultado positivo en la prueba, hay aproximadamente un (33.31%) de probabilidad de que realmente tenga la enfermedad. Esto es significativamente más bajo que lo que podríamos asumir inicialmente basándonos solo en la precisión de la prueba (99%) , y destaca la importancia de considerar la prevalencia de la enfermedad y la tasa de falsos positivos al interpretar los resultados de la prueba.
 
 En resumen, la probabilidad condicionada nos permite actualizar nuestras creencias basadas en nueva información, y es una herramienta fundamental en estadísticas, ciencias de la información, y muchas otras áreas.
