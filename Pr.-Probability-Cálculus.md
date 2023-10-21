@@ -483,7 +483,7 @@ Supongamos que una enfermedad rara afecta al 1% de una población $(\(P(D)=0.01\
 Si una persona da positivo en la prueba, ¿cuál es la probabilidad de que realmente tenga la enfermedad? Usando el Teorema de Bayes:
 
 ```math
-[ P(D|\text{Positivo}) = \frac{P(\text{Positivo}|D) \cdot P(D)}{P(\text{Positivo})} \]
+[ P(D|\text{Positivo}) = \frac{P(\text{Positivo}|D) \cdot P(D)}{P(\text{Positivo})} ]
 ```
 Donde:
 ```math
@@ -501,7 +501,7 @@ Estamos interesados en la probabilidad de que alguien realmente tenga la enferme
 
 #### Teorema de Bayes:
 ```math
-[ P(D|\text{Positivo}) = \frac{P(\text{Positivo}|D) \cdot P(D)}{P(\text{Positivo})} \]
+[ P(D|\text{Positivo}) = \frac{P(\text{Positivo}|D) \cdot P(D)}{P(\text{Positivo})} ]
 ```
 
 Donde:
