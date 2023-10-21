@@ -268,10 +268,10 @@ Aunque puede parecer abstracto, la sigma-álgebra es esencial para definir de ma
    P\left(\bigcup_{i=1}^{\infty} A_i\right) = \sum_{i=1}^{\infty} P(A_i)
 ```
 
-   *Ejemplo:* Si $( P(\text{cara}) = 0.5 \) y \( P(\text{sello}) = 0.5 )$ para el lanzamiento de una moneda justa, entonces la probabilidad de obtener cara o cruz es:
+   *Ejemplo:* Si $( P(\text{cara}) = 0.5 \) y \( P(\text{cruz}) = 0.5 )$ para el lanzamiento de una moneda justa, entonces la probabilidad de obtener cara o cruz es:
    
 ```math
-   P(\text{cara} \cup \text{sello}) = P(\text{cara}) + P(\text{sello}) = 1
+   P(\text{cara} \cup \text{cruz}) = P(\text{cara}) + P(\text{cruz}) = 1
 ```
 
 Estos tres componentes (Ω, ℱ, P) conforman el **espacio de probabilidad**, que es la estructura fundamental en la que se basa la teoría de la probabilidad. Permite formalizar y analizar rigurosamente los fenómenos aleatorios.
