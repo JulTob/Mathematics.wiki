@@ -85,9 +85,10 @@ Para formalizar y estudiar los fenómenos aleatorios, los matemáticos desarroll
    Ya hemos discutido anteriormente que el espacio muestral es el conjunto de todos los posibles resultados de un experimento aleatorio. 
 
    *Ejemplo:* Para un lanzamiento de moneda, el espacio muestral es:
-   ```math
+   
+```math
    \Omega = \{\text{cara}, \text{cruz}\}
-   ```
+```
 
 ## 2. **Sigma-Álgebra (ℱ):**
 Definición: Una sigma-álgebra ℱ es un conjunto de subconjuntos (o eventos) del espacio muestral Ω que satisface tres propiedades fundamentales.
@@ -102,9 +103,10 @@ Definición: Una sigma-álgebra ℱ es un conjunto de subconjuntos (o eventos) d
 Esto simplemente significa que el conjunto que contiene todos los posibles resultados del experimento (el espacio muestral completo) es un evento que podemos medir o asignar una probabilidad.
 
    *Ejemplo*: Si lanzamos un dado, nuestro espacio muestral es:
-   ```math
+   
+```math
    \Omega = \{1, 2, 3, 4, 5, 6\}
-   ```
+```
 
    Esto implica que $( \Omega )$ es un evento en nuestra sigma-álgebra $( \mathcal{F} )$. 
 
@@ -147,9 +149,11 @@ Imagina que eres un meteorólogo y quieres hacer un pronóstico muy básico para
    - No lloverá mañana.
 
    Representando esto de manera matemática, nuestro espacio muestral es:
-   ```math
+
+
+```math
    \Omega = \{\text{Lluvia}, \text{No Lluvia}\}
-   ```
+```
 
 2. **Sigma-Álgebra $( \mathcal{F} )$ **:
    Aquí es donde las cosas se ponen un poco más abstractas, pero vamos a mantenerlo simple. Piensa en $( \mathcal{F} )$ como una lista de "preguntas" o "afirmaciones" que puedes hacer sobre el clima de mañana y a las que puedes asignar una probabilidad. Por ejemplo:
@@ -158,9 +162,11 @@ Imagina que eres un meteorólogo y quieres hacer un pronóstico muy básico para
    - ¿Lloverá o no lloverá mañana? (Esta pregunta abarca todo el espacio muestral).
 
    La sigma-álgebra que representa estas preguntas es:
-   ```math
+
+   
+```math
    \mathcal{F} = \{\emptyset, \text{Lluvia}, \text{No Lluvia}, \Omega\}
-   ```
+```
 
    Aquí, $( \emptyset )$ representa el conjunto vacío (ninguno de los resultados ocurre, lo cual es imposible en este caso) y $( \Omega )$ representa el conjunto completo de resultados (algún resultado definitivamente ocurrirá).
 
@@ -202,31 +208,36 @@ Entonces, el espacio muestral $( \Omega )$ es la lista completa de opciones, y l
  Si un conjunto $( A )$ es un evento (es decir, $( A )$ está en $( \mathcal{F} )$ ), entonces su complemento $( A^c )$ también debe ser un evento. El complemento de $( A )$ son todos los resultados en $( \Omega )$ que no están en $( A )$ .
 
    *Ejemplo*: Supongamos que consideramos el evento de obtener un número impar al lanzar un dado:
-   ```math
+
+```math
    A = \{1, 3, 5\}
-   ```
+```
 
    Entonces, su complemento, los números pares, es:
-   ```math
+
+```math
    A^c = \{2, 4, 6\}
-   ```
+```
 
    Si $( A )$ es parte de nuestra sigma-álgebra $( \mathcal{F} )$ , entonces $( A^c )$ también debe ser parte de $( \mathcal{F} )$ .
 
 3. **Las uniones numerables están en $( \mathcal{F} ) :** Si tienes una colección (incluso infinita) de eventos $( A_1, A_2, \dots )$ que pertenecen a $( \mathcal{F} )$ , entonces su unión también debe pertenecer a $( \mathcal{F} )$ .
 
    *Ejemplo*: Imagina que tenemos eventos para cada número en un dado:
-   ```math
+
+   
+```math
    A_1 = \{1\}
    A_2 = \{2\}
    \dots
    A_6 = \{6\}
-   ```
+```
 
    Si cada $( A_i )$ está en $( \mathcal{F} )$, entonces la unión de cualquier combinación de estos eventos también debe estar en $( \mathcal{F} )$ . Por ejemplo:
-   ```math
+
+```math
    A_1 \cup A_3 = \{1, 3\}
-   ```
+```
 
 ### ¿Por qué es importante la Sigma-Álgebra?
 
@@ -240,24 +251,28 @@ Aunque puede parecer abstracto, la sigma-álgebra es esencial para definir de ma
    Es una función que asigna a cada evento $( A )$ en ℱ una probabilidad $( P(A) )$ . Esta función debe cumplir con tres axiomas:
 
    **Axioma 1:** Para cualquier evento $( A )$ en ℱ:
-   ```math
+
+```math
    0 \leq P(A) \leq 1
-   ```
+```
 
    **Axioma 2:** La probabilidad del espacio muestral es 1:
-   ```math
+   
+```math
    P(\Omega) = 1
-   ```
+```
 
    **Axioma 3:** Si tenemos eventos mutuamente excluyentes $( A_1, A_2, \dots )$ (es decir, no pueden ocurrir simultáneamente), entonces:
-   ```math
+   
+```math
    P\left(\bigcup_{i=1}^{\infty} A_i\right) = \sum_{i=1}^{\infty} P(A_i)
-   ```
+```
 
    *Ejemplo:* Si $( P(\text{cara}) = 0.5 \) y \( P(\text{sello}) = 0.5 )$ para el lanzamiento de una moneda justa, entonces la probabilidad de obtener cara o cruz es:
-   ```math
+   
+```math
    P(\text{cara} \cup \text{sello}) = P(\text{cara}) + P(\text{sello}) = 1
-   ```
+```
 
 Estos tres componentes (Ω, ℱ, P) conforman el **espacio de probabilidad**, que es la estructura fundamental en la que se basa la teoría de la probabilidad. Permite formalizar y analizar rigurosamente los fenómenos aleatorios.
 
