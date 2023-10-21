@@ -592,3 +592,117 @@ Para cualquier $\(x_i\)$ en $\(\{1,2,3,4,5,6\}\)$ .
 ```
 
 En resumen, una variable aleatoria nos ayuda a cuantificar los resultados de experimentos aleatorios y sus distribuciones asociadas nos permiten entender cómo se distribuyen las probabilidades de estos resultados. Las variables aleatorias y sus distribuciones son fundamentales en estadística y en la modelización de procesos estocásticos en diversas disciplinas.
+
+# Esperanza matemática
+
+La **esperanza matemática** (también conocida simplemente como "esperanza" o "valor esperado") es un concepto central en la teoría de la probabilidad y la estadística. Es una medida que nos da una idea del "valor promedio" o "centro" de una variable aleatoria.
+
+### Definición
+
+Para una **variable aleatoria discreta** $\(X\)$ con función de probabilidad de masa $\(p(x_i)\)$ :
+```math
+[ E(X) = \sum_{i} x_i \cdot p(x_i) ]
+```
+Esto significa que multiplicamos cada valor posible $\(x_i\)$ de $\(X\)$ por la probabilidad de que $\(X\)$ tome ese valor, y luego sumamos estos productos.
+
+Para una **variable aleatoria continua** $\(X\)$ con función de densidad de probabilidad $\(f(x)\)$ :
+```math
+[ E(X) = \int_{-\infty}^{\infty} x \cdot f(x) \, dx ]
+```
+
+### Interpretación
+
+El valor esperado se puede considerar como el "centro de masa" o el "punto de equilibrio" de la distribución de la variable aleatoria. En otras palabras, es el valor promedio que esperaríamos obtener si realizáramos el experimento aleatorio muchas veces.
+
+### Propiedades
+
+1. **Linealidad de la esperanza**: Para cualquier variable aleatoria $\(X\)$ y $\(Y\)$ y constantes $\(a\)$ y $\(b\)$ :
+```math
+[ E(aX + bY) = aE(X) + bE(Y) ]
+```
+
+2. Si $\(c\)$ es una constante:
+
+```math
+[ E(c) = c ]
+```
+
+3. La esperanza de una constante multiplicada por una variable aleatoria es la constante multiplicada por la esperanza de la variable aleatoria:
+```math
+[ E(cX) = cE(X) ]
+```
+
+
+### Ejemplo
+
+Imagina un juego de feria en el que pagas $5 para jugar. Si lanzas un dado y sale 6, ganas $50; de lo contrario, no ganas nada. ¿Cuál es el "valor esperado" de tu ganancia en este juego?
+
+1. Define $\(X\)$ como tu ganancia neta. Los posibles valores son:
+   * $45 (ganar $50 menos los $5 que pagaste)
+   * -$5 (no ganar nada y perder los $5 que pagaste)
+
+2. Calculemos la esperanza matemática:
+```math
+[ E(X) = 45 \cdot P(X=45) - 5 \cdot P(X=-5) ]
+```
+```math
+[ E(X) = 45 \cdot \frac{1}{6} - 5 \cdot \frac{5}{6} ]
+```
+```math
+[ E(X) = 7.5 - 4.1667 ]
+```
+```math
+[ E(X) = 3.3333 ]
+```
+
+Así, el valor esperado de tu ganancia es $3.33. Esto no significa que ganarás $3.33 cada vez que juegues, sino que si juegas muchas, muchas veces, en promedio, tu ganancia neta por juego será de aproximadamente $3.33.
+
+### Conclusión
+
+La esperanza matemática es una herramienta poderosa para analizar situaciones en las que intervienen el azar y las probabilidades. Es fundamental en estadística, finanzas, ciencias del juego, y muchos otros campos.
+
+
+# **Análisis descriptivo** 
+Análisis descriptivo de las distribuciones de probabilidad implica la descripción y comprensión de las características y comportamientos de las distribuciones. Estos descriptores nos permiten comprender y resumir la información proporcionada por una distribución de probabilidad.
+
+Vamos a repasar algunos de los descriptores más comunes y sus significados:
+
+### 1. Medidas de tendencia central
+Estas medidas nos dan una idea de dónde se encuentra el "centro" de la distribución.
+
+- **Esperanza (o valor esperado) $\(E(X)\)$ **: Ya lo discutimos anteriormente. Es el "promedio ponderado" de los valores posibles de una variable aleatoria.
+  
+- **Mediana**: Es el valor que divide a la distribución en dos mitades de modo que la mitad de los valores son menores o iguales a la mediana y la otra mitad son mayores o iguales. En el caso de distribuciones continuas, es el valor $\(m\)$ tal que $\(P(X \leq m) = 0.5\)$ .
+
+- **Moda**: Es el valor o valores con la mayor frecuencia o probabilidad. En distribuciones continuas, corresponde al pico o picos de la función de densidad.
+
+### 2. Medidas de dispersión
+Estas medidas indican cuán dispersos o concentrados están los valores alrededor de la tendencia central.
+
+- **Varianza $\(Var(X)\)$ **: Es el promedio ponderado de las diferencias al cuadrado entre cada valor y el valor esperado. Se define como:
+```math
+[ Var(X) = E[(X - E(X))^2] ]
+```
+  En términos prácticos, nos dice cuán variable es nuestra variable aleatoria respecto a su media.
+
+- **Desviación estándar $\(\sigma(X)\)$ **: Es simplemente la raíz cuadrada de la varianza. Tiene la ventaja de estar en las mismas unidades que la variable aleatoria:
+```math
+[ \sigma(X) = \sqrt{Var(X)} ]
+```
+
+### 3. Medidas de forma
+Estas medidas describen la forma o apariencia de la distribución.
+
+- **Curtosis**: Mide la "agudeza" o "achatamiento" de la distribución en relación con una distribución normal. Una distribución con una cola más pesada que una normal tiene curtosis positiva, mientras que una con una cola más ligera tiene curtosis negativa.
+
+- **Asimetría (Skewness)**: Mide el grado de asimetría de la distribución. Si la cola a la derecha (cola de valores altos) es más pesada que la cola a la izquierda, tiene asimetría positiva y viceversa.
+
+### Ejemplo: Distribución Normal
+- Es simétrica, por lo que su asimetría es 0.
+- Tiene una curtosis de 0 (en una definición donde la normal está estandarizada a 0; en otras definiciones, puede ser 3).
+- La media, mediana y moda son todas iguales.
+- La desviación estándar y varianza indican la "anchura" de la distribución.
+
+### Conclusión
+
+Estas medidas descriptivas proporcionan una forma concisa de resumir y entender las características clave de una distribución de probabilidad. Son esenciales en estadística y análisis de datos para comparar y contrastar diferentes conjuntos de datos o distribuciones de probabilidad.
