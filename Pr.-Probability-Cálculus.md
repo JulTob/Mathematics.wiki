@@ -279,3 +279,63 @@ Estos tres componentes (Ω, ℱ, P) conforman el **espacio de probabilidad**, qu
 Con este modelo matemático en su lugar, estamos equipados para explorar y analizar una amplia variedad de fenómenos aleatorios y realizar cálculos precisos sobre sus probabilidades.
 
 
+
+
+
+
+### Asignación de Probabilidades
+
+Después de haber establecido el espacio muestral $( \Omega )$ y la sigma-álgebra $( \mathcal{F} )$ , el siguiente paso es asignar probabilidades a los eventos (los conjuntos en $( \mathcal{F} )$ .
+
+Para hacerlo, introducimos una función llamada **medida de probabilidad**, denotada generalmente por $( P )$ , que asigna a cada evento $( A )$ en $( \mathcal{F} )$ un número real entre $0$ y $1$ . Esta función debe satisfacer ciertas propiedades básicas para ser considerada una medida de probabilidad válida:
+
+1. **No Negatividad**: La probabilidad de cualquier evento es un número no negativo:
+```math
+   P(A) \geq 0 \quad \text{para todo } A \in \mathcal{F}
+```
+
+2. **Probabilidad Total**: La probabilidad del espacio muestral completo $( \Omega )$ es $1$ :
+```math
+   P(\Omega) = 1
+```
+
+3. **Aditividad Contable**: Si tienes una serie de eventos mutuamente excluyentes (es decir, eventos que no pueden ocurrir al mismo tiempo), entonces la probabilidad de la unión de estos eventos es la suma de sus probabilidades individuales. En términos matemáticos:
+```math
+   \text{Si } A_1, A_2, A_3, \dots \text{ son mutuamente excluyentes, entonces} 
+``` 
+```math
+   P(A_1 \cup A_2 \cup A_3 \cup \dots) = P(A_1) + P(A_2) + P(A_3) + \dots
+```
+
+### Ejemplo Simple: Lanzar un Dado
+
+Imagina que lanzas un dado de seis caras.
+
+1. **Espacio Muestral**: 
+```math
+   \Omega = \{1, 2, 3, 4, 5, 6\}
+```
+
+2. **Probabilidades**:
+   Suponiendo que el dado es justo, la probabilidad de que salga cualquier número específico es \( \frac{1}{6} \). Así que:
+
+```math
+   P(\text{obtener un } 1) = \frac{1}{6}
+```
+```math
+   P(\text{obtener un } 2) = \frac{1}{6}
+```
+```math
+   \dots
+```
+```math
+   P(\text{obtener un } 6) = \frac{1}{6}
+```
+
+3. **Probabilidades de Eventos Compuestos**:
+   Si quieres saber la probabilidad de obtener un número par, tomas todos los números pares y sumas sus probabilidades:
+```math
+   P(\text{obtener un número par}) = P(2) + P(4) + P(6) = \frac{1}{6} + \frac{1}{6} + \frac{1}{6} = \frac{1}{2}
+```
+
+Estas reglas y propiedades nos aseguran que las probabilidades que asignamos tienen sentido y son coherentes. Nos dan un marco para razonar lógicamente acerca de eventos inciertos y sus posibilidades relativas de ocurrencia.
