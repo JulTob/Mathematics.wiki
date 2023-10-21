@@ -706,3 +706,77 @@ Estas medidas describen la forma o apariencia de la distribución.
 ### Conclusión
 
 Estas medidas descriptivas proporcionan una forma concisa de resumir y entender las características clave de una distribución de probabilidad. Son esenciales en estadística y análisis de datos para comparar y contrastar diferentes conjuntos de datos o distribuciones de probabilidad.
+
+
+# Pruebas Repetidas
+
+Las **pruebas repetidas** se refieren a la realización de un experimento o prueba aleatoria varias veces bajo las mismas condiciones. Estas pruebas son fundamentales en estadística y probabilidad porque nos permiten entender el comportamiento a largo plazo de los fenómenos aleatorios.
+
+### 1. Ley de los Grandes Números
+
+Una de las principales razones por las que las pruebas repetidas son importantes es la **Ley de los Grandes Números**. Esta ley establece que, si repetimos una prueba aleatoria un número grande de veces, el promedio de los resultados tiende a acercarse al valor esperado a medida que el número de pruebas aumenta.
+
+Formalmente, si $\(X_1, X_2, \dots, X_n\)$ son variables aleatorias independientes e idénticamente distribuidas con valor esperado $\(E(X_i) = \mu\)$ y varianza finita, entonces:
+```math
+[ \frac{X_1 + X_2 + \dots + X_n}{n} \rightarrow \mu ]
+```
+cuando $\( n \rightarrow \infty \)$ .
+
+### 2. Teorema del Límite Central
+
+El **Teorema del Límite Central** es otro resultado fundamental relacionado con pruebas repetidas. Establece que la suma de un número grande de variables aleatorias independientes e idénticamente distribuidas, cada una con valor esperado y varianza finita, tendrá aproximadamente una distribución normal, independientemente de la forma de la distribución original de cada variable.
+
+Formalmente, si $\(X_1, X_2, \dots, X_n\)$ son variables aleatorias independientes e idénticamente distribuidas con $\(E(X_i) = \mu\)$ y $\(Var(X_i) = \sigma^2\)$ , entonces:
+```math
+[ \frac{X_1 + X_2 + \dots + X_n - n\mu}{\sigma \sqrt{n}} ]
+```
+converge en distribución a una variable aleatoria normal estándar cuando $\( n \rightarrow \infty \)$ .
+
+### 3. Ejemplo: Lanzamiento de una moneda
+
+Imagina que lanzas una moneda justa (probabilidad de cara = 0.5 y probabilidad de sello = 0.5) muchas veces. La Ley de los Grandes Números indica que la proporción de caras tiende a 0.5 a medida que el número de lanzamientos aumenta.
+
+Si registramos la suma de los resultados (donde cara=1 y sello=0) después de $\(n\)$ lanzamientos y la estandarizamos, el Teorema del Límite Central nos dice que esa suma (ajustada) tendrá una distribución que se aproxima a la normal a medida que $\(n\)$ crece.
+
+### 4. Aplicaciones
+
+Las pruebas repetidas son la base de muchos conceptos en estadística, como los intervalos de confianza, las pruebas de hipótesis y la simulación de Monte Carlo. Estos conceptos se basan en la idea de repetir una prueba o experimento muchas veces para entender su comportamiento a largo plazo o bajo diferentes escenarios.
+
+### Conclusión
+
+Las pruebas repetidas y los conceptos relacionados, como la Ley de los Grandes Números y el Teorema del Límite Central, son pilares en el estudio de la probabilidad y la estadística. Nos dan una visión de cómo los fenómenos aleatorios se comportan a largo plazo y cómo podemos hacer inferencias basadas en muestras finitas.
+
+
+¡Entendido! El concepto de **fluctuaciones del azar** trata sobre cómo los resultados de un experimento aleatorio pueden variar debido al carácter intrínsecamente aleatorio del proceso, incluso cuando las condiciones generales permanecen constantes.
+
+## 1. Concepto Básico
+
+Cuando repetimos un experimento aleatorio varias veces, es probable que no obtengamos el mismo resultado exacto en cada intento. Estas variaciones en los resultados se deben a las fluctuaciones del azar. Es fundamental entender que estas fluctuaciones no indican necesariamente un error o problema en el experimento; son simplemente una manifestación del azar inherente al proceso.
+
+## 2. Ejemplo de Fluctuaciones: Lanzar una moneda
+
+Imagina que lanzas una moneda justa 10 veces y registras cuántas veces sale cara. En una serie de lanzamientos podrías obtener 6 caras, y en la siguiente serie podrías obtener 4. Estas variaciones en los resultados se deben a las fluctuaciones del azar.
+
+## 3. Teorema del Límite Central y Fluctuaciones
+
+El **Teorema del Límite Central**, que ya discutimos anteriormente, nos dice algo sobre estas fluctuaciones. Si tomamos la media de una gran muestra, esa media tendrá una distribución que se aproxima a la normal. Las fluctuaciones en esa media, alrededor del valor esperado, siguen un patrón normal. La magnitud de estas fluctuaciones se reduce a medida que aumenta el tamaño de la muestra.
+
+## 4. Significado Práctico
+
+En el mundo real, es esencial reconocer y entender las fluctuaciones del azar, especialmente cuando tomamos decisiones basadas en datos.
+
+- **Investigación científica**: Los científicos que realizan experimentos deben ser capaces de determinar si las diferencias en los resultados son debido a las fluctuaciones del azar o si indican un verdadero efecto o descubrimiento.
+
+- **Negocios y finanzas**: En el análisis financiero, por ejemplo, las fluctuaciones del azar pueden explicar las variaciones diarias en los precios de las acciones. Un buen analista debe distinguir entre estas fluctuaciones aleatorias y los verdaderos cambios en el valor de un activo.
+
+## 5. Controlando las Fluctuaciones
+
+Aunque no podemos eliminar las fluctuaciones del azar, hay formas de controlarlas o minimizar su impacto:
+
+- **Aumentar el tamaño de la muestra**: Generalmente, a medida que aumenta el tamaño de la muestra, el efecto de las fluctuaciones aleatorias tiende a disminuir, y nuestros estimadores se vuelven más precisos.
+
+- **Repetir experimentos**: Repitiendo un experimento varias veces y promediando los resultados, podemos obtener una mejor estimación del verdadero valor o efecto.
+
+## Conclusión
+
+Las fluctuaciones del azar son una parte inherente de los experimentos aleatorios y del análisis estadístico. Reconocer y entender estas fluctuaciones es fundamental para interpretar correctamente los datos y tomar decisiones informadas.
