@@ -187,7 +187,7 @@ Estrategia B	| -1,  1	 |  4, -4
 1. Puntos de Silla
    - Comprueba si hay algún valor en la matriz que sea el mínimo en su fila 
      y el máximo en su columna (o viceversa).
-     > - 
+     > - No tiene.
 
 2. Estrategias Mixtas
    - Si no hay un punto de silla, considera que cada jugador elige sus estrategias 
@@ -195,6 +195,7 @@ Estrategia B	| -1,  1	 |  4, -4
      probabilidad $p$ y la Estrategia $B$ con probabilidad $1−p$. Similarmente, 
      Daniel elige la Estrategia $X$ con probabilidad $q$ y la Estrategia $Y$ 
      con probabilidad $1−q$.
+     > - 
 
 3. Igualar Pagos Esperados
    - Para encontrar las estrategias mixtas óptimas, iguala los pagos esperados de 
