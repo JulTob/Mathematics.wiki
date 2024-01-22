@@ -2,7 +2,7 @@
 
 # Teoría de Juegos
 
-## Árboles de Juego
+## Árboles de Juego
 
 Representan las decisiones y sus posibles consecuencias.
 
@@ -98,27 +98,38 @@ graph TD
 > Confiesa | 50,50 | 0,100
 > No Confiesa| 100,0 | 1,1 
 
-Codificación (Base 4):
-   - 0: Nadie confiesa.
-   - 1: Solo Ana confiesa.
-   - 2: Solo Bob confiesa.
-   - 3: Ambos confiesan.
+> Codificación (Base 4):
+>    - 0: Nadie confiesa.
+>    - 1: Solo Ana confiesa.
+>    - 2: Solo Bob confiesa.
+>    - 3: Ambos confiesan.
 
-     - 000...0: Ninguno de los dos confiesa en ninguna ronda.
-     - 111...1: Ana confiesa en todas las rondas.
-     - 222...2: Bob confiesa en todas las rondas.
-     - 333...3: Ambos confiesan en todas las rondas.
-     - Combinaciones como 0123: Representan una secuencia de decisiones variadas a lo largo del juego.
+>      - 000...0: Ninguno de los dos confiesa en ninguna ronda.
+>      - 111...1: Ana confiesa en todas las rondas.
+>      - 222...2: Bob confiesa en todas las rondas.
+>      - 333...3: Ambos confiesan en todas las rondas.
+>      - Combinaciones como 0123: Representan una secuencia de decisiones variadas a lo largo del juego.
 
-Estrategias | en base 4 |  3 rondas | n rondas | total
------------| ---------- | ----------|----------|-------
-Ambos confiesan siempre | 333...3   | 150,150 | n50,n50 | $100n$
-Ana confiesa siempre | 111...1   | 0,300 | 0,n100 | $100n$
-Bob confiesa siempre | 222...2   | 300,0 | n100,0 | $100n$
-Nadie Confiesa | 000...0   | 3,3 | n,n | $2n$
-Tit 4 Tat | 121212... | 100,200 | 50n,50n | $100n$
-Trust Break | 012333...3| 101,101 | 1+50(n-1),1+50(n-1) | $2+100(n-1)$
-Last Confesion | 000...1| 2,102 | n-1, 100+n-1 | $100+2n-2$
-Last Betray | 000...3 | 52,52| n-1+50,n-1+50 | 100+2n-2
+> Estrategias | en base 4 |  3 rondas | n rondas | total
+> -----------| ---------- | ----------|----------|-------
+> Ambos confiesan siempre | 333...3   | 150,150 | n50,n50 | $100n$
+> Ana confiesa siempre | 111...1   | 0,300 | 0,n100 | $100n$
+> Bob confiesa siempre | 222...2   | 300,0 | n100,0 | $100n$
+> Nadie Confiesa | 000...0   | 3,3 | n,n | $2n$
+> Tit 4 Tat | 121212... | 100,200 | 50n,50n | $100n$
+> Trust Break | 012333...3| 101,101 | 1+50(n-1),1+50(n-1) | $2+100(n-1)$
+> Last Confesion | 000...1| 2,102 | n-1, 100+n-1 | $100+2n-2$
+> Last Betray | 000...3 | 52,52| n-1+50,n-1+50 | $100+2n-2$
 
 
+# Juegos Bipersonales de Suma Cero
+Este es un área fascinante de la teoría de juegos que trata sobre situaciones en las que lo que gana un jugador lo pierde el otro, manteniendo la suma total de las utilidades como constante (cero).
+
+###  Puntos de Silla
+Son situaciones en las que la elección de un jugador minimiza el máximo beneficio que el otro jugador puede obtener.
+
+### Estrategias Mixtas
+Cuando los jugadores eligen sus estrategias de manera aleatoria siguiendo una distribución de probabilidad.
+    Dominancia de Estrategias: Una estrategia domina a otra si siempre resulta en un mejor (o igual) resultado, independientemente de lo que haga el otro jugador.
+    Solución Óptima y Equilibrio de Nash: En estos juegos, el equilibrio de Nash ocurre en puntos donde ninguno de los jugadores puede mejorar su situación cambiando unilateralmente su estrategia.
+    Métodos de Resolución: Para juegos matriciales pequeños, se pueden aplicar métodos analíticos para encontrar la solución óptima.
