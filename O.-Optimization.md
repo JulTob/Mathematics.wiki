@@ -195,6 +195,7 @@ Estrategia B	| -1,  1	 |  4, -4
      probabilidad $p$ y la Estrategia $B$ con probabilidad $1−p$. Similarmente, 
      Daniel elige la Estrategia $X$ con probabilidad $q$ y la Estrategia $Y$ 
      con probabilidad $1−q$.
+
 3. Igualar Pagos Esperados
    - Para encontrar las estrategias mixtas óptimas, iguala los pagos esperados de 
      cada jugador entre sus estrategias y resuelve las ecuaciones resultantes 
