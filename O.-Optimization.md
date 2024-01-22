@@ -116,5 +116,9 @@ Ambos confiesan siempre | 333...3   | 150,150 | n50,n50 | $100n$
 Ana confiesa siempre | 111...1   | 0,300 | 0,n100 | $100n$
 Bob confiesa siempre | 222...2   | 300,0 | n100,0 | $100n$
 Nadie Confiesa | 000...0   | 3,3 | n,n | $2n$
+Tit 4 Tat | 121212... | 100,200 | 50n,50n | $100n$
+Trust Break | 012333...3| 101,101 | 1+50(n-1),1+50(n-1) | $2+100(n-1)$
+Last Confesion | 000...1| 2,102 | n-1, 100+n-1 | $100+2n-2$
+Last Betray | 000...3 | 52,52| n-1+50,n-1+50 | 100+2n-2
 
 
