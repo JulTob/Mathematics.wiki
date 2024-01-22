@@ -77,3 +77,44 @@ graph TD
 
 > Es interesante observar cómo las decisiones en la teoría de juegos a menudo dependen de las elecciones previas de otros jugadores. En este caso, la elección óptima de Bob se basa directamente en la acción inicial de Ana. 🔄
 
+
+
+### _Ejercicio de Teoría de Juegos: El Dilema del Prisionero Iterado_
+
+ En este ejercicio, exploraremos una variante del clásico Dilema del Prisionero, pero en una versión iterada. En el Dilema del Prisionero, dos criminales son arrestados y encarcelados en celdas separadas, sin posibilidad de comunicarse entre ellos. La policía ofrece a cada uno de ellos un trato: si uno confiesa y el otro no, el que confiesa sale libre y el otro recibe la pena máxima. Si ambos confiesan, ambos reciben una pena media. Si ninguno confiesa, ambos reciben una pena leve.
+
+ En la versión iterada, este escenario se juega varias veces seguidas, y los jugadores pueden adaptar su estrategia en función de las decisiones previas de su oponente.
+ Preguntas del Ejercicio
+
+ Si el juego se juega exactamente tres veces, ¿cuál sería una estrategia óptima para cada jugador, asumiendo que ambos quieren minimizar su tiempo en prisión?
+
+ ¿Cómo cambia tu respuesta si el número de rondas es desconocido o indefinido?
+
+
+> Podemos empezar por analizar la situación. Para ello podemos usar una matriz y un arbol. En este se pueden apreciar los siguientes casos
+
+> Ana\Bob | Confiesa | No Confiesa
+> -----------|--------------|-----------
+> Confiesa | 50,50 | 0,100
+> No Confiesa| 100,0 | 1,1 
+
+Codificación (Base 4):
+   - 0: Nadie confiesa.
+   - 1: Solo Ana confiesa.
+   - 2: Solo Bob confiesa.
+   - 3: Ambos confiesan.
+
+     - 000...0: Ninguno de los dos confiesa en ninguna ronda.
+     - 111...1: Ana confiesa en todas las rondas.
+     - 222...2: Bob confiesa en todas las rondas.
+     - 333...3: Ambos confiesan en todas las rondas.
+     - Combinaciones como 0123: Representan una secuencia de decisiones variadas a lo largo del juego.
+
+Estrategias | en base 4 |  3 rondas | n rondas | total
+-----------| ---------- | ----------|----------|-------
+Ambos confiesan siempre | 333...3   | 150,150 | n50,n50 | $100n$
+Ana confiesa siempre | 111...1   | 0,300 | 0,n100 | $100n$
+Bob confiesa siempre | 222...2   | 300,0 | n100,0 | $100n$
+Nadie Confiesa | 000...0   | 3,3 | n,n | $2n$
+
+
