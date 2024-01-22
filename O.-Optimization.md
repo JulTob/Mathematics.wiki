@@ -174,3 +174,26 @@ Una estrategia domina a otra si siempre resulta en un mejor (o igual) resultado,
 
 ### Métodos de Resolución
 Para juegos matriciales pequeños, se pueden aplicar métodos analíticos para encontrar la solución óptima.
+
+
+# _Ejercicio: Juego de Elección Estratégica_
+Imagina un juego entre dos jugadores, Carla y Daniel, con la siguiente matriz de pagos:
+
+Carla \ Daniel	| Estrategia X	| Estrategia Y
+-----|---|--
+Estrategia A	| 3, -3	 | -2, 2
+Estrategia B	| -1, 1	 | 4, -4
+
+1. Puntos de Silla
+   - Comprueba si hay algún valor en la matriz que sea el mínimo en su fila 
+     y el máximo en su columna (o viceversa).
+2. Estrategias Mixtas
+   - Si no hay un punto de silla, considera que cada jugador elige sus estrategias 
+     con ciertas probabilidades. Supongamos que Carla elige la Estrategia $A$ con 
+     probabilidad $p$ y la Estrategia $B$ con probabilidad $1−p$. Similarmente, 
+     Daniel elige la Estrategia $X$ con probabilidad $q$ y la Estrategia $Y$ 
+     con probabilidad $1−q$.
+3. Igualar Pagos Esperados
+   - Para encontrar las estrategias mixtas óptimas, iguala los pagos 
+     esperados de cada jugador entre sus estrategias y resuelve las 
+     ecuaciones resultantes para $p$ y $q$.
