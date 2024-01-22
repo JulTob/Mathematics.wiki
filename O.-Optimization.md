@@ -128,6 +128,8 @@ Este es un área fascinante de la teoría de juegos que trata sobre situaciones 
 ###  Puntos de Silla
 Son situaciones en las que la elección de un jugador minimiza el máximo beneficio que el otro jugador puede obtener.
 
+ Un punto de silla es una situación en un juego bipersonal de suma cero donde la estrategia elegida por un jugador resulta en el peor resultado posible para el otro jugador, dado que ese jugador también ha elegido su mejor estrategia. En otras palabras, es un punto en la matriz de pagos donde la elección de un jugador maximiza su propio pago mínimo y al mismo tiempo minimiza el pago máximo del oponente.
+
 ### Estrategias Mixtas
 Cuando los jugadores eligen sus estrategias de manera aleatoria siguiendo una distribución de probabilidad.
 
