@@ -149,7 +149,17 @@ Vamos a calcular las estrategias mixtas óptimas para ambos jugadores.
       De manera similar, Bob elige la Estrategia A con probabilidad $q$ y la Estrategia B con probabilidad $1−q$.
 
  2. #### Calcular los Pagos Esperados
-
+> El pago esperado para Alice, dado sus elecciones, es:
+>    * Estrategia 1: 
+>       * $-1·q + 2(1-q)$
+>    * Estrategia 2: 
+>       * $0·q + (-1)·(1-q)$
+>    Para que Alice esté indiferente entre sus estrategias y así maximizar su mínimo pago, 
+>    estos dos pagos esperados deben ser iguales.       
+>    Por lo tanto, igualamos las dos expresiones y resolvemos para $q$:   
+>       * $−1q+2(1−q)=0q−1(1−q)$
+>    Realizando los cálculos:    
+>       * $q=4/3​$
 
 ### Dominancia de Estrategias
 Una estrategia domina a otra si siempre resulta en un mejor (o igual) resultado, independientemente de lo que haga el otro jugador.
