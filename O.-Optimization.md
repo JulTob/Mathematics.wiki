@@ -153,13 +153,18 @@ Vamos a calcular las estrategias mixtas óptimas para ambos jugadores.
 >    * Estrategia 1: 
 >       * $-1·q + 2(1-q)$
 >    * Estrategia 2: 
->       * $0·q + (-1)·(1-q)$
+>       * $0·q + (-1)·(1-q)$      
 >    Para que Alice esté indiferente entre sus estrategias y así maximizar su mínimo pago, 
 >    estos dos pagos esperados deben ser iguales.       
 >    Por lo tanto, igualamos las dos expresiones y resolvemos para $q$:   
->       * $−1q+2(1−q)=0q−1(1−q)$
+>       * $−1q+2(1−q)=0q−1(1−q)$       
 >    Realizando los cálculos:    
->       * $q=4/3​$
+>       * $q=4/3​$     
+
+Entonces, Bob debería elegir la Estrategia A con una probabilidad de $3/4$​ y la Estrategia B con una probabilidad de $1/4$​.
+
+La solución con estrategias mixtas nos dice cómo Alice y Bob pueden "aleatorizar" sus estrategias para maximizar sus pagos esperados mínimos. En este caso, encontramos la probabilidad con la que Bob debería elegir cada una de sus estrategias. Un proceso similar se aplicaría para encontrar la mezcla óptima de estrategias para Alice.
+
 
 ### Dominancia de Estrategias
 Una estrategia domina a otra si siempre resulta en un mejor (o igual) resultado, independientemente de lo que haga el otro jugador.
