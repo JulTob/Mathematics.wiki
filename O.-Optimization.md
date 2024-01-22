@@ -133,6 +133,24 @@ Son situaciones en las que la elección de un jugador minimiza el máximo benefi
 ### Estrategias Mixtas
 Cuando los jugadores eligen sus estrategias de manera aleatoria siguiendo una distribución de probabilidad.
 
+Para encontrar las estrategias óptimas en un juego bipersonal de suma cero sin un punto de silla, a menudo recurrimos a las estrategias mixtas. Una estrategia mixta es una en la que un jugador elige aleatoriamente entre dos o más estrategias puras, con ciertas probabilidades asignadas a cada una.
+
+Dado el juego:
+
+Alice \ Bob | Estrategia A | Estrategia B
+-- | -- | --
+Estrategia 1 | -1, 1 | 2, -2
+Estrategia 2 | 0, 0 | -1, 1
+
+Vamos a calcular las estrategias mixtas óptimas para ambos jugadores.
+
+ 1. #### Asignar Probabilidades a las Estrategias
+      Supongamos que Alice elige la Estrategia 1 con probabilidad $p$ y la Estrategia 2 con probabilidad $1−p$. 
+      De manera similar, Bob elige la Estrategia A con probabilidad $q$ y la Estrategia B con probabilidad $1−q$.
+
+ 2. #### Calcular los Pagos Esperados
+
+
 ### Dominancia de Estrategias
 Una estrategia domina a otra si siempre resulta en un mejor (o igual) resultado, independientemente de lo que haga el otro jugador.
 
