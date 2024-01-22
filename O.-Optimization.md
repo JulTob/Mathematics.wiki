@@ -130,6 +130,12 @@ Son situaciones en las que la elección de un jugador minimiza el máximo benefi
 
 ### Estrategias Mixtas
 Cuando los jugadores eligen sus estrategias de manera aleatoria siguiendo una distribución de probabilidad.
-    Dominancia de Estrategias: Una estrategia domina a otra si siempre resulta en un mejor (o igual) resultado, independientemente de lo que haga el otro jugador.
-    Solución Óptima y Equilibrio de Nash: En estos juegos, el equilibrio de Nash ocurre en puntos donde ninguno de los jugadores puede mejorar su situación cambiando unilateralmente su estrategia.
-    Métodos de Resolución: Para juegos matriciales pequeños, se pueden aplicar métodos analíticos para encontrar la solución óptima.
+
+### Dominancia de Estrategias
+Una estrategia domina a otra si siempre resulta en un mejor (o igual) resultado, independientemente de lo que haga el otro jugador.
+
+### Solución Óptima y Equilibrio de Nash
+ En estos juegos, el equilibrio de Nash ocurre en puntos donde ninguno de los jugadores puede mejorar su situación cambiando unilateralmente su estrategia.
+
+### Métodos de Resolución
+Para juegos matriciales pequeños, se pueden aplicar métodos analíticos para encontrar la solución óptima.
