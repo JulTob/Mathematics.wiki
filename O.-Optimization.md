@@ -265,7 +265,7 @@ $(a,b)$ |  $( U(a,b) = 3a + 4b )$
 
 Supongamos que tienes dos empresas, A y B, que pueden elegir entre dos estrategias: Invertir en publicidad o no hacerlo. Las ganancias dependen de la elección simultánea de ambas empresas. La matriz de pagos es como sigue: 
 
- | B invierte | B no invierte
+ . | B invierte | B no invierte
 ---|---|---
 A invierte | (2,2) | (4,1)
 A no invierte | (1,4) | (3,3)
