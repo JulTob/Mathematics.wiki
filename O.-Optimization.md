@@ -271,3 +271,17 @@ A invierte | (2,2) | (4,1)
 A no invierte | (1,4) | (3,3)
 
 
+##  Equilibrio de Nash
+Explica que un Equilibrio de Nash ocurre cuando ningún jugador tiene nada que ganar cambiando solo su propia estrategia, dado que los otros jugadores mantienen las suyas sin cambios.
+
+ .            | B invierte | B change? | B no invierte
+--------------|------------|-----------|-----------------
+A invierte    | (2,2)      |    ←      | (4,1)
+A Change?     |   ↑        |    .      |   ↑
+A no invierte | (1,4)      |    ←      | (3,3)
+
+## Identificación de Equilibrios
+Mira cada combinación de estrategias y verifica si cambiar la estrategia beneficiaría a alguna de las empresas, asumiendo que la otra empresa no cambia la suya.
+
+## Incentivos para Desviarse
+Si encuentras un Equilibrio de Nash, considera si hay incentivos externos o cambios posibles en el juego que podrían hacer que una estrategia diferente sea más atractiva.
