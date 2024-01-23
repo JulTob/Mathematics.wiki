@@ -221,3 +221,18 @@ Estrategia B	| -1,  1	 |  4, -4
      Para Daniel, sería elegir la Estrategia X con una probabilidad de $(\frac{3}{5})$  
      y la Estrategia Y con una probabilidad de $(\frac{2}{5})$ .
 
+# Programación Lineal
+
+## _Ejercicio: Problema de Programación Lineal_
+
+Supongamos que tienes que resolver un problema de programación lineal que involucra maximizar una función objetivo sujeta a ciertas restricciones.
+
+### El Escenario:
+
+Imagina que eres el gerente de producción de una fábrica que produce dos tipos de productos: A y B. Para fabricar cada unidad del producto A, se necesitan 2 horas de trabajo y 3 kg de materia prima. Para el producto B, se requieren 4 horas de trabajo y 1 kg de materia prima. La fábrica dispone de un máximo de 16 horas de trabajo y 12 kg de materia prima por día. Cada unidad del producto A aporta un beneficio de 3 unidades monetarias, mientras que cada unidad del producto B aporta 4 unidades monetarias.
+
+Producto | horas | Material | Beneficio
+---|---|---|---
+A | 2h | 3kg | 3u
+B | 4h | 1kg | 4u
+Max | 16h | 12kg
