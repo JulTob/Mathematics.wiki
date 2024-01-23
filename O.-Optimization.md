@@ -250,5 +250,13 @@ Max | 16h | 12kg |
 
 Cada línea divide el plano en dos mitades: una que satisface la desigualdad (debajo o al lado de la línea) y otra que no la satisface (encima o al otro lado de la línea). La región factible, donde se superponen las áreas que satisfacen ambas desigualdades, es donde posiblemente se encuentre tu solución óptima.
 
+Para encontrar la solución óptima, debes identificar los vértices de la región factible, que son los puntos donde se cruzan las líneas de las restricciones. Estos vértices son puntos clave porque la solución óptima a un problema de programación lineal siempre se encuentra en uno de los vértices de la región factible.
 
+$(a,b)$ |  $( U(a,b) = 3a + 4b )$
+--------|--------------
+(0,4)   | 16
+(4,0)   | 12
+(3,2)   | 17
+(2,3)   | 18
+(3.2,2.4) | 19.2 
 
