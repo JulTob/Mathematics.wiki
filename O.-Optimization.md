@@ -248,3 +248,7 @@ Max | 16h | 12kg |
 
 <img width="1006" alt="Plot" src="https://github.com/JulTob/Mathematics/assets/25106693/47705190-b848-4cfa-9989-ccf0e5f69f54">
 
+Cada línea divide el plano en dos mitades: una que satisface la desigualdad (debajo o al lado de la línea) y otra que no la satisface (encima o al otro lado de la línea). La región factible, donde se superponen las áreas que satisfacen ambas desigualdades, es donde posiblemente se encuentre tu solución óptima.
+
+
+
