@@ -201,12 +201,12 @@ Estrategia B	| -1,  1	 |  4, -4
      > - X: $-3p + 1p̚ = -3p + (1-p) = -4p + 1$
      > - Y: $ 2p -4p̚ = -2p - 4(1-p) = 6p - 4$
    - #### Igualar los pagos esperados 
-     Para que Carla esté indiferente entre sus estrategias y así maximizar 
+     - Para que Carla esté indiferente entre sus estrategias y así maximizar 
      su mínimo pago, igualamos los pagos esperados de Estrategia A y B:
      > - $( 5q - 2 = -5q + 4 )$
      >    - $( 10q - 6 = 0 )$
      >    - $( q = 6:10 = \frac{6}{10} )$
-     Para Daniel, igualamos los pagos esperados de Estrategia X y Y:
+     - Para Daniel, igualamos los pagos esperados de Estrategia X y Y:
      > - $( -4p + 1 = 6p - 4 )$
      >   - $(10p - 3 )$
      >   - $( q = 3:10 = \frac{3}{10} )$ 
