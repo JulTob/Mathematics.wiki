@@ -211,10 +211,11 @@ Estrategia B	| -1,  1	 |  4, -4
      su mínimo pago, igualamos los pagos esperados de Estrategia A y B:
      > - $( 5q - 2 = -5q + 4 )$
      >    - $( 10q - 6 = 0 )$
-     >    - $( q = 6:10 = \frac{6}{10} )$
+     >    - $( q = 6:10 = \frac{3}{5} )$
      - Para Daniel, igualamos los pagos esperados de Estrategia X y Y:
      > - $( -4p + 1 = 6p - 4 )$
-     >   - $(10p - 3 )$
-     >   - $( q = 3:10 = \frac{3}{10} )$ 
-
+     >   - $(10p - 5 )$
+     >   - $( p = 5:10 = \frac{1}{2} )$ 
+     Así, la estrategia mixta óptima para Carla sería elegir la Estrategia A 
+     con una probabilidad de $(\frac{1}{2})$ y la Estrategia B con una probabilidad de $(\frac{1}{2})$ . Para Daniel, sería elegir la Estrategia X con una probabilidad de $(\frac{3}{5})$  y la Estrategia Y con una probabilidad de $(\frac{2}{5})$ .
 
