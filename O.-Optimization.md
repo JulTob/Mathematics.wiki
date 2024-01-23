@@ -245,3 +245,6 @@ Max | 16h | 12kg |
 - $( 2a + 4b ≤ 16)$ 
 - $( 3a + 1b ≤ 12)$ 
 - Maximizar: $U$
+
+<img width="1006" alt="Plot" src="https://github.com/JulTob/Mathematics/assets/25106693/47705190-b848-4cfa-9989-ccf0e5f69f54">
+
