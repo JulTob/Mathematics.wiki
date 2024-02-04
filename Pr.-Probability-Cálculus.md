@@ -825,14 +825,22 @@ graph TD;
 
     %% Path Styles
     linkStyle default stroke:#333,stroke-width:2px,color:gold;
-    linkStyle 0 stroke:#f66,stroke-width:2px;
-    linkStyle 2 stroke:#f66,stroke-width:2px;
-    linkStyle 4 stroke:#f66,stroke-width:2px;
-    linkStyle 6 stroke:#f66,stroke-width:2px;    
-    linkStyle 8 stroke:#f66,stroke-width:2px;
-    linkStyle 1 stroke:#6f6,stroke-width:2px;
-    linkStyle 3 stroke:#6f6,stroke-width:2px;
-    linkStyle 5 stroke:#6f6,stroke-width:2px;
-    linkStyle 7 stroke:#6f6,stroke-width:2px;    
-    linkStyle 9 stroke:#6f6,stroke-width:2px;
+    linkStyle 0 stroke:#f66,stroke-width:2px,color:gold;
+    linkStyle 2 stroke:#f66,stroke-width:2px,color:gold;
+    linkStyle 4 stroke:#f66,stroke-width:2px,color:gold;
+    linkStyle 6 stroke:#f66,stroke-width:2px,color:gold;    
+    linkStyle 8 stroke:#f66,stroke-width:2px,color:gold;
+    linkStyle 10 stroke:#f66,stroke-width:2px,color:gold;
+    linkStyle 12 stroke:#f66,stroke-width:2px,color:gold;
+    linkStyle 14 stroke:#f66,stroke-width:2px,color:gold;
+    linkStyle 16 stroke:#f66,stroke-width:2px,color:gold;
+    linkStyle 1 stroke:#6f6,stroke-width:2px,color:gold;
+    linkStyle 3 stroke:#6f6,stroke-width:2px,color:gold;
+    linkStyle 5 stroke:#6f6,stroke-width:2px,color:gold;
+    linkStyle 7 stroke:#6f6,stroke-width:2px,color:gold;    
+    linkStyle 9 stroke:#6f6,stroke-width:2px,color:gold;
+    linkStyle 11 stroke:#6f6,stroke-width:2px,color:gold;
+    linkStyle 13 stroke:#6f6,stroke-width:2px,color:gold;
+    linkStyle 15 stroke:#6f6,stroke-width:2px,color:gold;
+    linkStyle 17 stroke:#6f6,stroke-width:2px,color:gold;
 ```
