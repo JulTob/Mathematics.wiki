@@ -792,8 +792,8 @@ Se definen los sucesos $A$ y $B$ como “`el jugador A gana el partido`” y “
 graph TD;
     %% Node Styles
     style S1 fill:#009,stroke:#fff,stroke-width:2px
-    style AG fill:#900,stroke:#fff,stroke-width:5px
-    style BG fill:#090,stroke:#fff,stroke-width:5px
+    style AG fill:#900,stroke:#fff,stroke-width:5px,color:gold
+    style BG fill:#090,stroke:#fff,stroke-width:5px,color:gold
 
 
     S1{Set 1} -->|2:3| A[A 1 : B 0]
