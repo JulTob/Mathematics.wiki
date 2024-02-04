@@ -790,9 +790,14 @@ Se definen los sucesos $A$ y $B$ como “`el jugador A gana el partido`” y “
 > 
 ```mermaid
 graph TD;
-    I[Inicio] --> S1{Set 1}
-    S1 -->|2:3| A[A 1 : B 0]
-    S1 -->|1:3| B[A 0 : B 1]
+    %% Node Styles
+    style S1 fill:#009,stroke:#fff,stroke-width:2px
+    style AG fill:#900,stroke:#fff,stroke-width:5px
+    style BG fill:#090,stroke:#fff,stroke-width:5px
+
+
+    S1{Set 1} -->|2:3| A[A 1 : B 0]
+    S1{Set 1} -->|1:3| B[A 0 : B 1]
 
     A --> |2:3| AA[A 2 : B 0]
     A --> |1:3| AB[A 1 : B 1]
@@ -818,4 +823,16 @@ graph TD;
     AABB --> |2:3| AG((A gana))
     AABB --> |1:3| BG((B gana))
 
+    %% Path Styles
+    linkStyle default stroke:#333,stroke-width:2px,color:gold;
+    linkStyle 0 stroke:#f66,stroke-width:2px;
+    linkStyle 2 stroke:#f66,stroke-width:2px;
+    linkStyle 4 stroke:#f66,stroke-width:2px;
+    linkStyle 6 stroke:#f66,stroke-width:2px;    
+    linkStyle 8 stroke:#f66,stroke-width:2px;
+    linkStyle 1 stroke:#6f6,stroke-width:2px;
+    linkStyle 3 stroke:#6f6,stroke-width:2px;
+    linkStyle 5 stroke:#6f6,stroke-width:2px;
+    linkStyle 7 stroke:#6f6,stroke-width:2px;    
+    linkStyle 9 stroke:#6f6,stroke-width:2px;
 ```
