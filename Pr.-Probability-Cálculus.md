@@ -780,3 +780,28 @@ Aunque no podemos eliminar las fluctuaciones del azar, hay formas de controlarla
 ## Conclusión
 
 Las fluctuaciones del azar son una parte inherente de los experimentos aleatorios y del análisis estadístico. Reconocer y entender estas fluctuaciones es fundamental para interpretar correctamente los datos y tomar decisiones informadas.
+
+
+# Ejercicios
+
+> Los jugadores de tenis $A$ y $B$ juegan un partido al mejor de cinco sets (es decir, el primero que gane tres sets gana el partido). 
+Se supone que los resultados de los sets son independientes y que las probabilidades de que $A$ y $B$ ganen un set son $2/3$ y $1/3$, respectivamente. 
+Se definen los sucesos $A$ y $B$ como “`el jugador A gana el partido`” y “`el jugador B gana el partido`”, respectivamente, y se define $T$ como el número total de sets jugados en el partido.
+> 
+```mermaid
+graph TD;
+    A[Inicio] -->|p| B[Jugador A gana Set 1]
+    A[Inicio] -->|1-p| C[Jugador B gana Set 1]
+    B -->|p| D[Jugador A gana Set 2]
+    B -->|1-p| E[Jugador B gana Set 2]
+    C -->|p| F[Jugador A gana Set 2]
+    C -->|1-p| G[Jugador B gana Set 2]
+    D -->|p| H((A gana partido 2-0))
+    D -->|1-p| I[Jugador B gana Set 2]
+    E -->|p| J((A gana partido 2-1))
+    F -->|1-p| K((B gana partido 2-1))
+    I -->|p| L((A gana partido 2-1))
+    G -->|1-p| M((B gana partido 2-0))
+
+
+```
