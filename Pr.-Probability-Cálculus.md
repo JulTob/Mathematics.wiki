@@ -790,18 +790,32 @@ Se definen los sucesos $A$ y $B$ como “`el jugador A gana el partido`” y “
 > 
 ```mermaid
 graph TD;
-    A[Inicio] -->|p| B[Jugador A gana Set 1]
-    A[Inicio] -->|1-p| C[Jugador B gana Set 1]
-    B -->|p| D[Jugador A gana Set 2]
-    B -->|1-p| E[Jugador B gana Set 2]
-    C -->|p| F[Jugador A gana Set 2]
-    C -->|1-p| G[Jugador B gana Set 2]
-    D -->|p| H((A gana partido 2-0))
-    D -->|1-p| I[Jugador B gana Set 2]
-    E -->|p| J((A gana partido 2-1))
-    F -->|1-p| K((B gana partido 2-1))
-    I -->|p| L((A gana partido 2-1))
-    G -->|1-p| M((B gana partido 2-0))
+    I[Inicio] --> S1{Set 1}
+    S1 -->|2:3| A[A 1 : B 0]
+    S1 -->|1:3| B[A 0 : B 1]
 
+    A --> |2:3| AA[A 2 : B 0]
+    A --> |1:3| AB[A 1 : B 1]
+
+    B --> |2:3| AB[A 1 : B 1]
+    B --> |1:3| BB[A 0 : B 2]
+
+    AA --> |2:3| AG((A gana))
+    AA --> |1:3| AAB[A 2 : B 1]
+
+    AB --> |2:3| AAB[A 2 : B 1]
+    AB --> |1:3| ABB[A 1 : B 2]
+
+    BB --> |2:3| ABB[A 1 : B 2]
+    BB --> |1:3| BG((B gana))
+
+    AAB --> |2:3| AG((A gana))
+    AAB --> |1:3| AABB[A 2 : B 2]
+
+    ABB --> |2:3| AABB[A 2 : B 2]
+    ABB --> |1:3| BG((B gana))
+
+    AABB --> |2:3| AG((A gana))
+    AABB --> |1:3| BG((B gana))
 
 ```
