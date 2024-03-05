@@ -6,7 +6,7 @@
 >  - 𓁞 Euclides to the pharao Ptolemy I of Egypt 𓁛
 
 
-🦋 _The study of emergent properties, such as patterns and relationships._
+🦋 _The study of emergent properties, such as_ $\color{#52BFDD}patterns$ and $\color{#43BFDD} relationships $.
 
 🌪 Mathematics answers questions with **definite** answers.
 
