@@ -166,4 +166,24 @@ Maximizar el beneficio total de la fábrica.
 ```
 
 ### 2. Solución Utilizando el Método Simplex
+
  Resuelve el problema utilizando el método simplex. Describe cada paso del proceso, incluyendo la tabla simplex inicial y las operaciones de fila necesarias para alcanzar la solución óptima.
+
+```math
+\begin{align}
+\text{Max: } z = 50T + 30F \\
+ \\
+\ 2·T + 1·F + h_s =  800  \\
+\ 3·T + 2·F + c_s = 1000  \\
+\end{align}
+```
+```math
+\begin{array}{c|cccc|c}
+    &   T &   F & s_1 & s_2 & \text{RHS} \\
+                                          \\
+z   & -50 & -30 &   0 &   0 & 0            \\
+s_1 &   2 &   1 &   1 &   0 & 800           \\
+s_2 &   3 &   2 &   0 &   1 & 1000           \\
+                                              \\
+\end{array}
+```
