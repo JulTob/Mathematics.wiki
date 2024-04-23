@@ -165,3 +165,5 @@ Maximizar el beneficio total de la fábrica.
 \end{align}
 ```
 
+### 2. Solución Utilizando el Método Simplex
+ Resuelve el problema utilizando el método simplex. Describe cada paso del proceso, incluyendo la tabla simplex inicial y las operaciones de fila necesarias para alcanzar la solución óptima.
