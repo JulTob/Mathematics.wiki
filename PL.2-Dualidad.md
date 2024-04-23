@@ -153,7 +153,7 @@ Maximizar el beneficio total de la fábrica.
 
 
 ```math
-\begin{align*}
+\begin{align}
 \text{Maximizar: } z = 50T + 30F \\
 \text{sujeto a: } \\
 \ 2·T + 1·F \leq 800 \text{[horas]} \\
@@ -162,6 +162,6 @@ Maximizar el beneficio total de la fábrica.
 \mathbf{T} \geq \mathbf{0} \\
 \mathbf{F} \geq \mathbf{0} \\
 
-\end{align*}
+\end{align}
 ```
 
