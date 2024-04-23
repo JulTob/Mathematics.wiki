@@ -127,3 +127,41 @@ Cuando $x$ y $y$ son soluciones óptimas para sus respectivos problemas, las des
 ```
 Este resultado implica que los valores óptimos de las funciones objetivo del primal y del dual son iguales, lo cual valida la dualidad fuerte. Si uno de los problemas tiene una solución óptima, el otro también debe tenerla, y los valores óptimos deben ser iguales.
 
+
+
+
+
+
+***
+
+# Problema de Examen: Optimización de la Producción
+
+Una fábrica produce dos tipos de productos electrónicos: tabletas (T) y teléfonos (F). El proceso de fabricación de ambos productos requiere dos tipos de recursos: tiempo de ensamblaje y componentes electrónicos. Cada tableta que se produce requiere 2 horas de ensamblaje y 3 componentes electrónicos. Cada teléfono requiere 1 hora de ensamblaje y 2 componentes electrónicos. La fábrica dispone de un máximo de 800 horas de ensamblaje y 1000 componentes electrónicos por mes.
+
+Los beneficios obtenidos por cada tableta y teléfono vendidos son $50 y $30, respectivamente.
+
+
+Objetivo:
+
+Maximizar el beneficio total de la fábrica.
+
+
+## Preguntas del Problema
+
+### 1. Formulación del Modelo
+- Formula el problema de programación lineal para maximizar el beneficio total.
+
+
+```math
+\begin{align*}
+\text{Maximizar: } z = 50T + 30F \\
+\text{sujeto a: } \\
+\ 2·T + 1·F \leq 800 \text{[horas]} \\
+\ 3·T + 2·F \leq 1000 \text{[componentes]} \\
+
+\mathbf{T} \geq \mathbf{0} \\
+\mathbf{F} \geq \mathbf{0} \\
+
+\end{align*}
+```
+
