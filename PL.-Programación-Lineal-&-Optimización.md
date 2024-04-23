@@ -67,6 +67,28 @@ b. Determinar el máximo de la función objetivo mediante consideraciones geomé
 
 c. Determinar los precios sombra mediante consideraciones geométricas
 
+
+# Formulación Matricial de un Problema de Programación Lineal
+
+1. Función Objetivo
+```math
+\max \text{ o } \min \quad z = \mathbf{c}^T \mathbf{x}
+```
+Aquí, $c$ es el vector de coeficientes de la función objetivo, y $x$ es el vector de variables de decisión.
+
+2. Restricciones
+```math
+\mathbf{A} \mathbf{x} \leq \mathbf{b}
+```
+Donde $\mathbf{A}$ es la matriz de coeficientes de las restricciones, $\mathbf{x}$ es el vector de variables de decisión, y $\mathbf{b}$ es el vector de términos constantes del lado derecho de las restricciones.
+
+3. Variables de Decisión
+```math
+\mathbf{x} \geq \mathbf{0}
+```
+Las variables de decisión son representadas por el vector xx, y generalmente se requiere que todas sean no negativas
+
+
 ***
 # Ejercicio
 Un usuario de tiene contratos con 3 proveedores de telefon ́ıa mo ́vil. El proveedor 1 cobra 16 do ́lares fijos por mes, ma ́s 0.25 do ́lares por minuto de conexio ́n. El proveedor 2 cobra 25 do ́lares por mes, pero el coste por minuto se reduce a 0.21 do ́lares, y con el proveedor 3, la tarifa fija es 18 do ́lares mensuales, y la proporcional es 0.22 do ́lares por minuto.
