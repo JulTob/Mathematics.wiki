@@ -112,7 +112,6 @@ t & 1 & 2 & 0 & 1 & 80 \\
 ```math
 \begin{array}{c|cccc|c}
  & x & y & s & t & \text{RHS} \\
-\hline
 z & 0 & -10 & 20 & 0 & 2000 \\
 s & 1 & 0.5 & 0.5 & 0 & 50 \\
 t & 0 & 1.5 & -0.5 & 1 & 30 \\
@@ -198,3 +197,5 @@ t & = 5  & \text{unidades de materia prima no utilizadas}\\
 
 Estos valores de holgura indican que, en la solución óptima donde el beneficio es maximizado, todavía hay capacidad no utilizada en términos de horas de trabajo y materia prima, lo que podría permitir ajustes adicionales o indicar cierta ineficiencia en el uso completo de los recursos disponibles.
 
+
+Osea que si tenemos mucha holgura podemos intentar aumentar nuestros recursos o directamente contar con menos.  Si la holgura de un factor es menor deberíamos adquirir más de este recurso. Es decir, si la holgura de $s$ es pequeña deberemos contratar más trabajadores, y si lo es $t$ debemos adquirir más materia prima. Por el contrario deberiamos reducir la plantilla si la holgura de $s$ es grande, o vender materia prima que es sobrante si $t$ es grande.
