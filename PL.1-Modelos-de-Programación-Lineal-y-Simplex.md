@@ -174,3 +174,27 @@ El método simplex explora soluciones básicas factibles moviéndose a lo largo 
 
 ## Condiciones de Optimalidad
 El algoritmo se detiene cuando todos los coeficientes de la función objetivo en la tabla simplex son no negativos en un problema de maximización (o no positivos en minimización). Esto se basa en la dualidad en programación lineal, que indica que si todas estas condiciones son satisfechas, no se pueden obtener mejoras adicionales en la función objetivo y la solución actual es óptima.
+
+### ¿Se pueden determinar los valores de $s$ y $t$?
+¡Sí, definitivamente se pueden determinar los valores de las variables de holgura ss y tt en el problema de los productos A y B! Estos valores son importantes porque indican cuánta capacidad restante hay en cada restricción después de que se han tomado las decisiones de producción optimizadas. En el contexto de nuestro ejemplo, $s$ y $t$ pueden proporcionar información sobre cuántas horas de trabajo y cuántas unidades de materia prima quedan sin usar, respectivamente.
+
+En la solución final, podemos ver:
+- $x = 35$ unidades de A
+- $y = 20$ unidades de B
+- $z = 2667$ es el beneficio máximo.
+
+### Valores de las Variables de Holgura $s$ y $t$:
+- La variable $s$ se relaciona con la restricción original $2x+y≤100$, representando las horas de trabajo. 
+- La variable $t$ se relaciona con la restricción original $x+2y≤80$, representando las unidades de materia prima.
+```math
+\begin{align*}
+2(35) + (20) + s & = 100 \\
+(35) + 2(20) + t & = 80  \\
+\\
+s & = 10 & \text{horas de trabajo no utilizadas}\\
+t & = 5  & \text{unidades de materia prima no utilizadas}\\
+\end{align*}
+```
+
+Estos valores de holgura indican que, en la solución óptima donde el beneficio es maximizado, todavía hay capacidad no utilizada en términos de horas de trabajo y materia prima, lo que podría permitir ajustes adicionales o indicar cierta ineficiencia en el uso completo de los recursos disponibles.
+
