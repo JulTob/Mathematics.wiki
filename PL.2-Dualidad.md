@@ -113,6 +113,17 @@ u, v \geq 0
 \end{align*}
 ```
 
+## Relación de Debilidad
+Supongamos que $x$ es una solución factible para el primal y $y$ es una solución factible para el dual. 
+Comparando las restricciones y comparándolas entre ellas podemos observar que:
+```math
+\mathbf{c}^T \mathbf{x} \leq \mathbf{y}^T \mathbf{A} \mathbf{x} \leq \mathbf{y}^T \mathbf{b}
+
+```
+Cuando $x$ y $y$ son soluciones óptimas para sus respectivos problemas, las desigualdades se convierten en igualdades:
+
 ```math
 \mathbf{c}^T \mathbf{x} = \mathbf{y}^T \mathbf{b}
 ```
+Este resultado implica que los valores óptimos de las funciones objetivo del primal y del dual son iguales, lo cual valida la dualidad fuerte. Si uno de los problemas tiene una solución óptima, el otro también debe tenerla, y los valores óptimos deben ser iguales.
+
