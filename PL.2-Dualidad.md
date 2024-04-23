@@ -97,4 +97,22 @@ u, v \geq 0
 
 >  El valor óptimo del primal (beneficio máximo que se puede obtener) es igual al valor óptimo del dual (costo mínimo de los recursos necesarios para lograr ese beneficio).
 
+```math
+\begin{align*}
+\text{Maximizar: } z = \mathbf{c}^T \mathbf{x} \\
+\text{sujeto a: } \mathbf{A} \mathbf{x} \leq \mathbf{b} \\
+\mathbf{x} \geq \mathbf{0}
+\end{align*}
+```
 
+```math
+\begin{align*}
+\text{Minimizar: } w = \mathbf{b}^T \mathbf{y} \\
+\text{sujeto a: } \mathbf{A}^T \mathbf{y} \geq \mathbf{c} \\
+\mathbf{y} \geq \mathbf{0}
+\end{align*}
+```
+
+```math
+\mathbf{c}^T \mathbf{x} = \mathbf{y}^T \mathbf{b}
+```
