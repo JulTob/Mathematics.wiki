@@ -1,6 +1,57 @@
-#
+# ¿Qué es la Programación Lineal?
+
+La programación lineal (PL) implica optimizar (maximizar o minimizar) una función objetivo lineal, sujeta a un conjunto de restricciones lineales. Esto se puede expresar en la forma general como:
+
+```math
+\text{Maximizar o Minimizar:   } 
+z = c_1 x_1 + c_2 x_2 + \cdots + c_n x_n
+```
+```math
+\text{Sujeto a:   } 
+\begin{align*}
+a_{11}x_1 + a_{12}x_2 + \cdots + a_{1n}x_n & \leq b_1 \\
+a_{21}x_1 + a_{22}x_2 + \cdots + a_{2n}x_n & \leq b_2 \\
+& \vdots \\
+a_{m1}x_1 + a_{m2}x_2 + \cdots + a_{mn}x_n & \leq b_m
+\end{align*}
+```
+```math
+x_1, x_2, \dots, x_n \geq 0
+```
+
+Donde:
+- $c_i$ son los coeficientes de la función objetivo.
+- $x_i$ son las variables de decisión.
+- $a_{ij}$ son los coeficientes de las restricciones.
+- $b_i$ son los términos constantes de las restricciones.
 
 
+# Programación Entera
+
+La programación entera (PE) es una subclase de la programación lineal donde algunas o todas las variables de decisión están restringidas a tomar valores enteros. Esto es útil en situaciones donde las variables de decisión representan cantidades discretas, como número de objetos o decisiones de sí/no.
+
+# ¿Cómo se resuelven estos problemas?
+
+### Modelado del problema
+Identificar la función objetivo, las variables de decisión, y las restricciones basadas en el problema real.
+
+### Formulación matemática
+Escribir el modelo en forma algebraica.
+
+### Solución del problema
+Programación lineal
+- Se pueden utilizar métodos como el simplex o el de puntos interiores.
+Programación entera
+- Métodos como el de ramificación y acotamiento (branch and bound) son comunes.
+
+
+
+
+
+
+
+
+***
 
 # Ejercicio
 Dado el siguiente problema de programación lineal
