@@ -52,7 +52,9 @@ donde $\mathbf{y}$ es el vector de variables duales.
 
 ***
 
-# Ejemplo: Problema Primal
+# Ejemplo
+
+## Problema Primal
 
 Supongamos que una empresa produce dos tipos de productos: A y B. El producto A aporta un beneficio de $100 por unidad y el producto B aporta un beneficio de $150 por unidad. La empresa dispone de dos recursos principales para la producción: mano de obra y materiales. Cada unidad de A requiere 3 horas de mano de obra y 2 kg de materiales, mientras que cada unidad de B requiere 5 horas de mano de obra y 3 kg de materiales. La empresa dispone de 120 horas de mano de obra y 100 kg de materiales.
 
@@ -65,3 +67,34 @@ Supongamos que una empresa produce dos tipos de productos: A y B. El producto A 
 x, y \geq 0
 \end{align*}
 ```
+
+
+## Problema Dual
+El problema dual asociado se enfoca en los recursos (mano de obra y materiales), considerando los precios sombra de estos recursos. Las variables duales $u$ y $v$ representarán el valor por hora de mano de obra y el valor por kilogramo de material, respectivamente.
+
+```math
+\begin{align*}
+\text{Minimizar: } w = 120u + 100v \\
+\text{sujeto a: } \\
+3u + 2v \geq 100 \\
+5u + 3v \geq 150 \\
+u, v \geq 0
+\end{align*}
+```
+
+- $u$ (precio sombra de la mano de obra) indica cuánto aumentaría el beneficio total si se dispusiera de una hora adicional de mano de obra.
+- $v$ (precio sombra de los materiales) muestra el incremento en el beneficio si se pudiera usar un kilogramo adicional de material.
+
+# Uso del Dual en la Planificación de Recursos:
+  Los valores de $u$ y $v$ ayudan a determinar si vale la pena invertir más en ciertos recursos. Si el precio sombra de un recurso es alto, puede justificarse una inversión adicional en ese recurso.
+
+
+
+
+
+
+# Teorema de Dualidad
+
+>  El valor óptimo del primal (beneficio máximo que se puede obtener) es igual al valor óptimo del dual (costo mínimo de los recursos necesarios para lograr ese beneficio).
+
+
