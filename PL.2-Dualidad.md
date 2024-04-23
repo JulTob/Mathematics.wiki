@@ -1,0 +1,67 @@
+La dualidad es un concepto fundamental en la programación lineal que establece una relación muy interesante entre dos problemas asociados: el problema primal y el problema dual. Esta relación no solo es teóricamente fascinante sino también muy útil desde el punto de vista práctico. Vamos a desglosarlo:
+
+# Problema Primal
+
+Consideremos un problema de programación lineal típico, el cual llamamos el problema "primal". Este puede ser de maximización o minimización. Por ejemplo, un problema de maximización se ve así:
+
+```math
+\begin{align*}
+\text{Maximizar: } z = \mathbf{c}^T \mathbf{x} \\
+\text{sujeto a: } \mathbf{A} \mathbf{x} \leq \mathbf{b} \\
+\mathbf{x} \geq \mathbf{0}
+\end{align*}
+```
+
+donde:
+* $\mathbf{c}$ es el vector de variables de decisión.
+* $\mathbf{x}$ es el vector de variables de decisión.  
+* $\mathbf{A}$ es la matriz de coeficientes de las restricciones.
+* $\mathbf{b}$ es el vector de términos constantes del lado derecho de las restricciones.
+
+# Problema Dual
+
+Asociado a cada problema primal, hay un problema dual correspondiente. Si el primal es un problema de maximización, entonces el dual será de minimización, y viceversa. La formulación del problema dual depende de la estructura del problema primal. Para el problema primal de maximización mencionado, el dual sería:
+
+```math
+\begin{align*}
+\text{Minimizar: } w = \mathbf{b}^T \mathbf{y} \\
+\text{sujeto a: } \mathbf{A}^T \mathbf{y} \geq \mathbf{c} \\
+\mathbf{y} \geq \mathbf{0}
+\end{align*}
+```
+donde $\mathbf{y}$ es el vector de variables duales.
+
+
+
+# Interpretación Económica
+  
+  Las variables del problema dual pueden interpretarse como precios sombra o costos marginales asociados a los recursos en las restricciones del problema primal. Por ejemplo, en un problema de producción, $y_i$​ podría representar el costo por unidad adicional del recurso $i$.
+
+# Teorema de la Dualidad Fuerte
+  Si existe una solución óptima para el problema primal (o dual), entonces también existe una solución óptima para el dual (o primal), y los valores de las funciones objetivo en estas soluciones son iguales. Esto significa que resolver el problema primal o el dual lleva al mismo resultado óptimo en términos de valor de la función objetivo.
+
+# Implicaciones Prácticas
+  La dualidad proporciona un marco para la verificación de soluciones y análisis de sensibilidad. Saber cómo afectan los cambios en los parámetros de recursos (como en $b$) al valor óptimo puede ser crítico para la toma de decisiones.
+
+# Uso de la Dualidad en la Solución de Problemas
+  
+  En la práctica, a veces puede ser más fácil resolver el problema dual que el primal, especialmente cuando el dual tiene una estructura más sencilla o cuando las técnicas de solución disponibles son más adecuadas para el formato del dual.
+
+
+
+
+***
+
+# Ejemplo: Problema Primal
+
+Supongamos que una empresa produce dos tipos de productos: A y B. El producto A aporta un beneficio de $100 por unidad y el producto B aporta un beneficio de $150 por unidad. La empresa dispone de dos recursos principales para la producción: mano de obra y materiales. Cada unidad de A requiere 3 horas de mano de obra y 2 kg de materiales, mientras que cada unidad de B requiere 5 horas de mano de obra y 3 kg de materiales. La empresa dispone de 120 horas de mano de obra y 100 kg de materiales.
+
+```math
+\begin{align*}
+\text{Maximizar: } z = 100x + 150y \\
+\text{sujeto a: } \\
+3x + 5y \leq 120 \\
+2x + 3y \leq 100 \\
+x, y \geq 0
+\end{align*}
+```
