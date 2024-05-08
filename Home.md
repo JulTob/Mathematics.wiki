@@ -17,6 +17,20 @@
 
 0. ## [Fundamentals of Math](https://github.com/JulTob/Mathematics/wiki/0.-%F0%9F%8F%97--F%E1%B4%9C%C9%B4%E1%B4%85%E1%B4%80%E1%B4%8D%E1%B4%87%C9%B4%E1%B4%9B%E1%B4%80%CA%9F%EA%9C%B1-%E1%B4%8F%EA%9C%B0-M%E1%B4%80%E1%B4%9B%CA%9C)
 
+Here you will learn the basic tools of mathematics:
+- How the process of [problem solving](https://github.com/JulTob/Mathematics/wiki/0.1.-%F0%9F%9B%A0%EF%B8%8F-P%CA%80%E1%B4%8F%CA%99%CA%9F%E1%B4%87%E1%B4%8D-S%E1%B4%8F%CA%9F%E1%B4%A0%C9%AA%C9%B4%C9%A2) is used.
+
+- The core fundamentals of how to [think mathematically](https://github.com/JulTob/Mathematics/wiki/0.1.1.-Mathematical-thinking)
+
+- We present NUMBERS and the basic notions of [Arithmetics](https://github.com/JulTob/Mathematics/wiki/0.1.2.-%E2%9C%8C%F0%9F%8F%BC-Basic-Arithmetics), this is the manipulation of numbers and quantities.
+   - How we use [notation](https://github.com/JulTob/Mathematics/wiki/0.1.3.-Notaci%C3%B3n) and [number bases](https://github.com/JulTob/Mathematics/wiki/0.1.3.1%E2%9C%8C%F0%9F%8F%BC-Number-bases) to represent quantities.
+   - Advanced arithmetic such as [exponents](https://github.com/JulTob/Mathematics/wiki/0.1.4.-Ex%E1%B4%A9%E1%B4%8F%C9%B4%E1%B4%87%C9%B4%E1%B4%9B%E1%B4%87%EA%9C%B1) and [logarithms](https://github.com/JulTob/Mathematics/wiki/0.1.4.-Logarithms) in a comprehensive way.
+
+- [Sets, the stars of Mathematics](https://github.com/JulTob/Mathematics/wiki/0.2.-S%E1%B4%87%E1%B4%9B%EA%9C%B1)
+
+- [Pre-Algebra](https://github.com/JulTob/Mathematics/wiki/0.3.-%F0%9F%8D%8F--P%CA%80%E1%B4%87-A%CA%9F%C9%A2%E1%B4%87%CA%99%CA%80%E1%B4%80), the introduction of variables and algebraic principles with universal applications.
+
+
 1. ## 🔎[Mathematical Language & Logic](https://github.com/JulTob/Mathematics/wiki/1.--%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%8F%AB-Mathematical-Language)
 
    🏛 The foundation of mathematics. Strongly related to philosophy. It deals with the principles of reasoning and inference. In mathematics, logic helps us ensure the soundness of arguments, proofs, and mathematical reasoning, enabling mathematicians to establish the validity of statements and proofs.
