@@ -20,4 +20,18 @@ Operational Research isn't just theoretical; it's a cornerstone in many fields:
 
 - 🥽 **Technology**: With the advent of big data and advanced computing, OR techniques are fundamental in data mining, network security, and systems engineering.
 
-- 🪖 **Military**: OR as a practical discipline was born in the military. The allocation of resources in an efective way allows for the safety and effectiveness of military projects. 
+- 🪖 **Military**: OR as a practical discipline was born in the military. The allocation of resources effectively allows for the safety and effectiveness of military projects. 
+
+
+
+## Techniques
+Operational Research uses a variety of methods to dissect and solve problems:
+
+- **Linear and Nonlinear Programming**: For optimizing allocation of resources.
+- **Queuing Theory**: To analyze and predict queue lengths and waiting times, crucial in both telecom and service industries.
+- **Simulation and Statistical Analysis**: Used for testing procedures and forecasting outcomes under uncertain conditions.
+- **Decision Analysis and Game Theory**: For strategic planning and competitive scenarios.
+
+
+
+The beauty of Operational Research lies in its versatility and its capacity to adapt to different scenarios and requirements. It empowers organizations and individuals to act confidently, backed by robust data and systematic analysis. In this section of our wiki, we'll dive deep into each method, explore case studies, and demonstrate the powerful impact of OR with practical examples. Join us in uncovering the strategies that make OR an indispensable part of modern analytics.
