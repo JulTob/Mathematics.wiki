@@ -63,9 +63,9 @@ As both formulas are *below* the limiting numbers (8, 12) we have to add some sl
 
 To start the Simplex Method, we set up the initial tableau. The columns represent the variables $x1$​, $x2$​, $s1$​, $s2$​, and the solution column (right-hand side, RHS). The rows represent the constraints including the objective function.
 
-| Basic Variable | $x_1$ | $x_2$ | $s_1$ | $s_2$ | = to |
+| Basic Variable | $\color{tomato}x_1$ | $\color{tomato}x_2$ | $\color{lime}s_1$ | $\color{lime}s_2$ | = to |
 |----------------| ----- | ----- | ----- | ----- | ---- |
-| $s_1$          | 1     | 2     | 1     | 0     | 8    | 
+| $s_1$          | 1     | $\color{gold}2$     | 1     | 0     | 8    | 
 | $s_2$          | 4     | 2     | 0     | 1     | 12   | 
 | $Z$            | -3    | -5    | 0     | 0     | 0    | 
 
@@ -118,11 +118,11 @@ The Simplex Method progresses by moving from one vertex of the feasible region t
        - $s_2$ row: New $s_2$ = Old $s_2$ - (Old $s_1$ × $1$)
        - $Z$ row: New $Z$ = Old $Z$ - (Old $s_1$ × $2.5$)
 
-| Basic Variable | $x_1$ | $x_2 = 4$ | $s_1$ | $s_2$ | = to |
+| Basic Variable | $x_1$ | $x_2$     | $s_1$ | $s_2$ | = to |
 |----------------| ----- | --------- | ----- | ----- | ---- |
 | $x_2 = 4$      | 0.5   | 1         | 0.5   | 0     | 4    | 
 | $s_2$          | 3     | 0         | -1    | 1     | 4    | 
-| $Z$            | 1.5   | 0         | 2.5   | 0     | 20   | 
+| $Z$            | -0.5  | 0         | 2.5   | 0     | 20   | 
 
 
 Check if there are any negative coefficients in the objective function row. If not, the current solution is optimal. 
@@ -136,10 +136,18 @@ All coefficients in $Z$ row are non-negative, indicating that the solution is op
 - Maximum $Z$ value is $20$
 
 ### Next iteration
-| Basic Variable | $x_1$ | $x_2 = 4$ | $s_1$ | $s_2$ | = to |
-|----------------| ----- | --------- | ----- | ----- | ---- |
-| $x_2 = 4$      | 0.5   | 1         | 0.5   | 0     | 4    | 
-| $s_2$          | 3     | 0         | -1    | 1     | 4    | 
-| $Z$            | 1.5   | 0         | 2.5   | 0     | 20   | 
+
+| Basic Variable | $x_1$             | $x_2$     | $s_1$ | $s_2$ | = to |
+|----------------| ----------------- | --------- | ----- | ----- | ---- |
+| $x_2$          | 0.5               | 1         | 0.5   | 0     | 4    | 
+| $x_1 = 4/3$    | $\color{gold}3$   | 0         | -1    | 1     | 4    | 
+| $Z$            | -0.5              | 0         | 2.5   | 0     | 20   | 
+
+
+| Basic Variable | $x_1$             | $x_2$     | $s_1$ | $s_2$ | = to |
+|----------------| ----------------- | --------- | ----- | ----- | ---- |
+| $x_2$          | 0                 | 1         | 2/3   | -1/6  | 10/3 | 
+| $x_1 = 4/3$    | 1                 | 0         | -1/3  | 1/3   | 4/3  | 
+| $Z$            | 0                 | 0         | 7/3   | 1/6   | 62/3 | 
 
 
