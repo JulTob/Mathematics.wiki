@@ -135,4 +135,11 @@ All coefficients in $Z$ row are non-negative, indicating that the solution is op
 - $s_2=4$
 - Maximum $Z$ value is $20$
 
+### Next iteration
+| Basic Variable | $x_1$ | $x_2 = 4$ | $s_1$ | $s_2$ | = to |
+|----------------| ----- | --------- | ----- | ----- | ---- |
+| $x_2 = 4$      | 0.5   | 1         | 0.5   | 0     | 4    | 
+| $s_2$          | 3     | 0         | -1    | 1     | 4    | 
+| $Z$            | 1.5   | 0         | 2.5   | 0     | 20   | 
+
 
