@@ -98,9 +98,10 @@ In Operational Research (OR), understanding whether a model is deterministic or 
 - **Scenario:** A factory needs to schedule production to meet demand orders.
 - **Approach:** Use a deterministic linear programming model where demand, production capacity, and costs are known and fixed.
 - **Model:**
-  '''math
+
+'''math
   \text{Minimize } Z = \sum_{i=1}^n c_i x_i
-  '''
+'''
 '''math
   \text{Subject to:}
 '''
