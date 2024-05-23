@@ -99,15 +99,15 @@ In Operational Research (OR), understanding whether a model is deterministic or 
 - **Approach:** Use a deterministic linear programming model where demand, production capacity, and costs are known and fixed.
 - **Model:**
 
-'''math
+```math
   \text{Minimize } Z = \sum_{i=1}^n c_i x_i
-'''
-'''math
+```
+```math
   \text{Subject to:}
-'''
-'''math
+```
+```math
   \sum_{i=1}^n a_{ij} x_i \leq b_j \quad \text{for } j = 1, 2, \ldots, m
-'''
+```
   - $\( Z \)$: Total cost
   - $\( c_i \)$: Cost per unit of product \(i\)
   - $\( x_i \)$: Quantity of product \(i\) to produce
