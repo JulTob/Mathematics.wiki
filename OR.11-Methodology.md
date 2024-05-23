@@ -57,12 +57,12 @@ In Operational Research (OR), a systematic methodology is essential for analyzin
   \end{array}
 ```
 
-    - $\( Z \)$: Total cost
-    - $\( c_i \)$: Cost per nurse \(i\)
-    - $\( x_i \)$: Hours worked by nurse \(i\)
-    - $\( a_{ij} \)$: Availability of nurse \(i\) for shift \(j\)
-    - $\( b_j \)$: Minimum required staff for shift \(j\)
-  - **Assumptions:** Assume that nurses can work multiple shifts and that their availability is known.
+- $\( Z \)$: Total cost
+- $\( c_i \)$: Cost per nurse \(i\)
+- $\( x_i \)$: Hours worked by nurse \(i\)
+- $\( a_{ij} \)$: Availability of nurse \(i\) for shift \(j\)
+- $\( b_j \)$: Minimum required staff for shift \(j\)
+   - **Assumptions:** Assume that nurses can work multiple shifts and that their availability is known.
 
 ## Conclusion
 
