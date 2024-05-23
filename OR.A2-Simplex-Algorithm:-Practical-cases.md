@@ -121,10 +121,11 @@ The resulting table is as follows:
 ```math
 \color{aquamarine}
 \begin{aligned}
-\color{gold}{x_1} & =  - 80     && + \color{red}{s_1}    &&                        \\
-\color{gold}{s_2} & =  - 70     &&                       && + \color{red}{x_2}     \\
-\color{gold}{s_3} & =  - 200    && + \color{tomato}{(80+s_1)}    && + \color{red}{x_2}      \\
-                  & =  - 120    && + \color{red}{s_1}    && + \color{red}{x_2}      \\
+\color{gold}{x_1} & =  - 80     && + \color{tomato}{(s_1 + 80)}    &&                        \\
+                  & =  0        && + \color{red}{s_1}              &&                        \\\
+color{gold}{s_2} & =  - 70      &&                                 && + \color{red}{x_2}     \\
+\color{gold}{s_3} & =  - 200    && + \color{tomato}{(80+s_1)}      && + \color{red}{x_2}      \\
+                  & =  - 120    && + \color{red}{s_1}              && + \color{red}{x_2}      \\
  Z                & =           && + \color{red}{10 ·\color{tomato}{(80+s_1)}} && \color{red}{15x_2}  \\
                   & =    800    && + \color{red}{10s_1}    && + \color{red}{15x_2}  
 \end{aligned}
@@ -132,91 +133,27 @@ The resulting table is as follows:
 ```math
 \color{aquamarine}
 \begin{aligned}
-\color{gold}{x_1} & =  - 80     && + \color{red}{s_1}    &&                        \\
+\color{gold}{x_1} & =  0        && + \color{red}{s_1}    &&                        \\
 \color{gold}{s_2} & =  - 70     &&                       && + \color{red}{x_2}     \\
 \color{gold}{s_3} & =  - 120    && + \color{red}{s_1}    && + \color{red}{x_2}      \\
  Z                & =    800    && + \color{red}{10s_1}  && + \color{red}{15x_2}  
 \end{aligned}
 ```
-Now the smallest coeficient is $10s_1$. We pivot on its column. The smallest coeficient is 80. This produces a loop. We will select x_2 instead. The smallest ratio is 70.
+Now the smallest coeficient is $10s_1$. We pivot on its column. The smallest coeficient is 120. We take $s_3$ out.
 
 ```math
 \color{silver}
 \begin{aligned}
 \text{Tight} && \text{Loose} \\
-\color{red}{s_1,s_2} && \color{gold}{x_1,x_2,s_3}
+\color{red}{s_3,x_2} && \color{gold}{x_1,s_2,s_1}
 \end{aligned}
 ```
 ```math
 \color{aquamarine}
 \begin{aligned}
-\color{gold}{x_1} & =  - 80     && + \color{red}{s_1}    &&                               \\
-\color{gold}{x_2} & =  - 70     &&                       && + \color{red}{s_2}             \\
-\color{gold}{s_3} & =  - 120    && + \color{red}{s_1}    && + \color{tomato}{(s_2+70)}      \\
-                  & =  - 50     && + \color{red}{s_1}    && + \color{tomato}{s_2}            \\ 
-Z                 & =    800    && + \color{red}{10s_1}  && + 15·\color{tomato}{(s_2+70)}        \\
-                  & =    1850   && + \color{red}{10s_1}  && + \color{red}{15s_2}  
-\end{aligned}
-```
-```math
-\color{aquamarine}
-\begin{aligned}
-\color{gold}{x_1} & =  - 80     && + \color{red}{s_1}    &&                               \\
-\color{gold}{x_2} & =  - 70     &&                       && + \color{red}{s_2}             \\
-\color{gold}{s_3} & =  - 50     && + \color{red}{s_1}    && + \color{red}{s_2}           \\ 
-Z                 & =    1850   && + \color{red}{10s_1}  && + \color{red}{15s_2}             \\
-\end{aligned}
-```
-Aquí tomamos $s_1$ en $s_3$
-```math
-\color{silver}
-\begin{aligned}
-\text{Tight} && \text{Loose} \\
-\color{red}{s_3,s_2} && \color{gold}{x_1,x_2,s_1}
-\end{aligned}
-```
-```math
-\color{aquamarine}
-\begin{aligned}
-\color{gold}{x_1} & =  - 80     && + \color{tomato}{s_3 + 50 - s_2}    &&                          \\
-                  & =  - 30     && + \color{tomato}{s_3}               &&  - s_2                   \\
-\color{gold}{x_2} & =  - 70     &&                                     && + \color{red}{s_2}             \\
-\color{gold}{s_1} & =  - 50     && + \color{tomato}{s_3 + 50 - s_2}    && + \color{red}{s_2}           \\ 
-                  & =  0        && + \color{tomato}{s_3}               &&             \\ 
-Z                 & =    1850   && + \color{tomato}{10(s_3 + 50 - s_2)}   && + \color{red}{15s_2}       \\
-                  & =    2450   && + \color{tomato}{10s_3 }            && + \color{red}{5s_2}       \\
-\end{aligned}
-```
-
-```math
-\color{aquamarine}
-\begin{aligned}
-\color{gold}{x_1} & =  - 30     && + s_3               &&  - s_2                   \\
-\color{gold}{x_2} & =  - 70     &&                     &&  + s_2            \\
-\color{gold}{s_1} & =  0        && + s_3               &&             \\ 
-Z                 & =    2450   && + 10s_3             && + 5s_2       \\
-\end{aligned}
-```
-
-Pivotamos $s_2$ con $x_2$: $s_2 = (70 + x_2)$
-
-```math
-\color{aquamarine}
-\begin{aligned}
-\color{gold}{x_1} & =  - 100    && + s_3               &&  x_2        \\
-\color{gold}{s_2} & =  0        &&                     &&  x_2        \\
-\color{gold}{s_1} & =  0        && + s_3               &&             \\ 
-Z                 & =  2800     && + 10s_3             && + 5x_2      \\
-\end{aligned}
-```
-x2-x1: $x_2 = (x_1 + 100 - s_3)
-
-```math
-\color{aquamarine}
-\begin{aligned}
-\color{gold}{x_2} & =  0      &&            &&  x_1         \\
-\color{gold}{s_2} & =  100    && - s_3      &&  x_1        \\
-\color{gold}{s_1} & =  0      && + s_3      &&             \\ 
-Z                 & =  2900   && + 5s_3     && + 5x_1       \\
+\color{gold}{x_1} & =  0        && + \color{red}{s_1}    &&                        \\
+\color{gold}{s_2} & =  - 70     &&                       && + \color{red}{x_2}     \\
+\color{red}{s_3} & =  - 120    && + \color{gold}{s_1}    && + \color{red}{x_2}      \\
+ Z                & =    800    && + \color{red}{10s_1}  && + \color{red}{15x_2}  
 \end{aligned}
 ```
