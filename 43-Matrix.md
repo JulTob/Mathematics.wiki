@@ -128,9 +128,9 @@ Example:
 ```math
 \color{#7affcc}
 \begin{bmatrix}
-1 & 0 & 0 \\ 
-0 & 4 & 0 \\
-0 & 0 & 6 
+1 & {\color{red}0} & {\color{red}0} \\ 
+{\color{red}0} & 4 & {\color{red}0} \\
+{\color{red}0} & {\color{red}0} & 6 
 \end{bmatrix}
 ```
 
