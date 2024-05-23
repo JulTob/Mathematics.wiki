@@ -212,6 +212,72 @@ $$
 - $\( Q \)$: Order quantity
 - $\( S \)$: Ordering cost
 
+
+# Variables de Desempeño (Performance Variables)
+
+**Definition:** Performance variables are metrics that allow us to evaluate the extent to which desired objectives have been achieved. They provide a way to measure the effectiveness and efficiency of a system or process in reaching its goals.
+
+## Characteristics of Performance Variables
+- **Quantifiable:** They should be measurable using numerical data.
+- **Relevant:** They must be directly related to the objectives of the system or process.
+- **Actionable:** They should provide insights that can lead to actionable decisions.
+- **Timely:** They should be measured and reported in a timely manner to allow for prompt decision-making.
+
+## Types of Performance Variables
+
+### 1. Key Performance Indicators (KPIs)
+**Definition:** Specific, quantifiable measures that gauge the performance of a system or process in relation to its objectives.
+- **Examples:** 
+  - **Customer satisfaction score**
+  - **Return on investment (ROI)**
+  - **Order fulfillment rate**
+
+### 2. Efficiency Metrics
+**Definition:** Measures that evaluate how well resources are utilized to achieve objectives.
+- **Examples:**
+  - **Cycle time:** The time taken to complete a process.
+  - **Resource utilization rate:** The percentage of resources used compared to what is available.
+
+### 3. Effectiveness Metrics
+**Definition:** Measures that assess how well the outcomes align with the desired objectives.
+- **Examples:**
+  - **Quality of output:** The number of defects per unit produced.
+  - **Achievement of targets:** The percentage of objectives met.
+
+## Practical Case: Manufacturing Process
+
+### Scenario
+A manufacturing company wants to improve its production process and ensure it meets customer demand efficiently and effectively.
+
+### Performance Variables:
+1. **Production Rate:**
+   - **Definition:** The number of units produced per hour.
+   - **Objective:** Ensure the production rate meets customer demand.
+2. **Defect Rate:**
+   - **Definition:** The number of defective units per batch produced.
+   - **Objective:** Maintain a high quality of products with minimal defects.
+3. **On-time Delivery:**
+   - **Definition:** The percentage of orders delivered on or before the promised date.
+   - **Objective:** Improve customer satisfaction by ensuring timely deliveries.
+4. **Cost per Unit:**
+   - **Definition:** The total cost incurred to produce one unit.
+   - **Objective:** Minimize production costs to increase profitability.
+
+### Example Metrics:
+$$
+\begin{aligned}
+\text{Production Rate} &= \frac{\text{Total Units Produced}}{\text{Total Hours Worked}} \\
+\text{Defect Rate} &= \frac{\text{Number of Defective Units}}{\text{Total Units Produced}} \times 100 \\
+\text{On-time Delivery} &= \frac{\text{Number of On-time Deliveries}}{\text{Total Deliveries}} \times 100 \\
+\text{Cost per Unit} &= \frac{\text{Total Production Cost}}{\text{Total Units Produced}}
+\end{aligned}
+$$
+
+
+
+
+
+
 ## Conclusion
 
 Understanding the roles of variables and parameters in OR models is essential for effective problem-solving. Decision variables are controlled by the decision-maker and are central to the optimization process, while parameters are uncontrollable and represent external conditions.
