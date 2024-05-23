@@ -1,7 +1,3 @@
-[<img 
-src="https://img.youtube.com/vi/E72DWgKP_1Y/maxresdefault.jpg"
-alt="Maths" 
-width = 700 >](https://youtu.be/E72DWgKP_1Y)
 
 
 # The Simplex Method
@@ -155,5 +151,14 @@ All coefficients in $Z$ row are non-negative, indicating that the solution is op
 | $x_2$          | 0                 | 1         | 2/3   | -1/6  | 10/3 | 
 | $x_1 = 4/3$    | 1                 | 0         | -1/3  | 1/3   | 4/3  | 
 | $Z$            | 0                 | 0         | 7/3   | 1/6   | 62/3 | 
+
+
+
+
+
+[<img 
+src="https://img.youtube.com/vi/E72DWgKP_1Y/maxresdefault.jpg"
+alt="Maths" 
+width = 700 >](https://youtu.be/E72DWgKP_1Y)
 
 
