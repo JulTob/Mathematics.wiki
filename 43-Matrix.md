@@ -48,13 +48,13 @@ $[a_{ij}]ᵀ = [a_{ji}]$
 
 ```math
 \color{#00cdff}
-𝑨=
+𝑩 =
 \begin{bmatrix}
 1 & 2 & 3 & 4 \\
 5 & 6 & 7 & 8 
 \end{bmatrix}
 　　　
-𝑨ᵀ=
+𝑩ᵀ =
 \begin{bmatrix}
 1 & 5 \\
 2 & 6 \\
@@ -87,9 +87,9 @@ for all r, c $[a_{rc}] = [a_{cr}]$
 \color{#00f8ec}
 S_{₂⨯₂} = 
 \begin{bmatrix}
-1 & 2 & 3 \\ 
-2 & 4 & 5 \\
-3 & 5 & 6 
+1                & {\color{yellow}2}  & {\color{gold}3} \\ 
+{\color{yellow}2} & 4                 & {\color{orange}5} \\
+{\color{gold}3}  & {\color{orange}5} & 6 
 \end{bmatrix}
 ```
 
@@ -102,8 +102,8 @@ Upper: For c<r $a_{rc} = 0$
 \color{#ff73de}
 \begin{bmatrix}
 1 & 2 & 3 \\ 
-0 & 4 & 5 \\
-0 & 0 & 6 
+{\color{red}0} & 4 & 5 \\
+{\color{red}0} & {\color{red}0} & 6 
 \end{bmatrix}
 ```
 
@@ -112,8 +112,8 @@ Lower: For c>r $a_{rc} = 0$
 ```math
 \color{#d295ff}
 \begin{bmatrix}
-1 & 0 & 0 \\ 
-2 & 4 & 0 \\
+1 & {\color{red}0} & {\color{red}0} \\ 
+2 & 4 & {\color{red}0} \\
 3 & 5 & 6 
 \end{bmatrix}
 ```
