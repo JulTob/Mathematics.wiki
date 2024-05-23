@@ -123,9 +123,9 @@ $$
 #### Practical Case: Inventory Management
 - **Scenario:** A retailer needs to manage inventory levels considering market demand and holding costs.
 - **Parameters:** 
-  - \( D \): Market demand for the product.
-  - \( H \): Holding cost per unit of inventory.
-  - \( C \): Cost per unit of product.
+  - $\( D \)$: Market demand for the product.
+  - $\( H \)$: Holding cost per unit of inventory.
+  - $\( C \)$: Cost per unit of product.
 
 #### Model:
 $$
@@ -134,9 +134,9 @@ $$
 \text{Where} & Q = \sqrt{\frac{2DS}{H}}
 \end{array}
 $$
-- \( TC \): Total cost
-- \( Q \): Order quantity
-- \( S \): Ordering cost
+- $\( TC \)$: Total cost
+- $\( Q \)$: Order quantity
+- $\( S \)$: Ordering cost
 
 ## Conclusion
 
