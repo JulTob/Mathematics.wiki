@@ -127,9 +127,9 @@ In Operational Research (OR), understanding whether a model is deterministic or 
 - **Scenario:** A retailer needs to manage inventory levels when demand is uncertain.
 - **Approach:** Use a stochastic model like the Newsvendor model, which incorporates probabilistic demand.
 - **Model:**
-'''math
+```math
   \text{Expected Profit} = \int_{0}^{Q} (p \cdot x - c \cdot Q) f(x) \, dx + \int_{Q}^{\infty} (p \cdot Q - c \cdot Q - h \cdot (x - Q)) f(x) \, dx
-'''
+```
   - $\( Q \)$: Order quantity
   - $\( p \)$: Selling price per unit
   - $\( c \)$: Cost per unit
