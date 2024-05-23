@@ -80,12 +80,12 @@ In Operational Research (OR), a systematic methodology is essential for analyzin
 
 #### Model:
 $$
-\begin{array}{ll}
-\text{Minimize} & Z = \sum_{i=1}^{m} \sum_{j=1}^{n} c_{ij} x_{ij} \\
-\text{Subject to} & \sum_{j=1}^{n} x_{ij} = a_i \quad \forall i \\
-                  & \sum_{i=1}^{m} x_{ij} = b_j \quad \forall j \\
-                  & x_{ij} \geq 0 \quad \forall i, j
-\end{array}
+\begin{aligned}
+\text{Minimize} \quad & Z = \sum_{i=1}^{m} \sum_{j=1}^{n} c_{ij} x_{ij} \\
+\text{Subject to} \quad & \sum_{j=1}^{n} x_{ij} = a_i \quad \forall i \\
+                        & \sum_{i=1}^{m} x_{ij} = b_j \quad \forall j \\
+                        & x_{ij} \geq 0 \quad \forall i, j
+\end{aligned}
 $$
 - \( Z \): Total transportation cost
 - \( c_{ij} \): Cost of shipping from warehouse \( i \) to retailer \( j \)
