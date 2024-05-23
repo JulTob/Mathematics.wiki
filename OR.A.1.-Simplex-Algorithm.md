@@ -1,3 +1,9 @@
+[<img 
+src="https://img.youtube.com/vi/E72DWgKP_1Y/maxresdefault.jpg"
+alt="Maths" 
+width = 700 >](https://youtu.be/E72DWgKP_1Y)
+
+
 # The Simplex Method
 
 > In geometry, a simplex (plural: simplexes or simplices) is a generalization of the notion of a triangle to arbitrary dimensions.
