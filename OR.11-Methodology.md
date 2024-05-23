@@ -87,11 +87,11 @@ $$
                         & x_{ij} \geq 0 \quad \forall i, j
 \end{aligned}
 $$
-- \( Z \): Total transportation cost
-- \( c_{ij} \): Cost of shipping from warehouse \( i \) to retailer \( j \)
-- \( x_{ij} \): Amount shipped from warehouse \( i \) to retailer \( j \)
-- \( a_i \): Supply at warehouse \( i \)
-- \( b_j \): Demand at retailer \( j \)
+- $\( Z \)$: Total transportation cost
+- $\( c_{ij} \)$: Cost of shipping from warehouse $\( i \)$ to retailer $\( j \)$
+- $\( x_{ij} \)$: Amount shipped from warehouse $\( i \)$ to retailer $\( j \)$
+- $\( a_i \)$: Supply at warehouse $\( i \)$
+- $\( b_j \)$: Demand at retailer $\( j \)$
 
 ## 5. Validation
 
