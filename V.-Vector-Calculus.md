@@ -181,16 +181,32 @@ $$
 
 #### Circle in the $⟨x,y⟩$-plane
 ```math
-r⃗❨t❩ = ⟨ cost , sint , 0 ⟩
+r⃗❨t❩ = ⟨ 
+  cos❨t❩ , 
+  sin❨t❩ , 
+  0 
+  ⟩
 ```
 
 
 
 ### Reparametrization
-Reparametrization involves finding a new parameter $u$ related to the original parameter $t$ by a function $u=g❨t❩$, such that $r❨t❩$ can be rewritten as r(g−1(u))r(g−1
+The process of reparametrization involves identifying a novel parameter $u$ that is related to the original parameter $t$ by means of a function $u = g❨t❩$, thereby enabling the rewriting of $rt$ as 
+
+```math
+r⃗( g^{-1}❨u❩)
+```
 
 ### Arc length
+The arc length $s$ of a curve $r⃗❨t❩$ from $t = a$ to $t = b$ is given by:
+```math
+s = ∫_a^b ∥ \frac{r❨t❩}{dt} ∥ dt
+```
+* Where $∥ x❨t❩ ∥$ is the magnitude of $x❨t❩$
+
 ### Curvature
+The curvature $κ$ of a curve at a point measures how quickly the direction of the curve changes at that point.
+
 
 ## Scalar Functions
 ###  Scalar fields and their partial derivatives
