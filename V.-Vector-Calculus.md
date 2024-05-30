@@ -138,10 +138,57 @@ f_1(t) g_2(t) - g_1(t) f_2(t)
 ```
 
 
-### Continuity and derivatives of vector functions
-### Tangent lines and integrals of vector functions
+### Continuity of vector functions
+
+A vector function $r⃗❨t❩$ is continuous at $t = t_0$ if
+```math
+\lim_{t \to t_0} r⃗❨t❩ = r⃗❨t_0❩
+```
+
+### Derivatives of vector functions
+The derivative of $r⃗❨t❩$ with respect to $t$ is defined as:
+
+```math
+r⃗̇̇❨t❩ = r⃗'❨t❩ =\frac{dr⃗}{dt} = \lim_{\Delta t \to 0} \frac{r⃗❨t + \Delta t❩ - r⃗❨t❩}{\Delta t}
+```
+```math
+\frac{dr⃗̇̇}{dt} = ⟨
+\frac{df❨t❩}{dt},
+\frac{dg❨t❩}{dt},
+\frac{dh❨t❩}{dt}
+⟩
+```
+
+### Tangent lines of vector functions
+The tangent line to the curve defined by $r⃗❨t❩$ at $t=t_0$​ is given by:
+```math
+$𝐓⃗❨t❩ = r⃗❨t_0❩ + (t - t_0) r⃗'(t_0)$
+```
+
+### Integrals of vector functions
+The integral of a vector function is computed component-wise:
+```math
+∫r⃗❨t❩dt=⟨∫f❨t❩dt,∫g❨t❩dt,∫h❨t❩dt⟩
+```
+
 ### Parametric curves
+Definition:
+* A parametric curve in space is given by a vector function 
+
+$$
+r⃗❨t❩=⟨x❨t❩,y❨t❩,z❨t❩⟩
+$$
+
+#### Circle in the $⟨x,y⟩$-plane
+```math
+r⃗❨t❩ = ⟨ cost , sint , 0 ⟩
+```
+
+
+
 ### Reparametrization
+Reparametrization involves finding a new parameter $u$ related to the original parameter $t$ by a function $u=g❨t❩$, such that $r❨t❩$ can be rewritten as r(g−1(u))r(g−1
+
 ### Arc length
 ### Curvature
 
