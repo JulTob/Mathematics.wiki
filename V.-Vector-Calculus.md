@@ -214,9 +214,11 @@ For a curve $r⃗❨t❩$, the curvature is given by:
 
 $Curvature$ measures how sharply a curve bends at a particular point. It is the rate of change of the tangent vector's direction with respect to arc length.
 
-<svg width="100" height="100">
-  <circle cx="50" cy="50" r="40" stroke="black" stroke-width="3" fill="red" />
-</svg>
+
+
+
+
+
 
 ## Scalar Functions
 ###  Scalar fields and their partial derivatives
