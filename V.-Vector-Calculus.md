@@ -5,16 +5,23 @@
 ### Cartesian coordinates in 2D and 3D
 
 #### 2D Cartesian Coordinates:
-- Points are represented as $(x,y)$.
+
+Points are represented as $(x,y)$.
+
 - The plane is divided into four quadrants based on the signs of $x$ and $y$.
-- Equations of lines: $y = m·x + b$.
+
+> [!IMPORTANT]
+> Equations of lines: 
+> - $y = m·x + b$.
 
 #### 3D Cartesian Coordinates:
 
 - Points are represented as $(x,y,z)$.
 - The space is divided into eight octants based on the signs of $x$, $y$, and $z$.
-- Equations of planes: 
-  * $a·x+b·y+c·z = d$.
+
+> [!IMPORTANT]
+> Equations of planes: 
+>  - $a·x+b·y+c·z = d$.
 
 
 ### Polar coordinates
