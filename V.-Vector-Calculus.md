@@ -212,6 +212,15 @@ s = ∫_a^b ∥ \frac{r⃗❨t❩}{dt} ∥ dt
 * Where $∥ x❨t❩ ∥$ is the magnitude of $x❨t❩$
 
 ### Curvature
+
+<img src="http://www.grad.hr/geomteh3d/skripta/arhi2.gif"
+width= 250>
+<img src="http://www.grad.hr/geomteh3d/skripta/arhi3.gif"
+width= 250 align="right">
+
+
+
+
 The curvature $κ$ of a curve at a point measures how quickly the direction of the curve changes at that point.
 
 For a curve $r⃗❨t❩$, the curvature is given by:
