@@ -47,7 +47,6 @@ Applications:
   * $x = r·cos⁡θ$
   * $y = r·sinθ$
   * $z = z$
-
 ### Spherical coordinates
 - Points are represented as $(ρ,ϕ,θ)$ where $ρ$ is the radius, $ϕ$ is the polar angle, and $θ$ is the azimuthal (horizontal) angle.
 - Relationship with Cartesian coordinates: 
