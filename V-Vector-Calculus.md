@@ -261,12 +261,15 @@ The partial derivative of $f$ with respect to $x$ is denoted as
 $\frac{∂f}{∂x}​$  
 ``` 
 and represents the rate of change of $f$ along the $x$-direction, keeping $y$ and $z$ constant.
+
 Similarly, the partial derivatives with respect to $y$ and $z$ are 
+
 ```math
 \frac{∂f}{∂y}
 ```
+
 ```math
-- \frac{∂f}{∂z}
+\frac{∂f}{∂z}
 ```​
 
 
