@@ -241,7 +241,35 @@ $Curvature$ measures how sharply a curve bends at a particular point. It is the 
 
 
 ## Scalar Functions
-###  Scalar fields and their partial derivatives
+
+###  Scalar fields
+
+A scalar field is a function that assigns a scalar value to each point in space. For example, a temperature distribution in a room can be represented as a scalar field $T(x,y,z)$.
+
+Mathematically, a scalar field is written as 
+```math
+f(x,y,z)
+```
+ where $(x,y,z)$ are the coordinates in space.
+
+###  Partial derivatives
+
+Partial derivatives measure how the scalar field changes as each coordinate changes independently.
+
+The partial derivative of $f$ with respect to $x$ is denoted as 
+```math
+$\frac{∂f}{∂x}​$  
+``` 
+and represents the rate of change of $f$ along the $x$-direction, keeping $y$ and $z$ constant.
+Similarly, the partial derivatives with respect to $y$ and $z$ are 
+```math
+\frac{∂f}{∂y}
+```
+```math
+- \frac{∂f}{∂z}
+```​
+
+
 ###  Tangent planes and normal lines to surfaces
 
 ## Gradient
