@@ -257,9 +257,11 @@ f(x,y,z)
 Partial derivatives measure how the scalar field changes as each coordinate changes independently.
 
 The partial derivative of $f$ with respect to $x$ is denoted as 
+
 ```math
-$\frac{∂f}{∂x}​$  
+\frac{∂f}{∂x}​ 
 ``` 
+
 and represents the rate of change of $f$ along the $x$-direction, keeping $y$ and $z$ constant.
 
 Similarly, the partial derivatives with respect to $y$ and $z$ are 
@@ -270,10 +272,64 @@ Similarly, the partial derivatives with respect to $y$ and $z$ are
 
 ```math
 \frac{∂f}{∂z}
-```​
+```
+
+<details>
+<summary>Example: </summary>
+   
+For a scalar field $f(x,y,z)=x^2+y^2+z^2$:
+
+* $\frac{∂f}{∂x} = 2x$
+* $\frac{∂f}{∂y} = 2y$
+* $\frac{∂f}{∂z} = 2z$
+
+</details>
 
 
-###  Tangent planes and normal lines to surfaces
+
+
+###  Tangent planes 
+
+A tangent plane to a surface at a given point is a plane that just "touches" the surface at that point, approximating the surface near the point.
+
+For a surface given by $z = f(x,y)$, the tangent plane at the point $(x_0,y_0,z_0)$ can be found using the partial derivatives of $f$.
+
+#### Equation of the Tangent Plane:
+```math
+z − z_0 ​=  \frac{∂x}{∂f}​(x_0​,y_0​) · (x−x_0​) + \frac{∂y}{∂f}​(x_0​,y_0​)·(y−y_0​)
+```
+<details>
+<summary>Example: </summary>
+   
+For a scalar field $z =x^2+y^2$:
+
+* $\frac{∂f}{∂x} = 2x$
+* $\frac{∂f}{∂y} = 2y$
+
+The tangent plane at the point $(1,1,2)$ is:
+
+* ⚪️ $z - 2 = 2·1·(x-1) + 2·1·(y-1)$
+* ⚪️ $z = 2x + 2y - 2$
+
+</details>
+
+
+###  Normal lines to surfaces
+
+A normal line to a surface at a given point is a line that is perpendicular to the tangent plane at that point.
+
+The direction of the normal line is given by the gradient vector of $f$, denoted as $∇f$.
+
+#### Gradient Vector
+The gradient vector $∇f$ is a vector consisting of the partial derivatives of $f$:
+
+```math
+∇f = \left\langle
+\frac{∂f}{∂x},
+\frac{∂f}{∂y},
+\frac{∂f}{∂z}
+\right\rangle
+```
 
 ## Gradient
 ### Differentiable functions, chain rule, implicit function theorem
