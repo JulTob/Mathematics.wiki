@@ -70,7 +70,7 @@ The augmented matrix is now:
 
 $$
 \left(\begin{array}{ccc|c}
-a - 1 & -1 & 0 & 3 \\
+a - 1 & -1     & 0            &       3 \\
     0 &  a + 2 &       a - 2  & -2a - 3 \\
     0 & -a - 2 & a^2 - a - 2  &  3a + 5
 \end{array}\right)
@@ -79,16 +79,22 @@ $$
 3. Add row 2 to row 3:
 
 $$
-R3 \to R3 + R2 = \begin{pmatrix} 0 & 0 & a^2 - 4 & a + 2 \end{pmatrix}
+R3 \to R3 + R2 = \begin{pmatrix} 
+
+0  &  0 &  a^2 - 4  &  a + 2 
+
+\end{pmatrix}
 $$
 
 The augmented matrix is now:
 
 $$
 \left(\begin{array}{ccc|c}
-a - 1 &   - 1 &           0 &       3 \\
-    0 & a + 2 &       a - 2 & -2a - 3 \\
-    0 &     0 & a^2     - 4 &   a + 2
+
+a - 1 &   - 1 &           0 &      3 \\
+    0 & a + 2 &      a - 2 & -2a - 3 \\
+    0 &     0 & a^2    - 4 &   a + 2
+
 \end{array}\right)
 $$
 
@@ -113,19 +119,21 @@ For $\(a = 2\)$, the system becomes:
 
 $$
 \begin{cases}
- 1x - y   =  3 \\
- 1x + 3y  = -4 \\
--2x - 2y  =  5
+ 1x  - y   =  3 \\
+ 1x + 3y  =  -4 \\
+-2x - 2y  =   5
 \end{cases}
 $$
 
-The augmented matrix for \(a = 2\) is:
+
+
+The augmented matrix for $\(a = 2\)$ is:
 
 $$
 \left(\begin{array}{ccc|c}
- 1 & -1 & 0 & 3 \\
+ 1 & -1 & 0 &  3 \\
  1 &  3 & 0 & -4 \\
--2 & -2 & 0 & 5
+-2 & -2 & 0 &  5
 \end{array}\right)
 $$
 
@@ -133,21 +141,31 @@ Perform row operations:
 
 1. Subtract row 1 from row 2:
 $$
-R2 \to R2 - R1 = \begin{pmatrix} 0 & 4 & 0 & -7 \end{pmatrix}
+R2 \to R2 - R1 = \begin{pmatrix} 
+
+0 & 4 & 0 & -7 
+
+\end{pmatrix}
 $$
 
 2. Add 2 times row 1 to row 3:
 $$
-R3 \to R3 + 2R1 = \begin{pmatrix} 0 & -4 & 0 & 11 \end{pmatrix}
+R3 \to R3 + 2R1 = \begin{pmatrix} 
+
+0 & -4 & 0 & 11 
+
+\end{pmatrix}
 $$
 
 The matrix is:
 
 $$
 \left(\begin{array}{ccc|c}
-1 & -1 & 0 & 3 \\
-0 & 4 & 0 & -7 \\
+
+1 & -1 & 0 &  3 \\
+0 &  4 & 0 & -7 \\
 0 & -4 & 0 & 11
+
 \end{array}\right)
 $$
 
@@ -155,30 +173,56 @@ Since the last two rows are contradictory $(\(4y = -7\)$ and $\(-4y = 11\))$, th
 
 #### Case 2: $\(a = -2\)$
 
-For \(a = -2\), the system becomes:
-
-\[
-\begin{cases}
--2x - y = 3 \\
--2x + 0y - 3z = 2 \\
-4x + y - 2z = -4
-\end{cases}
-\]
+For $\(a = -2\)$, the system becomes:
 
 $$
 \begin{cases}
-- 3x -  y  = 3 \\
-- 3x -  y  = 4 \\
-  6x + 2y  = -7
+-3x  - y      =  3 \\
+-3x  + y      =  4 \\
+ 6x  + 2y     = -7
 \end{cases}
 $$
+
 
 $$
 \left(\begin{array}{ccc|c}
 -3 & -1 & 0 & 3 \\
--3 & -1 & 0 & 2 \\
-6 & 2 & 0 & -7
+-3 &  1 & 0 & 4 \\
+ 6 &  2 & 0 & -7
 \end{array}\right)
 $$
 
-R1 and R2 are contradictory
+Perform row operations:
+
+1. Subtract row 1 from row 2:
+$$
+R2 \to R2 - R1 = \begin{pmatrix} 
+
+0 & 2 & 0 & 1 
+
+\end{pmatrix}
+$$
+
+2. Add 2 times row 1 to row 3:
+$$
+R3 \to R3 + 2R1 = \begin{pmatrix} 
+
+0 & 0 & 0 & -1 
+
+\end{pmatrix}
+$$
+
+Since the last row is contradictory ($\(0 = -1\)$), the system is incompatible for $\(a = -2\)$.
+
+### General Case: $\(a \neq 2\) and \(a \neq -2\)$
+
+For other values of $\(a\)$, the coefficient $\(a^2 - 4 \neq 0\)$, so the system can be solved by substitution or other methods. Since the equations are not contradictory, we can find the solution by solving the resulting triangular matrix.
+
+Hence, the system is compatible for all $\(a \neq 2\)$ and $\(a \neq -2\)$.
+
+### Theoretical Justification
+
+The method used involves analyzing the rank of the coefficient matrix and the augmented matrix to determine compatibility. This is justified by the Rouché–Capelli theorem, which states that a system of linear equations is compatible if and only if the rank of the coefficient matrix is equal to the rank of the augmented matrix. 
+
+We systematically performed row operations to transform the augmented matrix into row-echelon form and determined the values of \(a\) that lead to compatible or incompatible systems based on the resulting form.
+
