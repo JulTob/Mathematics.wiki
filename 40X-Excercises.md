@@ -5,9 +5,9 @@ Study the following system of linear equations dependent on the real parameter $
 
 $$
 \begin{cases}
-(a - 1)x - y = 3 \\
-(a - 1)x + (a + 1)y - (2 - a)z = -2a \\
-(-2a + 2)x - ay + (a^2 - a - 2)z = 3a - 1
+  (a - 1)x        - y                  =       3 \\
+  (a - 1)x + (a + 1)y       - (2 - a)z = -2a      \\
+(-2a + 2)x       - ay + (a^2 - a - 2)z =  3a - 1
 \end{cases}
 $$
 
@@ -20,9 +20,9 @@ To solve the given system of linear equations dependent on the parameter $\(a\)$
 
 $$
 \begin{cases}
-(a - 1)x - y = 3 \\
-(a - 1)x + (a + 1)y - (2 - a)z = -2a \\
-(-2a + 2)x - ay + (a^2 - a - 2)z = 3a - 1
+  (a - 1)x        - y                  =       3 \\
+  (a - 1)x + (a + 1)y -       (2 - a)z = -2a      \\
+(-2a + 2)x       - ay + (a^2 - a - 2)z =  3a - 1
 \end{cases}
 $$
 
@@ -34,9 +34,9 @@ The system of equations can be written in matrix form as $\(A \mathbf{x} = \math
 
 $$
 A = \begin{pmatrix}
-a - 1 & -1 & 0 \\
-a - 1 & a + 1 & -(2 - a) \\
--2a + 2 & -a & a^2 - a - 2
+  a - 1 &     -1 &           0 \\
+  a - 1 &  a + 1 &       a - 2 \\
+-2a + 2 & -a     & a^2 - a - 2
 \end{pmatrix}, \quad
 \mathbf{x} = \begin{pmatrix} x, \\ y, \\ z \end{pmatrix}, \quad
 \mathbf{b} = \begin{pmatrix} 3, \\ -2a, \\ 3a - 1 \end{pmatrix}
@@ -45,10 +45,10 @@ $$
 The augmented matrix $\([A|\mathbf{b}]\)$ is:
 
 $$
-\left(\begin{array}{ccc|c}
-a - 1 & -1 & 0 & 3 \\
-a - 1 & a + 1 & -(2 - a) & -2a \\
--2a + 2 & -a & a^2 - a - 2 & 3a - 1
+\left(\begin{array}{ccc|c}  
+  a - 1 &     -1 &           0   &       3 \\
+  a - 1 &  a + 1 &       a - 2   & -2a       \\
+-2a + 2 & -a     & a^2 - a - 2   &  3a - 1
 \end{array}\right)
 $$
 
