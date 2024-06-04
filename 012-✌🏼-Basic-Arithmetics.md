@@ -2,7 +2,7 @@
 
 
 > Nature's great book is written in mathematical symbols.      
-> ❦ $Galileo⠀ Galilei$
+> ❦ $Galileo Galilei$
 
 # 🏵 [Counting](https://github.com/JulTob/Mathematics/wiki/0.3.-%E2%9C%8C%F0%9F%8F%BC-Basic-Arithmetics#counting) 
 
@@ -10,7 +10,7 @@
 width= 200 align="right">
 
 ⚜️ $\color{Gold}Counting$
- is the most basic operation. Each number has a ___next number___ associated. This _next number_ its his $\color{Gold}successor$.
+ is the most basic operation. Each number has a $\color{Gold}next$ $\color{Gold}number$ associated. This _next number_ its his $\color{Gold}successor$.
 
 ⚜️ We $\color{Silver}represent$ numbers with $\color{LightBlue}symbols$ that refer to the $\color{Pink}quantities$ or $\color{PaleGreen}iterations$ in the succession:
 ```Ada
@@ -31,7 +31,7 @@ width= 200 align="right">
 
 ⚜️ The symbols in base ten follow the same pattern as above, but each $\color{LightBlue}position$ to the left increases by 10, the $\color{LightSkyBlue}base$ quantity for how much a position represents, the most right symbol representing __units__, the next __tens__, the next __hundreds__, the next __thousands__...
 ```Ada
-10 🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴 = 🟡
+10 🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴 := 🟡
 11 🟡🔴
 12 🟡🔴🔴
 
@@ -63,17 +63,47 @@ Just like putting apples from two bags altogether in another bag, we can count t
 > Add: Join, Advance, Aggregate.  
 > Addend: Any of the two numbers to be added.
 
-```Ada
-   3      +     2
- 🍎🍎🍎        🍏🍏
-       = 5
-    🍎🍎🍎🍏🍏
+```mermaid
+graph TD
+  id3(🍎🍎🍎)
+  id3n(((3)))
+  id2(🍏🍏)
+  id2n(((2)))
+  idplus((+))
+  id5(🍎🍎🍎🍏🍏)
+  id5n(((5)))
+  ideq((=))
+
+
+  id3 <--> id3n
+  id2 <--> id2n
+  id3n --> idplus
+  id2n --> idplus 
+  idplus --> ideq
+  ideq --> id5n
+  id5n <--> id5
 ```
 
 ### ♦️ Associative property
 ```math
 \color{Pink}
 𝑎﹢𝑏﹢𝑐＝𝑎﹢（𝑏﹢𝑐）＝（𝑎﹢𝑏）﹢𝑐 
+```
+
+```mermaid
+graph TD
+  ida("$$a$$")
+  idb("$$b$$")
+  idc("$$c$$")
+  idabc("$$a+b+c$$")
+  idplus((+))
+  ideq((=))
+
+  ida --> idplus
+  idb --> idplus 
+  idc --> idplus
+  idplus --> ideq
+  ideq --> idabc
 ```
 
 ### ♦️ Conmutative property
