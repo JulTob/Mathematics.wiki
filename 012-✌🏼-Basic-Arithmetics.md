@@ -92,20 +92,59 @@ graph TD
 
 ```mermaid
 graph TD
-  ida("$$a$$")
-  idb("$$b$$")
-  idc("$$c$$")
-  idabc("$$a+b+c$$")
-  idplus((+))
-  ideq((=))
+  ida(𝑎)
+  idb(𝑏)
+  idc(𝑐)
 
-  ida --> idplus
-  idb --> idplus 
-  idc --> idplus
-  idplus --> ideq
-  ideq --> idabc
+  idabc(𝑎+𝑏+𝑐)
+  idabcp((+))
+
+  idab(𝑎+𝑏)
+  idabp((+))
+  idabpcp((+))
+
+  idbc(𝑏+𝑐)
+  idbcp((+))
+  idbcpap((+))
+  
+  subgraph A
+  ida --> idabcp
+  idb --> idabcp 
+  idc --> idabcp
+
+  idabcp --> idabc
+  end 
+
+
+  ida --> idabp
+  idb --> idabp
+
+  idabp --> idab
+
+  idab --> idabpcp
+  idc --> idabpcp
+  idabpcp --> idabc
+  
+  
+
+  idb --> idbcp
+  idc --> idbcp 
+  idbcp --> idbc
+  idbc --> idbcpap
+  ida --> idbcpap
+  idbcpap --> idabc
+ 
+
+
 ```
-
+```mermaid
+block-beta
+  columns 3
+  a   b   c
+  a+b:2    𝑐
+  𝑎   b+c:2 
+  a+b+c:3
+```
 ### ♦️ Conmutative property
 ```math 
 \color{Pink}
