@@ -82,7 +82,7 @@ La demostración visual es compleja (pero más fácil que la matemática) y bast
 ```
 
 
-# Principio de nueva Ordenación
+# Principio de buena Ordenación
 
 _Todo conjunto no vacío de enteros positivos contiene uno que es el menor._
 
