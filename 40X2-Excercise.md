@@ -53,110 +53,127 @@ The determinant of a $\(3 \times 3\)$ matrix $\(A\)$ can be calculated using the
 For the given matrix $\( A \)$:
 
 ```math
-\det(A) = 
-  (t - 1) \left((t^2 + 2t)(-2) - (t)(-1 - t)\right) 
-- (t + 1) \left((t^2 - t)(-2) - (t)(1 - t)\right) 
-      + 3 \left((t^2 - t)(-1 - t) - (t^2 + 2t)(1 - t)\right)
+\color{Gold}{\det(A)} = 
+\color{tomato}{  (t - 1) 
+          \left(  \color{red}{    (t^2 + 2t)(-2)    - (t)(-1 - t)               } \right) }
+\color{lime}{  - (t + 1)
+          \left(  \color{green}{  (t)(1 - t)        - (t^2 - t)(-2)             } \right) }
+\color{cyan}{   + 3 
+          \left(  \color{blue}{   (t^2 - t)(-1 - t) - (t^2 + 2t)(1 - t)         } \right) }
 ```
 
 Now we compute each term individually.
 
-#### Calculate the first term:
-
 ```math
+\color{red}
 (t^2 + 2t)(-2) - t(-1 - t) = -2t^2 - 4t + t + t^2 = -t^2 - 3t
 ```
 
-So the first term is:
-
 ```math
-(t - 1)(-t^2 - 3t) = -t^3 - 3t^2 + t^2 + 3t = -t^3 - 2t^2 + 3t
+\color{tomato}
+(t - 1) \color{red}{(-t^2 - 3t)} = -t^3 - 3t^2 + t^2 + 3t = -t^3 - 2t^2 + 3t = -t·(t+3)·(t-1)
 ```
 
 #### Calculate the second term:
 
 ```math
-(t^2 - t)(-2) - t(1 - t) = -2t^2 + 2t - t + t^2 = -t^2 + t
+\color{green}
+(t^2 - t)(-2) - t(1 - t) = -2t^2 + 2t - t + t^2 = -t^2 + t = - t·(t-1)
 ```
 
 So the second term is:
 
 ```math
--(t + 1)(-t^2 + t) = t^3 - t^2 - t^2 + t = t^3 - 2t^2 + t
+\color{lime}
+-(t + 1)(-t^2 + t) = t^3 - t^2 - t^2 + t = t^3 - 2t^2 + t = t·(t+1)·(t-1)
 ```
 
 #### Calculate the third term:
 
 ```math
-(t^2 - t)(-1 - t) - (t^2 + 2t)(1 - t) = -t^2 - t^3 + t + t^2 - t^2 - 2t + t^3 + 2t^2 = t^2 - t
+\color{blue}
+(t^2 - t)(-1 - t) - (t^2 + 2t)(1 - t) = -t^2 - t^3 + t + t^2 - t^2 - 2t + t^3 + 2t^2 = t^2 - t = t(t-1)
 ```
 
 So the third term is:
 
 ```math
-3(t^2 - t) = 3t^2 - 3t
+\color{cyan}
+3(t^2 - t) = 3t^2 - 3t = 3·t·(t-1)
 ```
 
 Adding these terms together gives:
 
 ```math
-\det(A) = (-t^3 - 2t^2 + 3t) + (t^3 - 2t^2 + t) + (3t^2 - 3t)
+\begin{eqnarray}
+
+\color{gold}{ \det(A) }  \\ 
+ &     \color{gold}{ = + }
+      \color{tomato}{   (-t)·(t+3)·(t-1) }
+      \color{gold}{    -                } 
+      \color{lime}{      t·(t+1)·(t-1) }
+       \color{gold}{    +              }
+       \color{cyan}{     3t(t-1)       } \\
+& \color{gold}{ 
+  = t·(t-1)·( -(t+3) - (t+1) +3 )    } \\ & \color{gold}{ 
+  = t·(t-1)·( -t - t - 3 -1 + 3 )    } \\ & \color{gold}{ 
+  = t·(t-1)·( -2t  -1  )             } \\ & \color{gold}{ 
+  = -t·(t-1)·(2t + 1)                
+  }
+\end{eqnarray}
+
 ```
 
-Simplifying, we get:
+From our premises we have that:
 
 ```math
-\det(A) = -2t^2 + t^3 + 3t - 2t^2 + t^3 + 3t^2 - 3t = 2t^3 - t
+∣A^3∣=8
 ```
 
-### Step 2: Set up the equation
-
-Since $\(\left( \det(A) \right)^3 = 8\)$:
+giben that
 
 ```math
-(2t^3 - t)^3 = 8
+∣A^3∣= |A|^3
 ```
 
-### Step 3: Solve for $\( t \)$
+then
+```math
+\color{gold}{
+\begin{eqnarray}
+-t·(t-1)·(2t + 1) = 2        \\
+-t·(t(2t + 1)-1(2t + 1)) = 2 \\
+-t·(2t^2 + t - 2t - 1) = 2 \\
+-(2t^3 - t^2 - t) = 2 \\
+-2t^3 + t^2 + t - 2 = 0 \\
+\end{eqnarray}
 
-Taking the cube root of both sides:
+```
 
 ```math
-2t^3 - t = 2
+\color{silver}{
+\begin{eqnarray}
+-2t^3  &   +  t^2   &  +   t   &   - 2  && : (t+1) \\
+-2t^3  &   + -2t^2  &          &        &&  -2t^2   \\
+       &   + 3t^2   &  +   t   &   - 2  &&            \\
+       &   + 3t^2   &  +  3t   &        &&  3t          \\
+       &            &  -  2t   &    -2  &&                \\
+       &            &  -  2t   &    -2  &&  -2              \\
+                              
+\end{eqnarray}
+
 ```
-
-Rearranging gives:
-
 ```math
-2t^3 - t - 2 = 0
+(t+1)(-2t^2 + 3t - 2) = 0
 ```
-
-We need to solve this cubic equation for $\( t \)$. This can be solved using numerical methods or factoring techniques if possible.
-
-Let's try factoring. We can use the Rational Root Theorem to test possible rational roots, which are $\(\pm 1, \pm 2\)$:
-
-Testing $\( t = 1 \)$:
-
 ```math
-2(1)^3 - 1 - 2 = 2 - 1 - 2 = -1 \quad (\text{not a root})
+\color{silver}{
+\begin{eqnarray}
+-2t^2  &   +  3t    &   - 2  && : (-t+2) \\
+-2t^2  &   +  4t    &        &&   2t        \\
+       &   -   t    &   - 2  &&               \\
+       &   +   t    &   - 2  &&               \\
+
+
+\end{eqnarray}
 ```
 
-Testing $\( t = -1 \)$:
-
-```math
-2(-1)^3 - (-1) - 2 = -2 + 1 - 2 = -3 \quad (\text{not a root})
-```
-
-Testing $\( t = 2 \)$:
-
-```math
-2(2)^3 - 2 - 2 = 16 - 2 - 2 = 12 \quad (\text{not a root})
-```
-
-Testing $\( t = -2 \)$:
-
-```math
-2(-2)^3 - (-2) - 2 = -16 + 2 - 2 = -16 \quad (\text{not a root})
-```
-
-Since the rational roots didn't work, we use numerical methods. Using a numerical solver, we find the roots of $\(2t^3 - t - 2 = 0\)$.
