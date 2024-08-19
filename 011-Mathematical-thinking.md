@@ -1,3 +1,6 @@
+
+
+
 ✴️ The process of communication in mathematics is an endeavor of exactitude. 
 
 ✴️ Therefor, mathematicians have developed a specialized language, that carries very precise meaning.
