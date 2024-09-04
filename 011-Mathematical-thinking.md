@@ -1,21 +1,90 @@
 
 
 
-✴️ The process of communication in mathematics is an endeavor of exactitude. 
+✴️ Mathematics isn’t just about crunching numbers. It's the art of communication with exactitude. Therefor, mathematicians have developed a specialized language, that carries very precise meaning.
 
-✴️ Therefor, mathematicians have developed a specialized language, that carries very precise meaning.
+✴️ This is a language designed to be **precise**, **unambiguous**, and deeply **logical**.
 
-☢️ This language is composed by the sentences of $\color{cyan}Logic$, such as:
-- Object $\color{red}a$ has property $\color{gold}P$
+# 📚 The Language of Mathematics: $\color{cyan}Logic$
+
+☢️ Mathematicians didn’t just pull this language out of thin air. They built it brick by brick using the sturdy foundations of logic: The rules that govern mathematical thinking. 
+
+
+☢️ This language is composed by $\color{cyan}Logic$ $\color{cyan}sentences$:
+
+- # Object $\color{red}a$ has property $\color{gold}P$
+  This means that a particular object $\color{red}a$ possesses some specific characteristic or property $\color{gold}P$.
+
   - $\color{red}a$: $\color{gold}P$
+  - $\color{red}a$ is $\color{gold}P$
+  > The $\color{red}cat🐱$ is $\color{gold}fluffy$
 
-- $\color{tomato}Every⠀object$ of type $\color{lime}T$ has property $\color{gold}P$ 
-  - $\color{tomato}For⠀All$ $\color{red}a$: $\color{lime}T$($\color{red}a$)
-  - $\color{tomato}∀$ $\color{red}a$: $\color{red}a$ ∈ $\color{lime}T$
+- # Object $\color{red}a$ belongs to type $\color{lime}T$
+  This means that 
+  $\color{red}a$
+  is an element of the set (or type) 
+  $\color{lime}T$.
+  We aren’t saying anything about the properties of 
+  $\color{lime}T$
+  just yet, only that 
+  $\color{red}a$ 
+  is a member of 
+  $\color{lime}T$.
+  - $\color{red}a$ belongs to type $\color{lime}T$
+  - $\color{red}a$ is an element of $\color{lime}T$
+  - $\color{red}a$ $\in$ $\color{lime}T$
+  > The $\color{red}cat🐱$ is a $\color{lime}mammal$.
+
+- # Type $\color{lime}T$ is defined by property $\color{gold}P$
+   This means that all objects in $T$ share the property $P$. Type $T$ is essentially a set of objects that satisfy the condition of having property $P$.
+   - $\color{lime}T$ is defined by property $\color{gold}P$
+   - $\color{lime}T$ $\mid$ $\color{gold}P$
+   - $\color{lime}T$ = { $\color{red}a$ $\mid \color{gold}P({\color{red}a})$ }
+     - Read as: “$T$ is the set of all objects $a$ such that $P(a)$ is true”
+   > $\color{lime}Fluffy$ animals are $\color{gold}mammals$
+
+- # Type $T$ contains all objects that satisfy $P$
+  This is very similar to the previous point, but it emphasizes that $T$ contains all objects that meet the condition of having property $P$. We're saying that if an object has property $P$, then it belongs to type $T$.
+  - $\color{lime}T$ 
+    contains $\color{tomato}all$ 
+    $\color{red}objects$ 
+    that satisfy 
+    $\color{gold}P$
+  - $\forall a: , P(a) \implies a \in T$
+
+- $\color{tomato}Every⠀object$ of type $\color{lime}T$ shares a property $\color{gold}P$ 
+  - $\color{tomato}Every⠀object$ in the Set $\color{lime}T$ has property $\color{gold}P$ 
+
+  - $\color{tomato}Every$ $\color{lime}T$ is $\color{gold}P$ 
+
+  - $\color{tomato}∀$ $\color{red}a$ $\color{lime}\in T$: $\color{gold}P$ 
+
+  - $\color{tomato}∀$ $\color{lime}T$($\color{red}a$): $\color{gold}P$ 
+
+  - $\color{tomato}∀$ $\color{lime}T$ \{ $\color{red}a$ \}: $\color{gold}P$ 
+
+  > $\color{tomato}Every$ $\color{lime}dog 🐕$ $\color{gold}barks$
+
+
 
 - $\color{tomato}There⠀is⠀an⠀object$ of Type $\color{lime}T$ having property $\color{gold}P$
-  - $\color{tomato}There⠀Exist$ $\color{red}a$: $\color{lime}T$($\color{red}a$)
-  - $\color{tomato}∃$ $\color{red}a$: $\color{red}a$ ∈ $\color{lime}T$
+
+  - $\color{tomato}Some⠀objects$ in the Set $\color{lime}T$ have property $\color{gold}P$
+
+  - $\color{tomato}∃$ $\color{lime}T$($\color{red}a$): $\color{gold}P$
+
+  - $\color{tomato}∃$ $\color{red}a$: $\color{gold}P$
+
+  - $\color{tomato}There⠀Exist$ in $\color{lime}T$ $\color{red}a$: $\color{gold}P$ $\color{gold}P$ 
+
+
+  - $\color{tomato}Every$ $\color{lime}T$ is $\color{gold}P$ 
+
+  - $\color{tomato}∀$ $\color{lime}T$($\color{red}a$): $\color{gold}P$ 
+
+  - $\color{tomato}∀$ $\color{red}a$, $\color{red}a$ ∈ $\color{lime}T$ \{ $\color{gold}P$ \}
+
+
 
 - $\color{violet}If$ statement $\color{magenta}A$, $\color{violet}then$ statement $\color{magenta}B$
   - $\color{magenta}A$ $\color{violet}implies$ $\color{magenta}B$
