@@ -127,7 +127,7 @@
   - At least one of $\color{magenta}A$ or $\color{magenta}B$ is true (possibly both).
   - $\color{magenta}A$ $\color{violet}∨$ $\color{magenta}B$
  
-- # $\color{salmon}Not$ Statement $\color{magenta}A$
+- # Statement $\color{salmon}Not$ $\color{magenta}A$
   - $\color{magenta}A$ $\color{salmon}is$ $\color{salmon}false$
   - $\color{salmon}￢$ $\color{magenta}A$
 
