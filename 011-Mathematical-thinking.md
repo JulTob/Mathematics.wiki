@@ -43,17 +43,30 @@
      - Read as: “$T$ is the set of all objects $a$ such that $P(a)$ is true”
    > $\color{lime}Fluffy$ animals are $\color{gold}mammals$
 
-- # Type $T$ contains all objects that satisfy $P$
+- # Type $\color{lime}T$ contains all $\color{gold}P$ objects 
   This is very similar to the previous point, but it emphasizes that $T$ contains all objects that meet the condition of having property $P$. We're saying that if an object has property $P$, then it belongs to type $T$.
   - $\color{lime}T$ 
     contains $\color{tomato}all$ 
     $\color{red}objects$ 
     that satisfy 
     $\color{gold}P$
-  - $\forall a: , P(a) \implies a \in T$
+  - $\color{tomato}\forall$ 
+    $\color{red}a$: 
+    $\color{gold}P({\color{red}a})$ 
+    $\implies$
+    $\color{red}a$ $\in$ $\color{lime}T$
 
-- $\color{tomato}Every⠀object$ of type $\color{lime}T$ shares a property $\color{gold}P$ 
-  - $\color{tomato}Every⠀object$ in the Set $\color{lime}T$ has property $\color{gold}P$ 
+  
+- # All objects in type $\color{lime}T$ have property $\color{gold}P$
+  This means that every object in type $T$ must have the property $P$. If $a$ is in $T$, then $P(a)$ is true.
+  - All $\color{red}a$ in type $\color{lime}T$ have property $\color{gold}P$:
+  - $\color{tomato}Every⠀object$ of type $\color{lime}T$ shares a property $\color{gold}P$ 
+
+  - $\color{tomato} \forall$ 
+    $\color{red}a$ 
+    $\in$
+    $\color{lime}T$:
+    $\color{gold}P({\color{red}a})$
 
   - $\color{tomato}Every$ $\color{lime}T$ is $\color{gold}P$ 
 
@@ -67,13 +80,23 @@
 
 
 
-- $\color{tomato}There⠀is⠀an⠀object$ of Type $\color{lime}T$ having property $\color{gold}P$
+- #  Some objects in type $T$ have property $P$
+  This means that there exists at least one object in $T$ that has the property $P$. We’re not claiming that all objects in $T$ have $P$, just that some do.
+  
+  - $\color{tomato}There⠀is⠀an⠀object$ of Type $\color{lime}T$ having property $\color{gold}P$
 
   - $\color{tomato}Some⠀objects$ in the Set $\color{lime}T$ have property $\color{gold}P$
+
+  - Some $\color{red}a$ in type $\color{lime}T$ have property $\color{gold}P$
+  
+  - $\color{tomato}\exists$ $\color{red}a \in \color{lime}T$ | $\color{gold}P(a)$
+  - $\color{tomato}\exists$ $\color{red}a \in \color{lime}T$ : $\color{gold}P(a)$
 
   - $\color{tomato}∃$ $\color{lime}T$($\color{red}a$): $\color{gold}P$
 
   - $\color{tomato}∃$ $\color{red}a$: $\color{gold}P$
+
+  - $\color{tomato}∃$ $\color{red}a$ $\in$ $\color{lime}T$: $\color{gold}P$
 
   - $\color{tomato}There⠀Exist$ in $\color{lime}T$ $\color{red}a$: $\color{gold}P$ $\color{gold}P$ 
 
@@ -86,18 +109,26 @@
 
 
 
-- $\color{violet}If$ statement $\color{magenta}A$, $\color{violet}then$ statement $\color{magenta}B$
+
+
+- # $\color{violet}If$ statement $\color{magenta}A$, $\color{violet}then$ statement $\color{magenta}B$
+
+  - $\color{violet}If$ $\color{magenta}A$ happens, $\color{magenta}B$ must follow
+
   - $\color{magenta}A$ $\color{violet}implies$ $\color{magenta}B$
   - $\color{magenta}A$ $\color{violet}⟹$ $\color{magenta}B$
 
-- Statement $\color{magenta}A$ $\color{violet}and$ statement $\color{magenta}B$
+- # Statement $\color{magenta}A$ $\color{violet}and$ statement $\color{magenta}B$
+  - Both $\color{magenta}A$ and $\color{magenta}B$ are true simultaneously
   - $\color{magenta}A$ $\color{violet}＆$ $\color{magenta}B$
   - $\color{magenta}A$ $\color{violet}∧$ $\color{magenta}B$
 
-- Statement $\color{magenta}A$ $\color{violet}or$ statement $\color{magenta}B$
+- # Statement $\color{magenta}A$ $\color{violet}or$ statement $\color{magenta}B$
+  - At least one of $\color{magenta}A$ or $\color{magenta}B$ is true (possibly both).
   - $\color{magenta}A$ $\color{violet}∨$ $\color{magenta}B$
  
-- $\color{salmon}Not$ Statement $\color{magenta}A$
+- # $\color{salmon}Not$ Statement $\color{magenta}A$
+  - $\color{magenta}A$ $\color{salmon}is$ $\color{salmon}false$
   - $\color{salmon}￢$ $\color{magenta}A$
 
 
