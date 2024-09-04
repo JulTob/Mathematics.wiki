@@ -40,7 +40,8 @@ This concept is called **positional notation**.
 
 ⚜️ This process is called ___positional notation___. 
 
-⚜️ The symbols in base ten follow the same pattern as above, but each $\color{LightBlue}position$ to the left increases by 10, the $\color{LightSkyBlue}base$ quantity for how much a position represents, the most right symbol representing __units__, the next __tens__, the next __hundreds__, the next __thousands__...
+⚜️ The symbols in [base](https://github.com/JulTob/Mathematics/wiki/0121%E2%9C%8C%F0%9F%8F%BC-Number-bases) ten follow the same pattern as above, but each $\color{LightBlue}position$ to the left increases by 10, the $\color{LightSkyBlue}base$ quantity for how much a position represents, the most right symbol representing __units__, the next __tens__, the next __hundreds__, the next __thousands__...
+
 ```Ada
 10 🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴 := 🟡
 11 🟡🔴
@@ -54,7 +55,7 @@ This concept is called **positional notation**.
 125 🟢🟡🟡🔴🔴🔴🔴🔴
 ```
 
-⚜️ The inverse of the $\color{Gold}successor$, that is the answer to the question _"Which number is_ $n$ _a successor of?"_ is called the $\color{Gold}predecessor$.
+⚜️ The **inverse** of the $\color{Gold}successor$, that is the answer to the question _"Which number is_ $n$ _a successor of?"_ is called the $\color{Gold}predecessor$. For example, the predecessor of 5 is 4.
 
 
 # 🏵 Addition & Substraction
@@ -68,7 +69,7 @@ align="right">](https://youtu.be/rV7WjNWHOsI)
 ## 🔰 Addition 
 ⚜️ To 
 $\color{Gold}Add$
-means to make a set of elements (say, apples) with the element of two different sets.
+means to make a set of elements (say, apples) with the element of two different sets.  
 Just like putting apples from two bags altogether in another bag, we can count the resulting apples to see that they are added together following the arithmetic rules of addition.
 
 > Add: Join, Advance, Aggregate.  
@@ -80,7 +81,7 @@ graph TD
   id3n(((3)))
   id2(🍏🍏)
   id2n(((2)))
-  idplus((+))
+  idplus((＋))
   id5(🍎🍎🍎🍏🍏)
   id5n(((5)))
   ideq((=))
@@ -90,12 +91,15 @@ graph TD
   id2 <--> id2n
   id3n --> idplus
   id2n --> idplus 
-  idplus --> ideq
-  ideq --> id5n
+  idplus ==> ideq
+  ideq ==> id5n
   id5n <--> id5
 ```
 
 ### ♦️ Associative property
+
+The way you group numbers doesn't change the result of addition.
+
 ```math
 \color{Pink}
 𝑎﹢𝑏﹢𝑐＝𝑎﹢（𝑏﹢𝑐）＝（𝑎﹢𝑏）﹢𝑐 
@@ -108,15 +112,15 @@ graph TD
   idc(𝑐)
 
   idabc(𝑎+𝑏+𝑐)
-  idabcp((+))
+  idabcp((＋))
 
   idab(𝑎+𝑏)
-  idabp((+))
-  idabpcp((+))
+  idabp((＋))
+  idabpcp((＋))
 
   idbc(𝑏+𝑐)
-  idbcp((+))
-  idbcpap((+))
+  idbcp((＋))
+  idbcpap((＋))
   
   subgraph A
   ida --> idabcp
@@ -156,13 +160,18 @@ block-beta
   𝑎   b+c:2 
   a+b+c:3
 ```
+
+
 ### ♦️ Conmutative property
+The order of the numbers doesn’t affect the sum.
 ```math 
 \color{Pink}
 𝑎﹢𝑏＝𝑏﹢𝑎 
 ```
 
 ⚜️ These two properties are phrased as: ___The order of summation does not affect the result___
+
+⚜️ These properties are why **adding** numbers is so flexible!
 
 
 
@@ -178,11 +187,12 @@ It can also be interpreted as the addition of an
 $\color{Gold}inverse$
  of a number.
 
+> Subtracting $5$ is like adding $-5$.
 
 
 
 ### ♦️ Additive Inverse
-⚜️ An Inverse of a number is the number (in the negatives for the naturals) that, when combined together, they 
+⚜️ An Inverse of a number is the number that, when combined together with the original number, they 
 $\color{Silver}Add$ 
  to zero.
 ```Ada
@@ -228,6 +238,10 @@ width= 300 align="right">
 ⚜️ We call the reiterated addition of a quantity 
 $\color{Gold}multiplication$.
 
+⚜️ $\color{Gold}Multiplication$. is essentially **repeated addition**. Instead of adding the same number over and over again, we multiply. For example, **3 × 4** means adding **3** four times:  $ **3 + 3 + 3 + 3 = 3·4 = 12**.$
+
+
+
 
 
 
@@ -249,6 +263,8 @@ $\color{Gold}multiplication$.
 \end{matrix}
 
 ```
+
+
 
 
 
@@ -285,12 +301,16 @@ xychart-beta
 ### ♦️ Associative property
 
 ⚜️ Basically, we observe that the order we apply the multiplication of numbers is not relevant, as any combination of multiplications will equal the same quantity in any order we apply these transformations.
+
+⚜️ Just like with addition, the grouping of numbers in multiplication doesn’t affect the product.
+
 ```math
 \color{Pink}
 𝑎⨯𝑏⨯𝑐 　＝ 　𝑎⨯（𝑏⨯𝑐）＝（𝑎⨯𝑏）⨯𝑐 
 ```
 
 ### ♦️ Commutative Property
+
 ```math
 \color{Pink}
 ab = ba
@@ -305,14 +325,19 @@ ab = ba
 alt="Maths" width = 300 align="right">](https://youtu.be/fr04p6Ar9ic)
 
 
-⚜️ $\color{Gold}Division$ is the inverse of multiplication.
+⚜️ $\color{Gold}Division$ is the inverse of multiplication. Dividing is like asking how many times one number fits into another.
+
+
+⚜️  In division, we are breaking a number into equal parts. For example, dividing 10 by 2 means splitting 10 into 2 equal groups, resulting in 5 in each group.
 
 ```math
 \color{Tomato}
 a:b = c ⟺ a = b·c
 ```
 
-⚜️ It corresponds to the __fraction__ of the unity into equal __divisions__. When we break the unity in this way we obtain $a$ pieces of the size $ä$.
+
+
+⚜️ Division by $a$ corresponds to the __fraction__ of the unity into equal __divisions__. When we break the unity in this way we obtain $a$ pieces of the size $ä$.
 ```math
 \color{Tomato}
 \frac{1}{a} = ä ⟺ a·ä = 1
@@ -324,7 +349,13 @@ a:b = c ⟺ a = b·c
 [<img src="https://img.youtube.com/vi/qyW2mWvvtZ8/maxresdefault.jpg"
 alt="Maths" width = 300 align="right">](https://youtu.be/qyW2mWvvtZ8)
 
-⚜️ We call a $\color{Gold}Fraction$ to the numeric representation of pieces of equal size we have divided the unity into. We represent them with the number of pieces (numerator) over a line with the number of divisions on the bottom (divisor).
+⚜️  $\color{Gold}Fraction$ are a way to represent parts of a whole. A fraction shows **how many parts** we have and **how many equal parts** the whole is divided into.
+
+⚜️ We represent them with the number of pieces (numerator) over a line with the number of divisions on the bottom (divisor).
+- The **numerator** (top number) tells us how many parts we have.
+- The **denominator** (bottom number) tells us how many equal parts make up a whole.
+
+
 
 ```math 
 \color{Pink}
@@ -333,18 +364,22 @@ alt="Maths" width = 300 align="right">](https://youtu.be/qyW2mWvvtZ8)
 
 
 #### ♦️ Fractions' Arithmetics 
-```math
-\color{Pink}
-\frac{a}{b} + \frac{c}{d} = \frac{ad+cb}{bd}
-```
+- **Addition**:
+  ```math
+  \color{Pink}
+  \frac{a}{b} + \frac{c}{d} = \frac{ad+cb}{bd}
+  ```
+- - **Multiplication**:
 ```math
 \color{Pink}
 \frac{a}{b} * \frac{c}{d} = \frac{ac}{bd}
 ```
+- **Inversion**:
 ```math
 \color{Pink}
 1 : \frac{a}{b} = \frac{b}{a}
 ```
+- **Simplification**:
 ```math
 \color{Pink}
  \frac{ca}{cb} = \frac{a}{b}
@@ -352,7 +387,7 @@ alt="Maths" width = 300 align="right">](https://youtu.be/qyW2mWvvtZ8)
 
 
 
-# 🏵 Decimal Notation
+# 🏵 **Decimal Notation**
 
 
 [<img 
@@ -366,9 +401,10 @@ align="right">](https://youtu.be/jC4SWFag6Qw)
 ⚜️ We separate the smaller quantities with a decimal dot separator `.` , and continue the pattern for decimal notation. Meaning that for each position to the right we are using quantities ten times smaller.
 
 ⚜️ In some countries they use the comma symbol `,`  and in some countries they position the comma on top as a lonesome tilde `'`
-```math
 
-```
+- **0.5** is the same as **1/2**
+- **0.25** is the same as **1/4**
+
 
 # 🏵 Percentages
 
@@ -384,7 +420,9 @@ align="right">](https://youtu.be/n9fgcm0Pwgs)
 
 ⚜️ Percentages are widely used in commerce, economy, planning, statistics, discounts, interest rates...
 
-
+```math
+\frac{a}{100} = a\%
+```
 
 
 
@@ -412,11 +450,7 @@ align="right">](https://youtu.be/AkWtUOwlUgs)
 
 ⚜️ We call _large numbers_ to those that are not represented by a single symbol, but by a combination of the digit symbols.
 
-⚜️ We use the positional notation to represent quantities that grow by a factor from the base. 
-
-⚜️ This means `10` is _one set of ten unit elements_. 
-
-⚜️ Also means `100` is _one set of ten sets of ten unit elements_, a hundred elements. 
+⚜️ We use the positional notation to represent quantities that grow by a factor from the base.  
 
 ⚜️ We sometimes use _Scientific Notation_ for very large (or very small) numbers. They are expressed as a product of a number between 1 and 10 and a power of 10. This is, we use a small number followed by the **Order** of the quantity. expressed as a product of a number between 1 and 10 and a power of 10. This means: what is the power of ten we are working over? For example
 ```Ada
@@ -454,14 +488,14 @@ align="right">](https://youtu.be/YFyOsvnr9ig)
 ```math
 \color{Pink}
 \begin{matrix}
- & 2 & 5 & 0 \\
-+ & 1 & 5 & 0 \\
-- & - & - & - \\
-  & 3 & 10 & 0 \\
-- & - & - & - \\  
-  & 3+1 & {\color{Red}1̸}0 & 0 \\
-- & - & - & - \\    
-  & 4 &  0 & 0 \\
+  & 2   & 5  & 0 \\
++ & 1   & 5  & 0 \\
+- & -   & -  & - \\
+  & 3   & 10 & 0 \\
+- & -   & -  & - \\  
+  & 3+1 & {\color{Red}\cancel{1}}0 & 0 \\
+- & -   & -  & - \\    
+  & 4   &  0 & 0 \\
 \end{matrix}
 ```
 
