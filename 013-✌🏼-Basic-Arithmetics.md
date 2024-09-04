@@ -10,22 +10,33 @@
 width= 200 align="right">
 
 ⚜️ $\color{Gold}Counting$
- is the most basic operation. Each number has a $\color{Gold}next$ $\color{Gold}number$ associated. This _next number_ its his $\color{Gold}successor$.
+ is the most basic operation in mathematics, and it all begins with understanding the concept of a successor:. 
+Each number has a 
+$\color{Gold}next$ $\color{Gold}number$ 
+associated. This _next number_ its his 
+$\color{Gold}successor$.
 
-⚜️ We $\color{Silver}represent$ numbers with $\color{LightBlue}symbols$ that refer to the $\color{Pink}quantities$ or $\color{PaleGreen}iterations$ in the succession:
+⚜️ We $\color{Silver}represent$ numbers with $\color{LightBlue}symbols$ that refer to the 
+$\color{Pink}quantities$ 
+or 
+$\color{PaleGreen}iterations$
+in the succession:
+
 ```Ada
-0
-1 🔴
-2 🔴🔴
-3 🔴🔴🔴
-4 🔴🔴🔴🔴
-5 🔴🔴🔴🔴🔴
-6 🔴🔴🔴🔴🔴🔴
-7 🔴🔴🔴🔴🔴🔴🔴
-8 🔴🔴🔴🔴🔴🔴🔴🔴
-9 🔴🔴🔴🔴🔴🔴🔴🔴🔴
+0 := ◌
+1 := 🔴
+2 := 🔴🔴
+3 := 🔴🔴🔴
+4 := 🔴🔴🔴🔴
+5 := 🔴🔴🔴🔴🔴
+6 := 🔴🔴🔴🔴🔴🔴
+7 := 🔴🔴🔴🔴🔴🔴🔴
+8 := 🔴🔴🔴🔴🔴🔴🔴🔴
+9 := 🔴🔴🔴🔴🔴🔴🔴🔴🔴
 ```
-⚜️ After the symbol `9` we use the combination of symbols `10` that represents the succeeding quantity. It can also be interpreted as `1` quantity of tens and `0` quantities of units.  
+
+⚜️ After the symbol `9` we use the combination of symbols `10` that represents the succeeding quantity, which combines **1** quantity of tens and **0** quantities of units. 
+This concept is called **positional notation**.
 
 ⚜️ This process is called ___positional notation___. 
 
