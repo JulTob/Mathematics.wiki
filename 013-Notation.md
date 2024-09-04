@@ -1,10 +1,11 @@
-# Estandard
+# 🌍 Standard Notation
 
-> Derivada de los _Números arábigos_, originarios de la Índia clásica.
+> Derived from Arabic numerals, which originated in classical India 🐘. These numbers brought clarity to counting systems and changed the world of mathematics forever.
 
-La notación estandar es de base 10 (𓃉𓃑).
+🧮  In Standard Notation, we typically use base 10 (𓃉𓃑), which is the number system we're all most familiar with.
 
-Los dígitos representan las cantidades de cero a nueve.
+The digits represent quantities from zero to nine.
+
 ```Ada
 0 := ◌
 1 := 𓃉
@@ -18,97 +19,102 @@ Los dígitos representan las cantidades de cero a nueve.
 9 := 𓃑
 ```
 
+📏 Position & Power:
+
+Each digit’s **position** indicates a quantity of a power of 10, and together, they create large (or small) numbers by summing those powers:
+
 La posición de un dígito representa la cantidad del exponente base de esa posición.
 
 ```Ada
-1   : Unidad
-10  : Decenas 
-100 : Centenas
+1   :  Unit      (10^0)
+10  :  Tens      (10^1)
+100 :  Hundreds  (10^2)
+1_000: Thousands (10^3)
 ...
+
 ```
+**Grouping digits**: We typically group digits in sets of three using a separator like `.`, `,`, `_`, or `'`.
+
 Se utiliza un separador [`.`, `,`, `_`, `'` ] para agrupar tripletes de dígitos.
 
-Se utiliza un separador diferente [normalmente `,`] para separar los decimales, es decir las cifras con exponencial de base negativas.
+**Decimal numbers**: We use another separator (usually `,` or `.`) to indicate decimals (numbers with negative powers of 10).
 
 ```Ada
-1.000.000.000,50
+1.000.000.000,50  -- One billion and fifty-hundredths.
 ```
 
 
-# Científica
+# 🧑‍🔬 Scientific Notation
 
-SCIENTIFIC NOTATION
+Scientific notation is for dealing with very large or small numbers. Instead of writing a giant string of zeros, we use powers of 10 to condense everything neatly.
 
-We usually write numbers in STANDARD  NOTATION
+The number is written as $a \times 10^b$, where $a$ is a number between 1 and 10, and $b$ is the exponent that indicates how many times to multiply or divide by 10.
 
-EXAMPLE: 2,300,000.
+> $2,300,000. = 2.3 · 10^6 = 2.3 Ⅹ6 = 2.3 ⏨6$
 
-SCIENTIFIC  NOTATION is a shorthand way of writing
-numbers that are often very small or large by using powers of 10
+## 🌠 Large Number:
 
-EXAMPLE:  2.3 x 10^6
+- $7.4 \times 10^9$ = 7,400,000,000
+- This notation means the number 7.4 is multiplied by 10 raised to the power of 9.
 
+## 🦠 Small Number:
+
+- $7.4 \times 10^{-9}$ = 0.0000000074
+- Here, $7.4$ is divided by $10^9$—shifting the decimal point 9 places to the left.
 
 In scientific notation, the first number is greater than or equal
 to 1 , but less than
 10 . The second number is a power of 10 .
 
 
-EXAMPLE of a very LARGE number:
-	7.4 x 10 9 = 7,400,000,000
 
-EXAMPLE of a very small number:
-	 7.4 x 10 -9 = 0.0000000074
+# 🔄 Converting Between Standard and Scientific Notation
 
-To CONVERT A NUMBER FROM SCIENTIFIC NOTATION TO
-STANDARD NOTATION :
+From Scientific Notation to Standard:
 
-If the exponent on the
-10 is positive, move the
-decimal that many spaces to the right .
+### Positive exponent
+Move the decimal point to the right.
+    
+### Negative exponent
+Move the decimal point to the left.
 
-If the exponent on the
-10
-is negative, move the
-decimal that many spaces to the
-left .
+Example:
 
+- $4.7 \times 10^5$ → Move the decimal 5 spaces to the right → 470,000.
+- $4.7 \times 10^{-5}$ → Move the decimal 5 spaces to the left → 0.000047.
 
-To CONVERT A POSITIVE NUMBER FROM STANDARD
-NOTATION TO SCIENTIFIC NOTATION, count how many
-places you have to move the decimal point so that there is
-only a number between
-1 and 10 that remains. The number
-of spaces that you move the decimal point is related to the
-exponent of 10 .
+From Standard to Scientific Notation: 
 
+- Count how many places you have to move the decimal point so that there is only a number between 1 and 10 that remains. 
 
-Calculating Numbers in Scientific Notation
-To MULTIPLY NUMBERS IN SCIENTIFIC NOTATION,
-remember our shortcut for multiplying powers with the same
-base. Just write the base once and add the exponents.
+- The number of places is your exponent for $10$.
 
-(2 x 10^4 ) (3 x 10^5 )
-= 2 • 10^4 • 3 • 10^5  Keep the base 10 and add the exponents 10^(4+5) = 10^9
-= 2 x 3 x 10^9
-= 6 x 10^9
+Example
+- $320,000$ becomes $3.2 \times 10^5$.
+- $0.00032$ becomes $3.2 \times 10^{-4}$.
 
-To DIVIDE NUMBERS IN SCIENTIFIC NOTATION, remember
-our shortcut for dividing powers with the same base.
-Just write the base once and subtract the exponents.
+# 🧠 Operations in Scientific Notation
 
-To DIVIDE NUMBERS IN SCIENTIFIC NOTATION, remember
-our shortcut for dividing powers with the same base.
-Just write the base once and subtract the exponents.
+### Multiplying Numbers:
 
+When multiplying two numbers in scientific notation, multiply the coefficients and add the exponents:
 
-8 x 10^9
-________
-4 x 10^6
-=
-8      10^9
-__ x _______   Keep the base 10 and subtract the exponents : 10^[9- 6] = 10^3 .
-4      10^6
+$(2 × 10^4 ) (3 × 10^5 )$   
+= $2 • 10^4 • 3 • 10^5$   
+Keep the base 10 and add the exponents $10^{(4+5)} = 10^9$   
+= $2 × 3 × 10^9$   
+= $6 × 10^9$   
+
+### Dividing Numbers:
+
+When dividing two numbers in scientific notation, divide the coefficients and subtract the exponents:
+
+```math
+\frac{8 \times 10^9}{4 \times 10^6} = \frac{8}{4} \times 10^{9-6} = 2 \times 10^3
+```
+
+Keep the base 10 and subtract the exponents : $10^{9 - 6} = 10^3$ .
+
 
 
 
