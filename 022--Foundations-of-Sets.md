@@ -6,34 +6,53 @@ In our mathematical journey through set theory, we have already explored the vas
 
 
 # 🌌 The Essence of Sets
-> Conjuntos
 
-The universe of mathematics is inhabited by a multitude of sets, denoted by symbols such as:
+
+
+The universe of mathematics is built upon **sets**, denoted by symbols such as:
+
 ```math
 𝕏, 𝕐, ℤ, 𝔸, 𝔹, ℂ, ℕ, ℝ …
 ```
 
-Each set ($𝔸$) is defined by the criterion that its elements​ ($𝕒ᵢ$) satisfy, forming a domain where the order is inconsequential. We also adopt the axiom that no element can contain itself, echoing that the set of all sets does not exist.
+A **set** ($𝔸$) is a collection of elements, denoted as ($𝕒ᵢ$), where the **order** of elements is inconsequential. Sets are defined by the criteria that the elements satisfy.
 
-> - The order of elements does not affect the set
-> - The set cannot contain itself as an element.
+
+### **Key Principles:**
+- **Order**: The arrangement of elements in a set doesn't matter. 
+- **Self-containment**: Sets cannot contain themselves as elements, a boundary defined to avoid paradoxes like Russell's Paradox.
+
 
 To be a proper set, every element ($𝕒ᵢ$) has to be determined to follow some criteria to be in the set ($𝔸$).
 
-Elements: 
+For instance, a set **$𝔸$** could contain:
 ```math
 𝕩₀, 𝕩₁, 𝕒₂, 𝕓₃, 𝕚₄, 𝕩₆₅, 𝕨₉₈₇, 𝕣ᵢ...⠀
 ```
 
 # 🚀 Set Definitions and Comparisons
 
-Sets can be explicitly defined 
-($𝕃=｛⠀0,1⠀｝$) 
-or described by the properties their elements satisfy 
-($｛⠀x \mid P(x)⠀｝$),
-establishing a realm where sets are identified not just by their contents but by the underlying rules that govern them. 
+- **Explicit Definition**: Sets can be defined by **listing** their elements:
+  ```math
+  𝕃 = \{0, 1\}
+  ```
 
-In this domain, equality ($𝔸＝𝔹$) is determined by the presence in both sets of the same elements. and inequality ($𝔸≠𝔹$) between sets are determined by the absence of identical elements.
+- **Implicit Definition**: Sets can also be described by **properties** that their elements satisfy:
+  ```math
+  𝔸 = \{ x \mid P(x) \}, \text{ where } P(x) \text{ is a condition for membership}
+  ```
+
+
+### **Set Equality**:
+- **Equality**: Two sets are **equal** if they have the **same elements**, regardless of order:
+  ```math
+  𝔸 = 𝔹 \iff \forall x (x \in 𝔸 \iff x \in 𝔹)
+  ```
+
+- **Inequality**: Two sets are **unequal** if they contain **different elements** or some element is absent to the other:
+  ```math
+  𝔸 ≠ 𝔹 \iff \exists x (x \in 𝔸 \text{ and } x \notin 𝔹)
+  ```
 
 # Understanding Variables and Set Membership in LaTeX
 The interplay between elements and sets forms the bedrock of set theory, illuminating the relationship between individual entities and the larger collections they inhabit. Let's delve into these concepts, rendered in the precise language of LaTeX, to explore the essence of variables, set membership, and the philosophical boundaries that define sets.
