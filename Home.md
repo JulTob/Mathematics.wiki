@@ -5,7 +5,7 @@
 >  [!TIP]
 >  $μὴ$ $εἶναι$ $βασιλικὴν$ $ἀτραπὸν$ $ἐπί$ $γεωμετρίαν$     
 >  _"There’s no royal road to mathematics."_  
->  - 𓁞 Euclides to the pharao Ptolemy I of Egypt 𓁛
+>  - 𓁞 _Euclides, to the pharao Ptolemy I of Egypt_ 𓁛
 
 
 
