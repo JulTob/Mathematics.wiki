@@ -1,6 +1,5 @@
-https://youtu.be/B1J6Ou4q8vE?si=nEKNlSQXBvLoMsoK
 
----
+
 
 # [🧮 Mathematics](https://github.com/JulTob/Mathematics/wiki#-mathematics) 
 
@@ -23,6 +22,9 @@ https://youtu.be/B1J6Ou4q8vE?si=nEKNlSQXBvLoMsoK
 
 
 0. ## [Fundamentals of Math](https://github.com/JulTob/Mathematics/wiki/0.-%F0%9F%8F%97--F%E1%B4%9C%C9%B4%E1%B4%85%E1%B4%80%E1%B4%8D%E1%B4%87%C9%B4%E1%B4%9B%E1%B4%80%CA%9F%EA%9C%B1-%E1%B4%8F%EA%9C%B0-M%E1%B4%80%E1%B4%9B%CA%9C)
+
+[<img src="https://img.youtube.com/vi/B1J6Ou4q8vE/0.jpg"
+width = 200 align="left">](https://youtu.be/B1J6Ou4q8vE)
 
 Here you will learn the basic tools of mathematics:
 - How the process of [problem solving](https://github.com/JulTob/Mathematics/wiki/0.1.-%F0%9F%9B%A0%EF%B8%8F-P%CA%80%E1%B4%8F%CA%99%CA%9F%E1%B4%87%E1%B4%8D-S%E1%B4%8F%CA%9F%E1%B4%A0%C9%AA%C9%B4%C9%A2) is used.
