@@ -26,6 +26,7 @@
 [<img src="https://img.youtube.com/vi/B1J6Ou4q8vE/0.jpg"
 width = 200 align="left">](https://youtu.be/B1J6Ou4q8vE)
 
+
 Here you will learn the basic tools of mathematics:
 - How the process of [problem solving](https://github.com/JulTob/Mathematics/wiki/0.1.-%F0%9F%9B%A0%EF%B8%8F-P%CA%80%E1%B4%8F%CA%99%CA%9F%E1%B4%87%E1%B4%8D-S%E1%B4%8F%CA%9F%E1%B4%A0%C9%AA%C9%B4%C9%A2) is used.
 
@@ -42,6 +43,8 @@ Here you will learn the basic tools of mathematics:
 
 1. ## 🔎[Mathematical Language & Logic](https://github.com/JulTob/Mathematics/wiki/1.--%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%8F%AB-Mathematical-Language)
 
+    <img src='https://drscdn.500px.org/photo/156643821/m%3D900/v2?sig=2c7787c8c33bbfeb449f158fc0b5d24db4c43b399ce092d07ca496d7ded899ac' width=200 align=right>
+
    🏛 The foundation of mathematics. Strongly related to philosophy. It deals with the principles of reasoning and inference. In mathematics, logic helps us ensure the soundness of arguments, proofs, and mathematical reasoning, enabling mathematicians to establish the validity of statements and proofs.
 
     🧠 Logical thinking allows mathematicians to create and follow precise steps to arrive at valid conclusions. 
@@ -51,7 +54,11 @@ Here you will learn the basic tools of mathematics:
 
 1. ## 🫘 [Arithmetics](https://github.com/JulTob/Mathematics/wiki/2.-Arithmetics)
 
-    <img src='https://drscdn.500px.org/photo/156643821/m%3D900/v2?sig=2c7787c8c33bbfeb449f158fc0b5d24db4c43b399ce092d07ca496d7ded899ac' width=300 align=right>
+
+
+    [<img src="https://img.youtube.com/vi/094y1Z2wpJg/0.jpg"
+width = 200 align="left">](https://youtu.be/094y1Z2wpJg)
+
 
     > Arithmetics, from the greek $\color{#42BFDD}Arithmos$ (_number_), is the study of $\color{#BBE6E4}numbers$. 
 
