@@ -20,14 +20,19 @@
 
 🔩 Axioms are built, and the rest is discovered.
 
-
 0. ## [Fundamentals of Math](https://github.com/JulTob/Mathematics/wiki/0.-%F0%9F%8F%97--F%E1%B4%9C%C9%B4%E1%B4%85%E1%B4%80%E1%B4%8D%E1%B4%87%C9%B4%E1%B4%9B%E1%B4%80%CA%9F%EA%9C%B1-%E1%B4%8F%EA%9C%B0-M%E1%B4%80%E1%B4%9B%CA%9C)
+
+<details>
+<summary>
+⚙️ Here you will learn the basic tools of mathematics:
+</summary>
+
 
 [<img src="https://img.youtube.com/vi/B1J6Ou4q8vE/0.jpg"
 width = 200 align="left">](https://youtu.be/B1J6Ou4q8vE)
 
 
-Here you will learn the basic tools of mathematics:
+
 - How the process of [problem solving](https://github.com/JulTob/Mathematics/wiki/0.1.-%F0%9F%9B%A0%EF%B8%8F-P%CA%80%E1%B4%8F%CA%99%CA%9F%E1%B4%87%E1%B4%8D-S%E1%B4%8F%CA%9F%E1%B4%A0%C9%AA%C9%B4%C9%A2) is used.
 
 - The core fundamentals of how to [think mathematically](https://github.com/JulTob/Mathematics/wiki/0.1.1.-Mathematical-thinking)
@@ -40,17 +45,25 @@ Here you will learn the basic tools of mathematics:
 
 - [Pre-Algebra](https://github.com/JulTob/Mathematics/wiki/0.3.-%F0%9F%8D%8F--P%CA%80%E1%B4%87-A%CA%9F%C9%A2%E1%B4%87%CA%99%CA%80%E1%B4%80), the introduction of variables and algebraic principles with universal applications.
 
+</details>
 
 1. ## 🔎[Mathematical Language & Logic](https://github.com/JulTob/Mathematics/wiki/1.--%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%8F%AB-Mathematical-Language)
 
-    <img src='https://drscdn.500px.org/photo/156643821/m%3D900/v2?sig=2c7787c8c33bbfeb449f158fc0b5d24db4c43b399ce092d07ca496d7ded899ac' width=200 align=right>
+<details>
+<summary>
+🏗️ The foundation of mathematics. 
+</summary>
 
-   🏛 The foundation of mathematics. Strongly related to philosophy. It deals with the principles of reasoning and inference. In mathematics, logic helps us ensure the soundness of arguments, proofs, and mathematical reasoning, enabling mathematicians to establish the validity of statements and proofs.
+<img src='https://drscdn.500px.org/photo/156643821/m%3D900/v2?sig=2c7787c8c33bbfeb449f158fc0b5d24db4c43b399ce092d07ca496d7ded899ac' width=200 align=right>
 
-    🧠 Logical thinking allows mathematicians to create and follow precise steps to arrive at valid conclusions. 
+ 🏛 Strongly related to philosophy. It deals with the principles of reasoning and inference. In mathematics, logic helps us ensure the soundness of arguments, proofs, and mathematical reasoning, enabling mathematicians to establish the validity of statements and proofs.
 
-    > _In mathematics, the art of asking questions is more valuable than_ _solving problems._ 
-    > - _Georg Cantor_
+🧠 Logical thinking allows mathematicians to create and follow precise steps to arrive at valid conclusions. 
+
+> _In mathematics, the art of asking questions is more valuable than_ _solving problems._ 
+> - _Georg Cantor_
+
+</details>
 
 1. ## 🫘 [Arithmetics](https://github.com/JulTob/Mathematics/wiki/2.-Arithmetics)
 
