@@ -1,5 +1,7 @@
 # 🏗 Fundamentals of Math
 
+
+
 > 👶 All mathematicians were very young when they were born.   
 >    － **Ian Steward, David Tall**: _The Fundations of Mathematics_. 
 
@@ -7,29 +9,55 @@
 width= 250 align="right">
 
 
-> 🌳 Many have thought that one could, or that one indeed must, teach all mathematics deductively throughout, by starting with a definite number of axioms and deducing everything from these by means of logic. This method, which some seek to maintain on the authority of Euclid, certainly does not correspond to the historical development of mathematics. In fact, mathematics has grown like a tree, which does not start from its tiniest roots and grow merely upward, but rather sends its roots deeper and deeper at the same time and rate that its branches and leaves are spreading upwards. Just so —if we may drop the figure of speech— mathematics began its development from a certain standpoint corresponding to normal human understanding and has progressed, from that point, according to the demands of science itself and of the then prevailing interests, now in one direction toward new knowledge, now in the other through the study of fundamental principles.    
->    － Felix Klein
-
 
 
 
 
 # ❓ What is mathematics?
 
+> 🌳 Many have thought that one must teach all mathematics deductively throughout, by starting with a definite number of axioms and deducing everything from these by means of logic.   
+> This method, which some seek to maintain on the authority of Euclid, certainly does not correspond to the historical development of mathematics.   
+> In fact, **mathematics has grown like a tree**, which does not start from its tiniest roots and grow merely upward, but rather sends its roots deeper and deeper at the same time and rate that its branches and leaves are spreading upwards. 
+> Just so mathematics began its development **from a certain standpoint corresponding to normal human understanding** and has progressed, from that point, according to the demands of science itself and of the then prevailing interests, now in one direction toward new knowledge, now in the other through the study of fundamental principles.    
+>    － Felix Klein
+
+
+
+
+
+
+
 [<img src="https://img.youtube.com/vi/JbhBdOfMEPs/0.jpg"
 width = 300 align="right">](https://youtu.be/JbhBdOfMEPs)
+
+
+
 
 🏗 $\color{Gold}Mathematics$, 
 as a subject, is the study of 
 $\color{Aqua}Emergency$.
 
-🛠 This is the study of the attributes and objects that emerge from the presence of elements forming certain $\color{Lime}structures$.
+> [!IMPORTANT]
+> Emergence: 
+> - 🛠 New properties (structures, numbers, shapes) appear as we combine simple elements.  
+> - 🛠 The attributes and objects that emerge from the interaction of elements forming certain $\color{Lime}structures$.
 
-> 🪚 In linguistic terms: The _verbs_ that arise from the interactions of **nouns**.
+🪚 In linguistic terms: The _verbs_ that arise from the interactions of **nouns**.
+
+> [!TIP]
+> Structure:
+> - 🛠 Mathematics studies how objects interact and form larger entities, like sets or functions.
 
 ⚙️ One **could** argue that this encompasses absolutely everything.
 
 ⛓ Mathematics is __itself__ a structure, and as such is an object of the study of mathematics.
+
+> [!TIP]
+> Recursive Nature
+> Mathematics can examine itself, making it both a subject and an object of study​​​.
+
+> [!NOTE]
+> 🧱 Numbers derive from verbs (actions) like counting or comparing, not nouns. A "two" exists only because we can count to it.
 
 🧱 The parts that conform _Mathematics_ are denoted $\color{Gold}structural⠀theorems$, if these are found to exist. One could also argue that there is no need for elemental objects in mathematics, but some may be taken as $\color{Aqua}axioms$ in certain fields.
 
