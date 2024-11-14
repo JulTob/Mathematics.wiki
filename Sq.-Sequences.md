@@ -83,3 +83,103 @@ By the principle of mathematical induction, we have shown that $( a_n = 1 )$ for
 ```math
 \boxed{a_n = 1 \text{ for all } n \geq 1}.
 ```
+
+
+
+***
+
+
+To prove that $( a_n = 3 + 2^n )$ for all natural numbers $( n )$ in the sequence defined by:
+
+1. **Base Cases**:
+```math
+   a_1 = 5, \quad a_2 = 7.
+   ```
+
+2. **Recursive Relation**:
+```math
+   a_{n+2} = 3a_{n+1} - 2a_n.
+   ```
+
+We’ll use **mathematical induction** to prove that $( a_n = 3 + 2^n )$ for all $( n \geq 1 )$.
+
+### Step 1: Base Cases
+
+First, let’s verify that the formula $( a_n = 3 + 2^n )$ holds for $( n = 1 )$ and $( n = 2 )$.
+
+1. **For $( n = 1 )$**:
+```math
+   a_1 = 5.
+   ```
+   The formula gives $( a_1 = 3 + 2^1 = 3 + 2 = 5 )$, which matches $( a_1 = 5 )$.
+
+2. **For $( n = 2 )$**:
+```math
+   a_2 = 7.
+   ```
+   The formula gives $( a_2 = 3 + 2^2 = 3 + 4 = 7 )$, which matches $( a_2 = 7 )$.
+
+Thus, the formula holds for the **base cases** $( n = 1 )$ and $( n = 2 )$.
+
+### Step 2: Inductive Hypothesis
+
+Assume that the formula holds for some positive integer $( k )$; that is, assume:
+```math
+a_k = 3 + 2^k \quad \text{and} \quad a_{k+1} = 3 + 2^{k+1}.
+```
+
+This assumption is called the **inductive hypothesis**.
+
+### Step 3: Inductive Step
+
+We need to prove that if the formula holds for $( a_k )$ and $( a_{k+1} )$, then it also holds for $( a_{k+2} )$. In other words, we need to show:
+```math
+a_{k+2} = 3 + 2^{k+2}.
+```
+
+#### Proof of the Inductive Step
+
+Using the recursive relation, we have:
+```math
+a_{k+2} = 3a_{k+1} - 2a_k.
+```
+
+Substitute the expressions for $( a_k )$ and $( a_{k+1} )$ from the inductive hypothesis:
+```math
+a_{k+2} = 3(3 + 2^{k+1}) - 2(3 + 2^k).
+```
+
+Now expand and simplify:
+```math
+a_{k+2} = 3 \cdot 3 + 3 \cdot 2^{k+1} - 2 \cdot 3 - 2 \cdot 2^k.
+```
+```math
+a_{k+2} = 9 + 3 \cdot 2^{k+1} - 6 - 2 \cdot 2^k.
+```
+```math
+a_{k+2} = 3 + 3 \cdot 2^{k+1} - 2 \cdot 2^k.
+```
+
+Now, rewrite $( 3 \cdot 2^{k+1} )$ as $( 2^{k+2} + 2^{k+1} )$:
+```math
+a_{k+2} = 3 + 2^{k+2} + 2^{k+1} - 2 \cdot 2^k.
+```
+
+Notice that $( 2^{k+1} - 2 \cdot 2^k = 0 )$, so we are left with:
+```math
+a_{k+2} = 3 + 2^{k+2}.
+```
+
+This matches the formula we set out to prove for $( a_{k+2} )$.
+
+### Conclusion
+
+Since we have shown that:
+1. The formula $( a_n = 3 + 2^n )$ holds for the base cases $( n = 1 )$ and $( n = 2 )$,
+2. If the formula holds for $( n = k )$ and $( n = k + 1 )$, then it also holds for $( n = k + 2 )$,
+
+we conclude by the **principle of mathematical induction** that the formula is true for all natural numbers $( n )$:
+
+```math
+\boxed{a_n = 3 + 2^n \text{ for all } n \geq 1}.
+```
