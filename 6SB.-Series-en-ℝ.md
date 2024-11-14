@@ -88,3 +88,96 @@ We have shown that the sum of the first $( n )$ terms of a geometric series is:
 \boxed{a + ar + ar^2 + \dots + ar^{n-1} = \frac{a(1 - r^n)}{1 - r}},
 ```
 as required.
+
+
+
+***
+
+To prove that for all positive integers $( n )$,
+```math
+\frac{1}{1 \cdot 2} + \frac{1}{2 \cdot 3} + \dots + \frac{1}{n(n + 1)} = \frac{n}{n + 1},
+```
+we will proceed by **mathematical induction**.
+
+### Step 1: Base Case
+
+First, we verify the formula for $( n = 1 )$.
+
+For $( n = 1 )$:
+- The left side of the equation is simply $( \frac{1}{1 \cdot 2} = \frac{1}{2} )$.
+- The right side of the equation, with $( n = 1 )$, becomes:
+```math
+  \frac{1}{1 + 1} = \frac{1}{2}.
+  ```
+
+Since both sides are equal, the formula holds for $( n = 1 )$. Thus, the **base case** is true.
+
+### Step 2: Inductive Hypothesis
+
+Assume that the formula holds for some positive integer $( k )$; that is, assume:
+```math
+\frac{1}{1 \cdot 2} + \frac{1}{2 \cdot 3} + \dots + \frac{1}{k(k + 1)} = \frac{k}{k + 1}.
+```
+
+This assumption is called the **inductive hypothesis**.
+
+### Step 3: Inductive Step
+
+We need to prove that if the formula holds for $( n = k )$, then it also holds for $( n = k + 1 )$. In other words, we need to show:
+```math
+\frac{1}{1 \cdot 2} + \frac{1}{2 \cdot 3} + \dots + \frac{1}{k(k + 1)} + \frac{1}{(k + 1)(k + 2)} = \frac{k + 1}{k + 2}.
+```
+
+#### Proof of the Inductive Step
+
+Starting from the left side of the equation for $( n = k + 1 )$, we have:
+```math
+\frac{1}{1 \cdot 2} + \frac{1}{2 \cdot 3} + \dots + \frac{1}{k(k + 1)} + \frac{1}{(k + 1)(k + 2)}.
+```
+
+By the **inductive hypothesis**, we know that:
+```math
+\frac{1}{1 \cdot 2} + \frac{1}{2 \cdot 3} + \dots + \frac{1}{k(k + 1)} = \frac{k}{k + 1}.
+```
+
+Substituting this into our expression, we get:
+```math
+\frac{k}{k + 1} + \frac{1}{(k + 1)(k + 2)}.
+```
+
+Now, let’s combine these two terms over a common denominator, $( (k + 1)(k + 2) )$:
+```math
+\frac{k}{k + 1} + \frac{1}{(k + 1)(k + 2)} = \frac{k(k + 2) + 1}{(k + 1)(k + 2)}.
+```
+
+Expanding the numerator:
+```math
+= \frac{k^2 + 2k + 1}{(k + 1)(k + 2)}.
+```
+
+Now, factor the numerator as a perfect square:
+```math
+= \frac{(k + 1)^2}{(k + 1)(k + 2)}.
+```
+
+Cancel $( k + 1 )$ in the numerator and denominator:
+```math
+= \frac{k + 1}{k + 2}.
+```
+
+This is exactly the right side of our desired equation for $( n = k + 1 )$:
+```math
+\frac{1}{1 \cdot 2} + \frac{1}{2 \cdot 3} + \dots + \frac{1}{(k + 1)(k + 2)} = \frac{k + 1}{k + 2}.
+```
+
+### Conclusion
+
+Since we have shown that:
+1. The formula holds for the base case $( n = 1 )$,
+2. If the formula holds for $( n = k )$, then it also holds for $( n = k + 1 )$,
+
+we conclude by the **principle of mathematical induction** that the formula is true for all positive integers $( n )$:
+
+```math
+\boxed{\frac{1}{1 \cdot 2} + \frac{1}{2 \cdot 3} + \dots + \frac{1}{n(n + 1)} = \frac{n}{n + 1}}.
+```
