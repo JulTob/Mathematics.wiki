@@ -105,53 +105,7 @@ The way you group numbers doesn't change the result of addition.
 𝑎﹢𝑏﹢𝑐＝𝑎﹢（𝑏﹢𝑐）＝（𝑎﹢𝑏）﹢𝑐 
 ```
 
-```mermaid
-graph TD
-  ida(𝑎)
-  idb(𝑏)
-  idc(𝑐)
 
-  idabc(𝑎+𝑏+𝑐)
-  idabcp((＋))
-
-  idab(𝑎+𝑏)
-  idabp((＋))
-  idabpcp((＋))
-
-  idbc(𝑏+𝑐)
-  idbcp((＋))
-  idbcpap((＋))
-  
-  subgraph A
-  ida --> idabcp
-  idb --> idabcp 
-  idc --> idabcp
-
-  idabcp --> idabc
-  end 
-
-
-  ida --> idabp
-  idb --> idabp
-
-  idabp --> idab
-
-  idab --> idabpcp
-  idc --> idabpcp
-  idabpcp --> idabc
-  
-  
-
-  idb --> idbcp
-  idc --> idbcp 
-  idbcp --> idbc
-  idbc --> idbcpap
-  ida --> idbcpap
-  idbcpap --> idabc
- 
-
-
-```
 ```mermaid
 block-beta
   columns 3
