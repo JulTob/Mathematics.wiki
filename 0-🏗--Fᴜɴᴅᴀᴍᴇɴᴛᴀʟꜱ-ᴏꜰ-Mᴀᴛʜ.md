@@ -49,7 +49,7 @@ $\color{Aqua}Emergency$.
 
 
 
-> [!TIP]
+> [!NOTE]
 > ### $\color{Lime}Structure$:
 > - 🛠 Mathematics studies how objects interact and form larger entities, like sets or functions.
 
@@ -71,7 +71,7 @@ $\color{Aqua}Emergency$.
 
 
 
-> [!TIP]
+> [!NOTE]
 > ### Recursive Nature:
 > - Mathematics can examine itself, making it both a subject and an object of study​​​.
 
