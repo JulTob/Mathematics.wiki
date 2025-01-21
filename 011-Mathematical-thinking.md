@@ -39,8 +39,8 @@
    This means that all objects in $T$ share the property $P$. Type $T$ is essentially a set of objects that satisfy the condition of having property $P$.
    - $\color{lime}T$ is defined by property $\color{gold}P$
    - $\color{lime}T$ $\mid$ $\color{gold}P$
-   - $\color{lime}T$ = { $\color{red}a$ $\mid \color{gold}P({\color{red}a})$ }
-     - Read as: “$T$ is the set of all objects $a$ such that $P(a)$ is true”
+   - $\color{lime}T$ = { $\color{red}∀a$ $\mid \color{gold}P({\color{red}a})$ }
+     - Read as: “ $T$ is the set of all objects $a$ such that $P(a)$ is true”
    > $\color{lime}Fluffy$ animals are $\color{gold}mammals$
 
 - # Type $\color{lime}T$ contains all $\color{gold}P$ objects 
