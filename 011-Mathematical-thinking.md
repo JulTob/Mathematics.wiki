@@ -41,7 +41,7 @@
    - $\color{lime}T$ $\mid$ $\color{gold}P$
    - $\color{lime}T$ = { $\color{red}∀a$ $\mid \color{gold}P({\color{red}a})$ }
      - Read as: “ $T$ is the set of all objects $a$ such that $P(a)$ is true”
-   > $\color{lime}Fluffy$ animals are $\color{gold}mammals$
+   > $\color{gold}Fluffy$ $\color{red}animals$ are $\color{lime}mammals$
 
 - # Type $\color{lime}T$ contains all $\color{gold}P$ objects 
   This is very similar to the previous point, but it emphasizes that $T$ contains all objects that meet the condition of having property $P$. We're saying that if an object has property $P$, then it belongs to type $T$.
