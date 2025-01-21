@@ -28,7 +28,7 @@ width= 250 align="right">
 
 
 [<img src="https://img.youtube.com/vi/JbhBdOfMEPs/0.jpg"
-width = 300 align="right">](https://youtu.be/JbhBdOfMEPs)
+width = 200 align="right">](https://youtu.be/JbhBdOfMEPs)
 
 
 
