@@ -124,7 +124,7 @@ $\color{Aqua}Emergency$.
 
 
    <img src="https://drscdn.500px.org/photo/1061252896/m%3D900/v2?sig=5c1c3f0a2adc814c148ebf55b24d0dc0a8087bb0fae20f9a9674ff53f67e8892"
-width= 300 align="right">
+width= 200 align="right">
 
 
 
@@ -150,7 +150,7 @@ width= 300 align="right">
 
 
    <img src="https://drscdn.500px.org/photo/1061056341/m%3D900/v2?sig=08c083b1b687ac6b54816c89b08665ba858703f7f3bfefe4f72f48d976c9a32f"
-width= 300 align="right">
+width= 200 align="right">
 
 🪵 A mathematical theory is the collection of all the facts you can prove from a given set of starting $\color{Aqua}assumptions$.
 
