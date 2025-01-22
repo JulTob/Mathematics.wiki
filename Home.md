@@ -84,7 +84,7 @@ width = 200 align="left">](https://youtu.be/094y1Z2wpJg)
 1. ## 📏 [Geometry](https://github.com/JulTob/Mathematics/wiki/3.-%F0%9F%93%90-G%E1%B4%87%E1%B4%8F%E1%B4%8D%E1%B4%87%E1%B4%9B%CA%80y)
 
    <img src="https://images.unsplash.com/photo-1440342359743-84fcb8c21f21?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
-width= 300 align="right">
+width= 200 align="right">
 
 
      > Concerns with Space and relationships of objects in spaces. 
@@ -178,7 +178,7 @@ width= 300 align="right">
 
 
   <img src="https://drscdn.500px.org/photo/1061231064/m%3D900/v2?sig=c0f009ec2d769e2f1e2571c6dcdb7c320ab702ebbc8a62d8224fb73404f1c701"
-width= 300 align="right">
+width= 200 align="right">
 
 > ⚙️🔭🧬🔬⚗️💻 Mathematics is the engine that runs the industrial civilization
 > the language of science and technology
