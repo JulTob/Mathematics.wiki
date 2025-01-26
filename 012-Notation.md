@@ -7,7 +7,7 @@
 The digits represent quantities from zero to nine.
 
 ```Ada
-0 := ◌
+0 := 
 1 := 𓃉
 2 := 𓃊
 3 := 𓃋
