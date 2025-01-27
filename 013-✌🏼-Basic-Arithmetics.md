@@ -121,6 +121,10 @@ The order of the numbers doesn’t affect the sum.
 \color{Pink}
 𝑎﹢𝑏＝𝑏﹢𝑎 
 ```
+```math 
+\color{silver}
+🍏🍏 ﹢ 🍎🍎🍎 ＝ 🍎🍎🍎 ﹢ 🍏🍏 
+```
 
 ⚜️ These two properties are phrased as: ___The order of summation does not affect the result___
 
@@ -191,7 +195,7 @@ width= 300 align="right">
 ⚜️ We call the reiterated addition of a quantity 
 $\color{Gold}multiplication$.
 
-⚜️ $\color{Gold}Multiplication$. is essentially **repeated addition**. Instead of adding the same number over and over again, we multiply. For example, **3 × 4** means adding **3** four times:  $ **3 + 3 + 3 + 3 = 3·4 = 12**.$
+⚜️ $\color{Gold}Multiplication$. is essentially **repeated addition**. Instead of adding the same number over and over again, we multiply. For example, **3 × 4** means adding **3** four times:  $3 + 3 + 3 + 3 = 3·4 = 12$.
 
 
 
