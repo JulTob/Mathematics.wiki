@@ -554,13 +554,9 @@ align="right">](https://youtu.be/rI2peJT2Ty8)
 \end{array} = {\color{red}9}{\color{orange}8} + \frac{\color{lime}{0}}{8}
 ```
 
-**How it works**:
 
-1. **Partition** the dividend’s digits (left side) to see how many times the divisor (right side) fits.  
-2. **Write** each result digit under the divisor.  
-3. **Multiply** divisor \(\times\) (quotient digit), **subtract** from the portion of the dividend.  
-4. **Bring down** the next digit; repeat until no digits remain.  
-5. Leftover (if any) is the **remainder**.
+
+
 
 
 
