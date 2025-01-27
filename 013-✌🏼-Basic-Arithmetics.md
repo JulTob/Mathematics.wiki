@@ -101,7 +101,7 @@ The way you group numbers doesn't change the result of addition.
 
 ```math
 \color{Pink}
-𝑎﹢𝑏﹢𝑐＝𝑎﹢（𝑏﹢𝑐）＝（𝑎﹢𝑏）﹢𝑐 
+𝑎﹢𝑏﹢𝑐 ＝ 𝑎﹢（𝑏﹢𝑐）＝（𝑎﹢𝑏）﹢𝑐 
 ```
 
 
