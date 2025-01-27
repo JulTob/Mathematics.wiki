@@ -34,8 +34,7 @@ width = 200 align="right">](https://youtu.be/JbhBdOfMEPs)
 
 
 🏗 $\color{Gold}Mathematics$, 
-as a subject, is the study of 
-$\color{Aqua}Emergency$.
+as a subject, is the study of $\color{Aqua}Emergence$.
 
 > [!IMPORTANT]
 > ### $\color{Aqua}Emergence$: 
