@@ -456,7 +456,7 @@ align="right">](https://youtu.be/YFyOsvnr9ig)
 \end{matrix}
 ```
 
-⚜️ It can also be interpreted as taking the string and moving that excessive digit onto the next level to be added.
+⚜️ It can also be interpreted as taking the string of digits and moving that excessive digit onto the next level to be added.
 
 ⚜️ Subtraction works under the same rules, but with inverses. In this case a bigger level can be broken down so the small level has a base number of extra units to subtract from
 
@@ -522,12 +522,45 @@ align="right">](https://youtu.be/s1Ly3cX4yHc)
 
 # 🏵 Long Division
 
+
 [<img 
 src="https://img.youtube.com/vi/rI2peJT2Ty8/0.jpg"
 alt="Maths" 
 width = 200
 align="right">](https://youtu.be/rI2peJT2Ty8)
+> [!NOTE]
+> - The **dividend** (number to be divided) is on the left.  
+> - The **divisor** is on the right.  
+> - The **quotient** goes *under* the divisor.
 
+> [!IMPORTANT]
+> - Start from the left-most digits of the dividend and see how many times the divisor fits.
+> - Write that count in the quotient row underneath the divisor.
+> - Multiply & subtract to find a partial remainder.
+> - Bring down the next digit; repeat until no digits remain.
+> - If any leftover remains at the end, that is the remainder.
+
+
+```math
+\frac{784}{8} = 
+\color{silver}
+\begin{array}{ccc|c}
+ 7  & 8 & 4  & 8 \\
+    &   &    & ── \\
+ \color{red}{7}  &  \color{red}{2} &  \color{red}{0} &  \color{red}{90} \\
+ 0  & 6 & 4 &    \\
+    & \color{orange}{6}  & \color{orange}{4}  & \color{orange}{8} \\
+    &   & \color{lime}{0}   & \\
+\end{array} = {\color{red}9}{\color{orange}8} + \frac{\color{lime}{0}}{8}
+```
+
+**How it works**:
+
+1. **Partition** the dividend’s digits (left side) to see how many times the divisor (right side) fits.  
+2. **Write** each result digit under the divisor.  
+3. **Multiply** divisor \(\times\) (quotient digit), **subtract** from the portion of the dividend.  
+4. **Bring down** the next digit; repeat until no digits remain.  
+5. Leftover (if any) is the **remainder**.
 
 
 
