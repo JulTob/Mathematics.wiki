@@ -62,7 +62,7 @@ in the succession:
 [<img 
 src="https://img.youtube.com/vi/rV7WjNWHOsI/maxresdefault.jpg"
 alt="Maths" 
-width = 300
+width = 200
 align="right">](https://youtu.be/rV7WjNWHOsI)
 
 ## 🔰 Addition 
@@ -189,7 +189,7 @@ a̚·b̚=ab    & &  ￢(a+b)= a̚+b̚  & &  ￢(a-b) = b-a \\
 # 🏵 Multiplication 
 
 <img src="https://media3.giphy.com/media/5tmSazfD4J8hYJb0j9/giphy.gif?cid=790b7611cd3d2fc74b566e0557c50ce4788999508ea10a75&rid=giphy.gif&ct=g"
-width= 300 align="right">
+width= 200 align="right">
 
 
 ⚜️ We call the reiterated addition of a quantity 
@@ -279,7 +279,7 @@ ab = ba
 # 🏵 Division
 
 [<img src="https://img.youtube.com/vi/fr04p6Ar9ic/maxresdefault.jpg"
-alt="Maths" width = 300 align="right">](https://youtu.be/fr04p6Ar9ic)
+alt="Maths" width = 200 align="right">](https://youtu.be/fr04p6Ar9ic)
 
 
 ⚜️ $\color{Gold}Division$ is the inverse of multiplication. Dividing is like asking how many times one number fits into another.
@@ -294,17 +294,17 @@ a:b = c ⟺ a = b·c
 
 
 
-⚜️ Division by $a$ corresponds to the __fraction__ of the unity into equal __divisions__. When we break the unity in this way we obtain $a$ pieces of the size $ä$.
+⚜️ Division by $a$ corresponds to the __fraction__ of the unity into equal __divisions__. When we break the unity in this way we obtain $a$ pieces of the size $\ddot{a}$.
 ```math
 \color{Tomato}
-\frac{1}{a} = ä ⟺ a·ä = 1
+\frac{1}{a} = \ddot{a} ⟺ a·\ddot{a} = 1
 
 ```
 
 
 ### 🔰 Fractions 
 [<img src="https://img.youtube.com/vi/qyW2mWvvtZ8/maxresdefault.jpg"
-alt="Maths" width = 300 align="right">](https://youtu.be/qyW2mWvvtZ8)
+alt="Maths" width = 200 align="right">](https://youtu.be/qyW2mWvvtZ8)
 
 ⚜️  $\color{Gold}Fraction$ are a way to represent parts of a whole. A fraction shows **how many parts** we have and **how many equal parts** the whole is divided into.
 
@@ -326,7 +326,7 @@ alt="Maths" width = 300 align="right">](https://youtu.be/qyW2mWvvtZ8)
   \color{Pink}
   \frac{a}{b} + \frac{c}{d} = \frac{ad+cb}{bd}
   ```
-- - **Multiplication**:
+- **Multiplication**:
 ```math
 \color{Pink}
 \frac{a}{b} * \frac{c}{d} = \frac{ac}{bd}
@@ -350,7 +350,7 @@ alt="Maths" width = 300 align="right">](https://youtu.be/qyW2mWvvtZ8)
 [<img 
 src="https://img.youtube.com/vi/jC4SWFag6Qw/0.jpg"
 alt="Maths" 
-width = 300
+width = 200
 align="right">](https://youtu.be/jC4SWFag6Qw)
 
 ⚜️ The use of decimal notation is used to represent smaller quantities than the unit. 
@@ -359,8 +359,8 @@ align="right">](https://youtu.be/jC4SWFag6Qw)
 
 ⚜️ In some countries they use the comma symbol `,`  and in some countries they position the comma on top as a lonesome tilde `'`
 
-- **0.5** is the same as **1/2**
-- **0.25** is the same as **1/4**
+- **0.5** is the same as $\ddot{2}$
+- **0.25** is the same as $\ddot{4}$
 
 
 # 🏵 Percentages
@@ -369,7 +369,7 @@ align="right">](https://youtu.be/jC4SWFag6Qw)
 [<img 
 src="https://img.youtube.com/vi/n9fgcm0Pwgs/maxresdefault.jpg"
 alt="Maths" 
-width = 300
+width = 200
 align="right">](https://youtu.be/n9fgcm0Pwgs)
 
 
@@ -389,7 +389,7 @@ align="right">](https://youtu.be/n9fgcm0Pwgs)
 [<img 
 src="https://img.youtube.com/vi/-Xt4UDk7Kzw/maxresdefault.jpg"
 alt="Maths" 
-width = 300
+width = 200
 align="right">](https://youtu.be/-Xt4UDk7Kzw)
 
 
@@ -402,7 +402,7 @@ align="right">](https://youtu.be/-Xt4UDk7Kzw)
 [<img 
 src="https://img.youtube.com/vi/AkWtUOwlUgs/0.jpg"
 alt="Maths" 
-width = 300
+width = 200
 align="right">](https://youtu.be/AkWtUOwlUgs)
 
 ⚜️ We call _large numbers_ to those that are not represented by a single symbol, but by a combination of the digit symbols.
@@ -432,7 +432,7 @@ align="right">](https://youtu.be/AkWtUOwlUgs)
 [<img 
 src="https://img.youtube.com/vi/YFyOsvnr9ig/0.jpg"
 alt="Maths" 
-width = 300
+width = 200
 align="right">](https://youtu.be/YFyOsvnr9ig)
 
 ⚜️ For the addition of large numbers we add the units with the units, the tens with the tens, the hundreds with the hundreds...
@@ -478,7 +478,7 @@ align="right">](https://youtu.be/YFyOsvnr9ig)
 [<img 
 src="https://img.youtube.com/vi/LC_R2Zh66fU/maxresdefault.jpg"
 alt="Maths" 
-width = 300
+width = 200
 align="right">](https://youtu.be/LC_R2Zh66fU)
 
 ⚜️ The use and practicality of multiplication is based on this property, the $\color{Gold}distributive$ __property__: 
@@ -496,23 +496,23 @@ a·(b+c) = a·b + a·c
 
 
 <img src="https://media1.giphy.com/media/xVv2MFJCdP1iFGTMYS/giphy.gif?cid=790b76114e84cec518de16595271405e96fe88a68a19bd02&rid=giphy.gif&ct=g"
-width= 300  align="right">
+width= 200  align="right">
 
 ⚜️ A quantity can be deconstructed in its parts, to which we then apply the _transformation_ of the __multiplication__, and then reconstruct together.
 
 
 <img src="https://media0.giphy.com/media/toYOJrA2qyNnn0nBit/giphy.gif?cid=790b76113c1d411b119bae62ba21020151bf0c6824ff5a11&rid=giphy.gif&ct=g"
-alt="Math" width= 300 align="right">
+alt="Math" width= 200 align="right">
 
 
 
 <img src="https://media0.giphy.com/media/9u1jE32AyahPvK4eN2/giphy.gif?cid=790b7611e4c9cdc726d559c3f4526382db50d8c238c2971b&rid=giphy.gif&ct=g"
-alt="Maths"  width = 300 align="right">
+alt="Maths"  width = 200 align="right">
 
 [<img 
 src="https://img.youtube.com/vi/s1Ly3cX4yHc/maxresdefault.jpg"
 alt="Maths" 
-width = 300
+width = 200
 align="right">](https://youtu.be/s1Ly3cX4yHc)
 
 
@@ -525,7 +525,7 @@ align="right">](https://youtu.be/s1Ly3cX4yHc)
 [<img 
 src="https://img.youtube.com/vi/rI2peJT2Ty8/0.jpg"
 alt="Maths" 
-width = 300
+width = 200
 align="right">](https://youtu.be/rI2peJT2Ty8)
 
 
@@ -545,7 +545,7 @@ align="right">](https://youtu.be/rI2peJT2Ty8)
 [<img 
 src="https://img.youtube.com/vi/3-5DKCLJspM/0.jpg"
 alt="Maths" 
-width = 300
+width = 200
 align="right">](https://youtu.be/3-5DKCLJspM)
 
 ⚜️ Numbers with values less than zero.
@@ -562,7 +562,7 @@ a + a̚ = 0
 [<img 
 src="https://img.youtube.com/vi/y_f7c3ztFrI/0.jpg"
 alt="Maths" 
-width = 300
+width = 200
 align="right">](https://youtu.be/y_f7c3ztFrI)
 
 ⚜️ In order of importance:
@@ -580,7 +580,7 @@ align="right">](https://youtu.be/y_f7c3ztFrI)
 [<img 
 src="https://img.youtube.com/vi/Wirk4o3FHPA/0.jpg"
 alt="Maths" 
-width = 300
+width = 200
 align="right">](https://youtu.be/Wirk4o3FHPA)
 
 ⚜️ The absolute value represents the distance of a number from zero on the number line and is always positive or zero.
