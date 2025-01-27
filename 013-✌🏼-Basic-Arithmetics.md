@@ -115,7 +115,7 @@ block-beta
 ```
 
 
-### ♦️ Conmutative property
+### ♦️ Commutative property
 The order of the numbers doesn’t affect the sum.
 ```math 
 \color{Pink}
@@ -167,6 +167,32 @@ $\color{Silver}Add$
 a̚·b̚=ab    & &  ￢(a+b)= a̚+b̚  & &  ￢(a-b) = b-a \\
 \end{matrix}
 ```
+
+# 🏵 Negative Numbers
+
+[<img 
+src="https://img.youtube.com/vi/3-5DKCLJspM/0.jpg"
+alt="Maths" 
+width = 200
+align="right">](https://youtu.be/3-5DKCLJspM)
+
+⚜️ Numbers with values less than zero.
+
+⚜️ The additive inverse to the positive numbers is itself a number, a quantity that is in the direction of 0 from 1, to a distance of zero equal to the number we use as representation.
+
+```math
+\color{Silver}
+a + a̚ = 0
+```
+⚜️ The sign on top of the constant $a$ is called the $\text{\color{red}negation symbol}$ $(\text{\color{red}¬})$, and in logic it means something is 'negated' (this is, a true statement is false, or a false one is true. We use this symbol to make a difference with the 'minus' sign. The difference is subtle but important. `Minus` is an operation of two elements, but `Negation`creates a new kind of element. We are not subtracting anything, we have a new kind of entity, a $\text{\color{red}Negative Number }$!
+
+⚜️ When you get used to it, it makes no difference to use either one to represent negative numbers, but you MUST understand first what is going on. For centuries the mathematicians couldn't believe Negative Numbers were anything more than a useful fiction! But they are, both positive and negatives, part of reality. They just are a different and opposite kind of object to the positives.
+
+⚜️ As an example, a friend is opening a business: a Drinks Factory! He makes Soda, Pop, and Coke. We need to buy materials, and sell drinks. Say for each drink we make we spend 1€. Our friend called us to decide, using mathematics, what price he should sell the drinks for. We could sell them for 0.5€, 1.5€, or anything in between. Our friend wants to sell it for 0.5€ and be the cheapest on the market! That would sell a lot. We make some calculations and see that:
+```math
+\text{\color{gold}profit} = \text{\color{green}Selling Price} - \text{\color{red}Cost Price}
+```
+⚜️ So we see our profit is $\color{red}￢0.50€$. Our friend is looking at us weird: "Where am I going to get the '-50' cents coins from?". He is not wrong on asking this. Negative numbers ARE puzzling, we just got used to it. "Look at it this way." we say " $\color{green}Sells$ are like going up, and $\color{red}Costs$ are like going down. Profit is just the point where you end. If you are below were you started, you generate a new type of number: Debt. Debt and profit are opposites, so they can be put together in the line. That sign only tells us the direction of the money: it is going out of your pocket, not into it."
 
 
 
@@ -569,22 +595,7 @@ align="right">](https://youtu.be/rI2peJT2Ty8)
 
 
 
-# 🏵 Negative Numbers
 
-[<img 
-src="https://img.youtube.com/vi/3-5DKCLJspM/0.jpg"
-alt="Maths" 
-width = 200
-align="right">](https://youtu.be/3-5DKCLJspM)
-
-⚜️ Numbers with values less than zero.
-
-⚜️ The additive inverse to the positive numbers
-
-```math
-\color{Silver}
-a + a̚ = 0
-```
 
 # 🏵 Order Of Operators
 
