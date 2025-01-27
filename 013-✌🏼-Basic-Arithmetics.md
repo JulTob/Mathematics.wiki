@@ -614,7 +614,7 @@ align="right">](https://youtu.be/y_f7c3ztFrI)
 
 
 
-# Absolute Value
+# 🏵 Absolute Value
 
 [<img 
 src="https://img.youtube.com/vi/Wirk4o3FHPA/0.jpg"
