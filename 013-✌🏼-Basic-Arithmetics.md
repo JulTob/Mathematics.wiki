@@ -36,7 +36,6 @@ in the succession:
 ```
 
 ⚜️ After the symbol `9` we use the combination of symbols `10` that represents the succeeding quantity, which combines **1** quantity of tens and **0** quantities of units. 
-This concept is called **positional notation**.
 
 ⚜️ This process is called ___positional notation___. 
 
