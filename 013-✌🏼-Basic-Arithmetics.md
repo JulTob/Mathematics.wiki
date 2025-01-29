@@ -75,7 +75,25 @@ Just like putting apples from two bags altogether in another bag, we can count t
 > Addend: Any of the two numbers to be added.
 
 ```mermaid
+---
+config:
+  look: handDrawn
+  theme: dark
+---
 graph TD
+
+style id3 fill:#300,stroke:#A00,stroke-width:2px
+style id3n fill:#300,color:#f00,stroke:#900,stroke-width:2px
+
+style id2 fill:#030,stroke:#0A0,stroke-width:2px
+style id2n fill:#030,color:#0f0,stroke:#090,stroke-width:2px
+
+style idplus fill:#555,stroke:#999,color:#fff,stroke-width:5px
+style ideq fill:#555,stroke:#999,color:#fff,stroke-width:5px
+
+style id5n fill:#330,stroke:#550,color:#ff0,stroke-width:2px
+style id5 fill:#330,stroke:#550,stroke-width:2px
+
   id3(🍎🍎🍎)
   id3n(((3)))
   id2(🍏🍏)
@@ -106,6 +124,11 @@ The way you group numbers doesn't change the result of addition.
 
 
 ```mermaid
+---
+config:
+  look: handDrawn
+  theme: dark
+---
 block-beta
   columns 3
   a   b   c
@@ -253,6 +276,7 @@ $\color{Gold}multiplication$.
 ```mermaid
 ---
 config:
+    look: handDrawn
     xyChart:
         width: 300
         height: 300
