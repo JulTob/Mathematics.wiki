@@ -159,22 +159,22 @@ Logarithms have some **awesome properties** that make them super useful in simpl
 #### 1. **Basic Logarithmic Values**:
 
 - The logarithm of 1 is always **0** for any base:
-  ```math
+```math
   \color{#FFCA3A}
   log_a(1) = 0 \quad \text{(since $a^0 = 1$ for any $a$)}
-  ```
+```
 
 - The logarithm of the base is always **1**:
-  ```math
+```math
   \color{#8AC926}
   log_a(a) = 1 \quad \text{(since $a^1 = a$)}
-  ```
+```
 
 - The logarithm of a power of the base simplifies to the exponent:
-  ```math
+```math
   \color{#1982C4}
   log_a(a^x) = x
-  ```
+```
 
 ---
 
@@ -294,56 +294,56 @@ xychart-beta
 Here’s a compact list of the key logarithmic rules for quick reference:
 
 - **Log of 1**:
-  ```math
+```math
   \color{#FFCA3A}
   log_a(1) = 0
-  ```
+```
 
 - **Log of the base**:
-  ```math
+```math
   \color{#8AC926}
   log_a(a) = 1
-  ```
+```
 
 - **Log of a power**:
-  ```math
+```math
   \color{#1982C4}
   log_a(a^x) = x
-  ```
+```
 
 - **Product Rule**:
-  ```math
+```math
   \color{#8161AE}
   log_a(mn) = log_a(m) + log_a(n)
-  ```
+```
 
 - **Quotient Rule**:
-  ```math
+```math
   \color{#FF595E}
   log_a\left(\frac{m}{n}\right) = log_a(m) - log_a(n)
-  ```
+```
 
 - **Power Rule**:
-  ```math
+```math
   \color{#8AC926}
   log_a(m^p) = p \cdot log_a(m)
-  ```
+```
 
 - **Change of Base Formula**:
-  ```math
+```math
   \color{#1982C4}
   log_a(m) = \frac{log_b(m)}{log_b(a)}
-  ```
+```
 
 - **Common Logarithm**:
-  ```math
+```math
   \color{#FF595E}
   log(x) = log_{10}(x)
-  ```
+```
 
 - **Natural Logarithm**:
-  ```math
+```math
   \color{#FFCA3A}
   ln(x) = log_e(x)
-  ```
+```
 
