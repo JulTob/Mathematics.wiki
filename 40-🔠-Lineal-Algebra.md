@@ -1,3 +1,7 @@
+[<img src="https://img.youtube.com/vi/ORcMsKGzW3s/0.jpg"
+width = 200 align="right">](https://youtu.be/ORcMsKGzW3s)
+
+
 # Conjuntos:
 * `𝑎∈𝔸` 𝑎 Pertenece a 𝔸
 * `ℕ` Naturales
