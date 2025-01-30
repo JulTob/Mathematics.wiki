@@ -60,16 +60,48 @@ Imagine you join an **underground math society** 🤓📜, and they have a **sec
 - A handshake can be one of **two actions**:
   1. **Flip**: Turn your hand (palm up ↔ palm down). 
      * 🫳 ↔ 🫴
-  2. **Rotate Fingers**: Open/Close your hand.  
-     * ✊ ↔ ✋
+  2. **Rotate Fingers**: Open/Close your hand, thumb out.  
+     * 👍 ↔ ✋
 
 The goal is to __understand the difference__ and explore if these operations form a mathematical structure.
 
 There are __four unique states__:
-$H_0$  = palm up, fingers up.
-$H_1$  = palm up, fingers down.
-$H_2$  = palm down, fingers up.
-$H_3$ = palm down, fingers down.
+- $H_0$  = palm up, fingers up. ✋
+- $H_1$  = palm up, fingers down. 👍
+- $H_2$  = palm down, fingers up. 👎
+- $H_3$ = palm down, fingers down. 🤚
+```mermaid
+---
+config:
+  look: handDrawn
+  theme: dark
+  
+---
+flowchart LR
+    A@{ shape: circle, label: "H0✋" }
+    B@{ shape: dbl-circ, label: "H1👍" }
+    C@{ shape: dbl-circ, label: "H2👎" }
+    D@{ shape: dbl-circ, label: "H3🤚" }
+    A ==>|R| B 
+    A ==>|F| D
+    B ==>|R| A
+    B ==>|F| C
+    C ==>|R| D
+    C ==>|F| B
+    D ==>|R| C
+    D ==>|F| A
+    linkStyle 0,2,4,6 stroke: gold
+    linkStyle 1,3,5,7 stroke: tomato
+```
+A group needs four properties:
+                                                                                                                                                                                                                                                                                             - ✅ Closure: If you perform $F$ or $R$, you stay within the four hand positions. 
+- ✅ Identity Element: There must be a "do nothing" move (which is just keeping your hand still). 
+- Inverse: Every action must have an undo.
+  - ✅ $F$ is its own inverse: $F+F 👉 H_0 ( F+ F) =H_0​$
+  - ✅ $R$ is also its own inverse: $R+R 👉 H_0 ( R+ R) =H_0​$ R(R)=H0R(R)=H0​ 
+  - ✅ Associativity: If you do three moves in a row, the order grouping shouldn’t matter. This works here! 
+
+
 
 The **challenge**:
 1. What happens if you do two flips in a row? 
@@ -91,16 +123,6 @@ The **challenge**:
 
 
 
-Step 2: Understand How  F  and  R  Act 
-
-Now, let’s see what happens when you apply   F (flip)  and  R (rotate):
-
-Start Position | Flip (FF) → Palm Down | Rotate 180º (RR) → Fingers Down
--- | -- | --
-H0H_0 (palm up, fingers up) | H2H_2 (palm down, fingers up) | H1H_1 (palm up, fingers down)
-H1H_1 (palm up, fingers down) | H3H_3 (palm down, fingers down) | H0H_0 (palm up, fingers up)
-H2H_2 (palm down, fingers up) | H0H_0 (palm up, fingers up) | H3H_3 (palm down, fingers down)
-H3H_3 (palm down, fingers down) | H1H_1 (palm up, fingers down) | H2H_2 (palm down, fingers up)
 
 
 <ul>
