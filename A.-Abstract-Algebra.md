@@ -55,8 +55,8 @@ end
 
 Imagine you join an **underground math society** 🤓📜, and they have a **secret handshake** to recognize each other. The handshake follows these rules:
 
-- Every member starts with an **open hand, palm up. (identity element)**. 
-  * $✋ = I$
+- Every member starts with an **open hand, palm up**. 
+  * $✋ = H_0$
 - A handshake can be one of **two actions**:
   1. **Flip**: Turn your hand (palm up ↔ palm down). 
      * 🫳 ↔ 🫴
@@ -93,81 +93,38 @@ flowchart LR
     linkStyle 0,2,4,6 stroke: gold
     linkStyle 1,3,5,7 stroke: tomato
 ```
-A group needs four properties:
-                                                                                                                                                                                                                                                                                             - ✅ Closure: If you perform $F$ or $R$, you stay within the four hand positions. 
-- ✅ Identity Element: There must be a "do nothing" move (which is just keeping your hand still). 
-- Inverse: Every action must have an undo.
-  - ✅ $F$ is its own inverse: $F+F 👉 H_0 ( F+ F) =H_0​$
-  - ✅ $R$ is also its own inverse: $R+R 👉 H_0 ( R+ R) =H_0​$ R(R)=H0R(R)=H0​ 
-  - ✅ Associativity: If you do three moves in a row, the order grouping shouldn’t matter. This works here! 
-
-
-
 The **challenge**:
-1. What happens if you do two flips in a row? 
+### 1. What happens if you do two flips in a row? 
    ```math
    🫴  ⟝𝐹⟶  🫳  ⟝𝐹⟶  🫴   = F + F = I
    ```
-   You return to the starting position
-2. What happens if you do two rotations in a row?  
+   Two flips bring you back to the original position.
+### 2. What happens if you do two rotations in a row?  
    ```math
    ✋  ⟝𝑅⟶  ✊  ⟝𝑅⟶  ✋   = R + R = I
    ```
    You return to the starting position too.
-3. Do flips and rotations **always** return to the original position eventually?   
+### 3. Do flips and rotations **always** return to the original position eventually?   
    Only if both Rotations and Flips are even. 
    ```math
     R^{(2n)} + F^{(2m)} = I 　　n,m ∈ℕ
    ```
-4. Is there a **set of moves** that form a **group**?  
+### 4. Is there a **set of moves** that form a **group**?  
+
+A group needs four properties:
+                                                                                                                                                                                                                                                                                             - ✅ Closure: If you perform $F$ or $R$, you stay within the four hand positions. 
+- ✅ Identity Element: There must be a "do nothing" move (which is just keeping your hand still). $(I)$
+- Inverse: Every action must have an undo.
+  - ✅ $F$ is its own inverse: $F+F=I 👉 H_0 ( F+ F) =H_0​ 👉 F = ￢F$ 
+  - ✅ $R$ is also its own inverse: $R+R 👉 H_0 ( R+ R) =H_0​ 👉 R = ￢R$ ​ 
+  - ✅ Associativity: If you do three moves in a row, the order grouping shouldn’t matter. This works here! 
 
 
 
 
 
-<ul>
-<li><strong>Two flips bring you back to the original position</strong>:
-<ul>
-<li><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo stretchy="false">(</mo><mi>F</mi><mo stretchy="false">(</mo><msub><mi>H</mi><mn>0</mn></msub><mo stretchy="false">)</mo><mo stretchy="false">)</mo><mo>=</mo><msub><mi>H</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">F(F(H_0)) = H_2</annotation></semantics></math></span>, then another <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi></mrow><annotation encoding="application/x-tex">F</annotation></semantics></math></span> brings you back to <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">H_0</annotation></semantics></math></span>.</li>
-</ul>
-</li>
-<li><strong>Two rotations bring you back to the original position</strong>:
-<ul>
-<li><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo stretchy="false">(</mo><mi>R</mi><mo stretchy="false">(</mo><msub><mi>H</mi><mn>0</mn></msub><mo stretchy="false">)</mo><mo stretchy="false">)</mo><mo>=</mo><msub><mi>H</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">R(R(H_0)) = H_1</annotation></semantics></math></span>, then another <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi></mrow><annotation encoding="application/x-tex">R</annotation></semantics></math></span> brings you back to <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">H_0</annotation></semantics></math></span>.</li>
-</ul>
-</li>
-</ul>
-<p>💡 <strong>Key Difference:</strong></p>
-<ul>
-<li>Flipping <strong>changes the palm</strong> orientation.</li>
-<li>Rotating <strong>keeps the palm the same but switches the finger direction</strong>.</li>
-</ul>
-<hr>
-<h3><strong>Step 3: Do These Actions Form a Group?</strong></h3>
-<p>A group needs <strong>four properties</strong>:</p>
-<ol>
-<li><strong>Closure</strong>: If you perform <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi></mrow><annotation encoding="application/x-tex">F</annotation></semantics></math></span> or <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi></mrow><annotation encoding="application/x-tex">R</annotation></semantics></math></span>, you stay within the four hand positions. ✅</li>
-<li><strong>Identity Element</strong>: There must be a "do nothing" move (which is just keeping your hand still). ✅</li>
-<li><strong>Inverse</strong>: Every action must have an undo.
-<ul>
-<li><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi></mrow><annotation encoding="application/x-tex">F</annotation></semantics></math></span> is its own inverse: <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo stretchy="false">(</mo><mi>F</mi><mo stretchy="false">)</mo><mo>=</mo><msub><mi>H</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">F(F) = H_0</annotation></semantics></math></span> ✅</li>
-<li><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi></mrow><annotation encoding="application/x-tex">R</annotation></semantics></math></span> is also its own inverse: <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo stretchy="false">(</mo><mi>R</mi><mo stretchy="false">)</mo><mo>=</mo><msub><mi>H</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">R(R) = H_0</annotation></semantics></math></span> ✅</li>
-</ul>
-</li>
-<li><strong>Associativity</strong>: If you do three moves in a row, the order grouping shouldn’t matter. This works here! ✅</li>
-</ol>
-<p>Yes! These <strong>handshake actions form a group</strong>, specifically a <strong>Cyclic Group of order 2 (C2)</strong>, since applying each twice brings you back to the start.</p>
-<hr>
-<h3><strong>Puzzle Challenge</strong></h3>
-<p>Now that we know flipping and rotating form a group, here’s a <strong>fun challenge</strong>:</p>
-<ol>
-<li>If you alternate between <strong>flipping and rotating</strong> (F → R → F → R), what happens?</li>
-<li>If you flip <strong>three</strong> times, what is the final hand position?</li>
-<li>Can you create a <strong>multiplication table</strong> for these operations?</li>
-</ol>
-<p>Let me know what you find, and we’ll explore deeper <strong>group properties</strong> from this! 🚀💡</p></body></html>
 
----
+----
 
 ## **🧩 Puzzle #2: The Rubik's Cube Move**
 Now, let's take a **real-world example**: The **Rubik's Cube**. Each move of the cube (like rotating a face) is an **operation** that can be undone. 
