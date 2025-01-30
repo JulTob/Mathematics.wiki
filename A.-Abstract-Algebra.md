@@ -219,7 +219,7 @@ Let's create a **4-Sudoku** (a mini Sudoku with a 4×4 grid) and explore how **p
 
 ---
 
-## **📌 Step 1: Defining 4-Sudoku**
+## **📌 Defining 4-Sudoku**
 A **4×4 Sudoku** follows similar rules as a standard Sudoku but is simplified:
 - We use **only the numbers {1, 2, 3, 4}**.
 - Each row and column **must contain all four numbers exactly once**.
@@ -235,130 +235,344 @@ Here’s an example of a solved **4×4 Sudoku matrix**:
 2 & 1 & \quad & 4 & 3 \\
 4 & 3 & \quad & 2 & 1
 \end{array}
-
-
 ```
-
 ---
 
-## **📌 Step 2: Permutations in Sudoku**
-Each **row** is a **permutation** of {1, 2, 3, 4}, meaning we can think of row swaps and number swaps as **elements of a group**.
+## **📌 What Transformations Preserve a Valid 4×4 Sudoku?**
+A **valid transformation** should maintain the **Sudoku rule** that each row, column, and 2×2 box contains **exactly** {1, 2, 3, 4}.  
 
-- The **set of all possible row swaps** forms a **subgroup** of the **Symmetric Group \( S_4 \)**.
-- The **set of all valid number swaps** within a row also forms a subgroup.
+The **valid moves (permutations) that keep a Sudoku solution valid** are:
+* 1️⃣ **Row swaps within a "band" (group of two rows)**  
+* 2️⃣ **Column swaps within a "stack" (group of two columns)**  
+* 3️⃣ **Band swap**
+* 4️⃣ **Stack Swap**
+* 5️⃣ **Permutation of numbers (relabeling 1↔2, 3↔4, etc.)**  
 
-### **Example: Swapping Two Numbers**
-Let's swap **1 and 3** in the first row:
+Let's apply **valid permutations** that still obey Sudoku rules!
 
-\[
-\begin{bmatrix}
-\mathbf{3} & 2 & \mathbf{1} & 4 \\
-3 & 4 & 1 & 2 \\
-2 & 1 & 4 & 3 \\
-4 & 3 & 2 & 1
-\end{bmatrix}
-\]
+We'll start with this valid **solved Sudoku**:
 
-This is a **permutation of the first row**. The swap can be written using **cycle notation** as:
-
-\[
-(1 \quad 3)
-\]
-
-which means "swap 1 and 3." This is called a **transposition**, a basic element of permutation groups.
-
----
-
-## **📌 Step 3: Checking Group Properties**
-Now, let’s check if these swaps behave like a **group**:
-
-1️⃣ **Closure**  
-   - If we swap two numbers, we always end up with another valid permutation. ✅
-
-2️⃣ **Identity Element**  
-   - If we **do nothing**, the Sudoku grid remains unchanged. This is the **identity permutation** \( e \). ✅
-
-3️⃣ **Inverses**  
-   - If we swap **1 ↔ 3**, then swapping **1 ↔ 3** again brings us back. So, every move has an inverse. ✅
-
-4️⃣ **Associativity**  
-   - If we swap **(1 ↔ 3) first, then (2 ↔ 4)**, it's the same as doing both swaps in a different order. ✅
-
-So, these swaps **form a subgroup of \( S_4 \)**, the group of all possible permutations of four elements!
-
----
-
-## **📌 Step 4: Cyclic Permutations**
-A more interesting type of swap is a **cyclic shift**. Instead of just swapping **two numbers**, let's **rotate three numbers**:
-
-If we take:
-\[
+```math
 \begin{bmatrix}
 1 & 2 & 3 & 4 \\
 3 & 4 & 1 & 2 \\
 2 & 1 & 4 & 3 \\
 4 & 3 & 2 & 1
 \end{bmatrix}
-\]
+```
 
-And **cycle (1 → 2 → 3 → 1) in the first row**, we get:
+✅ **Each row, column, and 2×2 block contains {1, 2, 3, 4} exactly once.**  
 
-\[
+Now, let's apply **valid row swaps** (which form a subgroup of $\( S_4 \)$ ).
+
+## **📌 Valid Row Permutations**
+We can swap **rows within a 2-row "band"** while preserving the Sudoku structure.
+
+### **Example: Swapping Row 1 and Row 2**
+Applying the **permutation $( (1 \leftrightarrow 2) )$ in rows**:
+
+```math
 \begin{bmatrix}
-\mathbf{2} & \mathbf{3} & \mathbf{1} & 4 \\
-3 & 4 & 1 & 2 \\
+\mathbf{3} & \mathbf{4} & \mathbf{1} & \mathbf{2} \\
+\mathbf{1} & \mathbf{2} & \mathbf{3} & \mathbf{4} \\
 2 & 1 & 4 & 3 \\
 4 & 3 & 2 & 1
 \end{bmatrix}
-\]
+```
 
-This move can be written as the **cycle notation**:
+This swap is valid because:
+- Every row **still contains {1, 2, 3, 4} exactly once**.
+- Every column **still contains {1, 2, 3, 4} exactly once**.
+- The **2×2 regions remain valid**.
 
-\[
-(1 \quad 2 \quad 3)
-\]
+### **Another Example: Swapping the Lower Two Rows**
+Applying ( $(3 \leftrightarrow 4)$ ):
 
-Applying this **three times** brings us back to the original state. This means the order of this cycle is **3**, meaning if we apply it three times, we return to the original row.
+```math
+\begin{bmatrix}
+1 & 2 & 3 & 4 \\
+3 & 4 & 1 & 2 \\
+\mathbf{4} & \mathbf{3} & \mathbf{2} & \mathbf{1} \\
+\mathbf{2} & \mathbf{1} & \mathbf{4} & \mathbf{3}
+\end{bmatrix}
+```
+
+Again, Sudoku rules **are preserved**! ✅  
+
+These row swaps form a subgroup of $( S_4 )$ , where each element represents a **valid row permutation**.
 
 ---
 
-## **🔍 Challenge for You!**
-1. Try swapping **two entire rows** instead of just numbers in a row. Do the group properties still hold?  
-2. Find a **sequence of swaps** that returns the grid to its original state.  
-3. Can you prove that the **Sudoku permutations form a subgroup of \( S_4 \)**?
+## **📌 Step 4: Valid Column Permutations**
+Similarly, **column swaps within a stack** maintain Sudoku rules.
+
+### **Example: Swapping Columns 1 and 2**
+Applying $( (1 \leftrightarrow 2) )$ :
+
+```math
+\begin{bmatrix}
+\mathbf{2} & \mathbf{1} & 3 & 4 \\
+\mathbf{4} & \mathbf{3} & 1 & 2 \\
+\mathbf{1} & \mathbf{2} & 4 & 3 \\
+\mathbf{3} & \mathbf{4} & 2 & 1
+\end{bmatrix}
+```
+
+✅ Still a valid Sudoku!
+
+These **column swaps** also form a subgroup of $( S_4 )$ .
 
 ---
 
-## **🚀 What's Next?**
-Would you like to:
-- Explore **Sudoku grid transformations as a matrix multiplication problem**?  
-- Move to **another fun puzzle**, like **card shuffling** or **the 15-puzzle**?  
-- Learn about **how these ideas connect to cryptography**?  
+## **📌 Step 5: Exploring the Group Structure**
+All **valid row and column swaps** form a **permutation group**:
 
-Let me know, and we’ll keep the fun going! 🎲🔥
+- The **set of all valid Sudoku transformations** forms a **subgroup** of $( S_4 )$.
+- These operations **obey group axioms**:  
+  - **Closure**: Any swap results in another valid Sudoku. ✅  
+  - **Identity**: Doing nothing (identity permutation) keeps the grid unchanged. ✅  
+  - **Inverse**: Every swap can be undone. ✅  
+  - **Associativity**: Order of operations follows function composition. ✅  
 
+Together, these moves form a **symmetry group** describing all possible equivalent Sudoku solutions.
 
+---
 
+## **📌 What is a Subgroup?**
+A **subgroup** is a smaller group inside a larger group that **inherits** the same properties (closure, identity, inverses, associativity).  
 
+Mathematically, a subset $(H)$ of a group $(G)$ is a subgroup **if and only if**:
+1. **Closure**: 
+   - If $(a, b \in H)$ , then $(a \cdot b \in H)$ (applying any two elements results in another element in the subgroup).  
+2. **Identity**:
+   - $(H)$ contains the identity element of $(G)$ (the "do-nothing" operation).  
+3. **Inverses**: 
+   - If $(a \in H)$ , then $( a^{-1} \in H)$ (each element has an inverse in $( H )$ ).  
+4. **Associativity**: 
+   - This follows automatically if $(H \subseteq G)$ , since it inherits this property from $(G)$ .  
 
+In **4-Sudoku**, the larger group $(G)$ is the **symmetric group** $(S_4)$ , which consists of all possible **permutations of valid elements** (reordering numbers 1–4). However, not all permutations keep the Sudoku valid, so we focus on special **subgroups**.
 
+---
 
+## **📌 What are the Subgroups in 4-Sudoku?**
+In **4×4 Sudoku**, we identified **valid transformations** (row swaps, column swaps, and number reassignments, swaps of stacks and swap of band swap) that **preserve the Sudoku rules**. These valid moves form **subgroups** of $(S_4)$ :
 
+### **1️⃣ The Row Swap Subgroup** $( H_{\text{rows}} )$
+- We can **swap entire rows** within a band (e.g., swapping row 1 with row 2, or row 3 with row 4).  
+- This forms a **subgroup** of $(S_4)$ because:
+  - If we swap rows twice, we return to the original order (inverse exists).  
+  - Swapping rows is associative.  
+  - The identity (doing nothing) is included.  
 
+Thus, **row swaps within a band** form a subgroup of the symmetric group $(S_4)$ .
 
+🔢 **Example of $( H_{\text{rows}})$ with two elements (permutations of rows 1 & 2):
+```math
+H_{\text{rows}} = \{ e, (1 \leftrightarrow 2) \}
+```
 
+where:
+- $( e )$ is the identity (no swap).
+- $( (1 \leftrightarrow 2) )$ swaps rows 1 and 2.
 
+Adding more swaps (e.g., swapping rows 3 and 4) **expands** this subgroup.
 
+---
+
+### **2️⃣ The Column Swap Subgroup** 
+
+```math
+H_{\text{cols}} 
+```
+
+- We can swap **entire columns** within a stack (e.g., swapping column 1 with column 2).  
+
+- These swaps also follow **group axioms**, forming another subgroup.
+
+🔢 **Example of** $( H_{\text{cols}} )$ with two elements (permutations of columns 1 & 2):
+
+```math
+H_{\text{cols}} = \{ e, (1 \leftrightarrow 2) \}
+```
+
+Just like row swaps, these column swaps create a valid **subgroup**.
+
+---
+
+### **3️⃣ The Number Relabeling Subgroup** $( H_{\text{numbers}} )$
+- Instead of swapping rows or columns, we can **swap number labels**.
+- Example: If we replace **all 1s with 2s and vice versa**, we get a different valid Sudoku.
+
+🔢 **Example subgroup of number swaps:**
+```math
+H_{\text{numbers}} = \{ e, (1 \leftrightarrow 2), (3 \leftrightarrow 4), (1 \leftrightarrow 3) \}
+```
+
+Each element is a **valid permutation** that transforms one solution into another while **preserving Sudoku constraints**.
+
+---
+
+## 📌 What are Bands and Stacks swaps?
 
 
 [<img 
 src="https://img.youtube.com/vi/vYKdh5oQ4Zw/0.jpg"
 alt="Maths" 
-width = 300
+width = 200
 align="right">](https://youtu.be/vYKdh5oQ4Zw)
 
+In a <strong>4×4 Sudoku</strong>, we divide the <strong>grid</strong> into <strong>two-row bands</strong> and <strong>two-column stacks</strong>:</p>
+
+### Band Swaps (Row Block Swaps)
+A band consists of two adjacent rows (those that share a square):
+
+```math
+\begin{bmatrix}
+\begin{bmatrix}
+1 &amp; 2 &amp; 3 &amp; 4 \\
+3 &amp; 4 &amp; 1 &amp; 2
+\end{bmatrix} \\
+\begin{bmatrix}
+2 &amp; 1 &amp; 4 &amp; 3 \\
+4 &amp; 3 &amp; 2 &amp; 1
+\end{bmatrix}
+\end{bmatrix}
+
+```
+
+Here, the <strong>top band</strong> is:
+
+```math
+\begin{bmatrix}
+1 &amp; 2 &amp; 3 &amp; 4 \\
+3 &amp; 4 &amp; 1 &amp; 2
+\end{bmatrix}
+```
+
+and the <strong>bottom band</strong> is:
+
+```math
+\begin{bmatrix}
+2 &amp; 1 &amp; 4 &amp; 3 \\
+4 &amp; 3 &amp; 2 &amp; 1
+\end{bmatrix}
+```
+
+We can <strong>swap these entire bands</strong>, forming a <strong>valid Sudoku transformation</strong>:
+
+```math
+\begin{bmatrix}
+\begin{bmatrix}
+2 &amp; 1 &amp; 4 &amp; 3 \\
+4 &amp; 3 &amp; 2 &amp; 1
+\end{bmatrix} \\
+\begin{bmatrix}
+1 &amp; 2 &amp; 3 &amp; 4 \\
+3 &amp; 4 &amp; 1 &amp; 2
+\end{bmatrix}
+\end{bmatrix}
+```
+
+# Stack Swaps (Column Block Swaps)
+
+Similarly, a <strong>stack</strong> consists of two adjacent <strong>columns</strong> sharing a square.
 
 
-[<img src="https://img.youtube.com/vi/ORcMsKGzW3s/0.jpg"
-width = 300 align="right">](https://youtu.be/ORcMsKGzW3s)
+✅  These swaps preserve the Sudoku rules , so they also belong to the Sudoku transformation group.
+
+
+## 📌 The Full Sudoku Transformation Group 
+ Now, we can classify <strong>all valid transformations</strong> as forming subgroups of $S_4$:
+
+Transformation | Subgroup
+-- | --
+Row Swaps within bands | $H_{\text{rows}}$
+Column Swaps within stacks | $H_{\text{cols}}$
+Band Swaps (row blocks) | $H_{\text{bands}}$
+Stack Swaps (column blocks) | $H_{\text{stacks}}$
+Number Relabeling (permuting digits) | $H_{\text{numbers}}$
+
+
+ These subgroups <strong>combine</strong> to form the full <strong>Sudoku Permutation Group</strong>, a subgroup of $S_4$ , describing all valid ways to transform a solved Sudoku into another valid solution. 
+
+
+
+<h2><strong>📌 How These Groups Interact</strong></h2>
+<p>Each of these <strong>subgroups</strong> interacts in a special way:</p>
+<ol>
+<li><strong>Row swaps and band swaps commute</strong> (order doesn’t matter).</li>
+<li><strong>Column swaps and stack swaps commute</strong>.</li>
+<li><strong>Number relabeling commutes with all other transformations</strong>.</li>
+<li><strong>Applying a band swap + a row swap within that band gives a larger subgroup</strong>.</li>
+</ol>
+<p>Thus, we can construct a <strong>hierarchical structure</strong>:</p>
+
+```math
+H_{\text{numbers}}​ × ( H_{\text{bands}} ​× H_{\text{rows}}​) × (H_{\text{stacks}}​×H_{\text{cols}}​)
+```
+
+<p>This means that every valid Sudoku transformation is built from <strong>smaller subgroups</strong> acting independently.</p>
+<hr>
+<h2><strong>🎯 Challenge for You!</strong></h2>
+<p>Now that we’ve defined <strong>valid Sudoku subgroups</strong>, try these:</p>
+<ol>
+<li><strong>Find a sequence of swaps</strong> (row, column, band, stack) that <strong>returns</strong> the Sudoku to its original state.</li>
+<li><strong>Are all row swaps and band swaps commutative</strong> (do they always give the same result in any order)?</li>
+<li><strong>What’s the smallest number of swaps needed</strong> to go from one Sudoku solution to another?</li>
+</ol>
+<hr>
+<h2><strong>🚀 What’s Next?</strong></h2>
+<p>Would you like to:</p>
+<ul>
+<li><strong>Represent these Sudoku swaps using matrix operations</strong>?</li>
+<li><strong>See how Sudoku transformations relate to cryptography</strong>?</li>
+<li><strong>Move to another fun puzzle</strong>, like <strong>the 15-puzzle</strong> or <strong>card shuffling</strong>?</li>
+</ul>
+<p>Let me know what excites you most! 🎲🔥</p></body></html>
+---
+
+## **📌 Combining These Subgroups**
+The **full set of valid Sudoku transformations** is **the group generated by**:
+1. $( H_{\text{rows}} )$ (row swaps within bands),
+2. $( H_{\text{cols}} )$ (column swaps within stacks),
+3. $( H_{\text{numbers}} )$ (number relabeling).
+
+These form a **larger subgroup of** $( S_4 )$ , describing all the ways you can transform a Sudoku solution **while keeping it valid**.
+
+---
+
+## **📌 Final Summary**
+- The **full group** of all **possible Sudoku transformations** forms a subgroup of $(S_4)$ , the symmetric group of four elements.
+- Inside this, we identified **smaller subgroups**:
+  1. $( H_{\text{rows}} )$ (row swaps),
+  2. $( H_{\text{cols}} )$ (column swaps),
+  3. $( H_{\text{numbers}} )$ (number swaps).
+- These subgroups **combine** to describe the full **set of Sudoku-preserving moves**.
+
+---
+
+## **🎯 Challenge for You!**
+1. Try **swapping different rows** in a valid Sudoku. Can you form a **multiplication table** for this subgroup?  
+2. If you apply **two swaps in a row**, is the result the same as doing one?  
+3. What happens if you combine a **row swap and a number swap**? Do you still get a valid Sudoku?  
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
