@@ -231,8 +231,7 @@ Mathematics, from the fundamentals up, is a living tree! Roots growing deeper in
 > [!TIP]
 > Additional Reading & Links
 > *  Ian Stewart & David Tall, The Foundations of Mathematics
-> *  Felix Klein excerpts on math growth and structure
-> *  [YouTube playlist on Fundamental Paradoxes](https://youtube.com/playlist?list=...)
+> *  The book of Mathematics, akai publisher 
 > *  [Russell’s Paradox Explanation](https://en.wikipedia.org/wiki/Russell%27s_paradox)
 
 
