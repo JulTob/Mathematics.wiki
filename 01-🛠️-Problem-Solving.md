@@ -3,6 +3,8 @@ width= 200 align="right">
 
 📕 Math is $\color{gray}\text{The art of turning the universe into a solvable puzzle.}$ Many of our math problems, such as life, tend to break down into two big steps:
 
+* ✒️ We model the messy real world into a simplified framework.
+* 📐 We compute solutions within that framework.
 
 # 1️⃣ Modelling
 
@@ -11,8 +13,46 @@ width= 200 align="right">
 - 📝 Express the situation with formulas 
 
 - 🫀=♥️ Represent with the use of analogous Systems.
-  - 🩻 The new system is valid if it mirrors one key aspect of the original. But only at that aspect.
+  - 🩻 The new system is valid if it mirrors some key aspects of the original. But only at those aspect.
+<details><summary>📒</summary>
+🧩 Modeling
 
+A zookeeper wants to separate animals into enclosures so that no predators are with potential prey.   
+How do we “encode” which species can’t coexist?
+
+<details>
+<summary>SOLUTION:</summary> 
+
+This becomes a graph coloring problem (predator-prey pairs = edges).
+By modeling it as a graph, we simplify real-life complexities into edges/nodes, then search for colorings to separate them.
+```mermaid
+---
+config:
+  look: handDrawn
+  theme: dark
+  
+---
+flowchart TD
+    L@{ shape: circle, label: "🐆" }
+    Z@{ shape: dbl-circ, label: "🦓" }
+    C@{ shape: dbl-circ, label: "🐊" }
+    P@{ shape: dbl-circ, label: "🐘" }
+    T@{ shape: dbl-circ, label: "🐢" }
+    G@{ shape: dbl-circ, label: "🐅" }
+    L ==x Z 
+    L ==x T
+    C ==x Z
+    C ==x T
+    C ==x L
+    G ==x P
+    G ==x Z
+
+
+    linkStyle 0,1,2,3,4,5,6 stroke: tomato
+```
+
+</details>
+</details>
 
 #  2️⃣ Computation 
 
