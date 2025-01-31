@@ -33,7 +33,7 @@ config:
   
 ---
 flowchart TD
-    L@{ shape: circle, label: "🐆" }
+    L@{ shape: dbl-circ, label: "🐆" }
     Z@{ shape: dbl-circ, label: "🦓" }
     C@{ shape: dbl-circ, label: "🐊" }
     P@{ shape: dbl-circ, label: "🐘" }
@@ -54,13 +54,80 @@ flowchart TD
 </details>
 </details>
 
+
+
+
 #  2️⃣ Computation 
 
-🗝️ Once we have a system of equations we try finding the solving algorithm(s).
+🗝️ Once we have a system of relations (or equations, or a graph, or a set of conditions), we try finding the solving algorithm(s).
 
 🔑 Algorithms are the sequence of instructions to execute to find the solution.
 
-🔗 Algorithms are better when they have speed ⚡ and precision 🔍. 
+🔗 Algorithms are considered better when they have speed (less steps) ⚡ and precision (a more accurate answer) 🔍. 
+
+<details><summary>📒</summary>
+Working at a logistics company that delivers and picks up You’re given a list of cities and times of flight. You need the shortest plane route visiting them all. This is famously the Traveling Salesman Problem.
+
+QUESTION: What is the least time you need to visit all of them and be back to your starting point? 
+
+Modeling: Represent each city as a node, roads as edges with distances.
+
+Computation: Searching for a minimal route can be done with approximate or exact algorithms.
+
+We represent the times in the following diagram:
+
+```mermaid
+---
+config:
+  look: handDrawn
+  theme: dark
+  
+---
+flowchart TD
+    M@{ shape: notch-rect, label: "Madrid" }
+    P@{ shape: lean-r, label: "Paris" }
+    B@{ shape: lean-l, label: "Berlin" }
+    L@{ shape: rounded, label: "London" }
+    R@{ shape: lin-rect, label: "Roma" }
+    A@{ shape: delay, label: "Athens" }
+    M <==>|2h| P 
+    M <==>|2h:30m| L 
+    M <==>|2h:30m| R 
+    P <==>|1h:30m| B 
+    P <==>|1h:15m| L 
+    P <==>|2h| R 
+    B <==>|1h:30m| L 
+    B <==>|2h| R 
+    B <==>|2h:30m| A
+    L <==>|2h:30m| R
+    R <==>|2h| A
+
+```
+<details>
+
+<summary>SOLUTION: </summary>
+We can find the time from one city, say Madrid, to all the next as follows
+|Route | Time |
+|-------|------|
+| M-P   | 2    |
+| M-L   | 2.5  |
+| M-R   | 2.5  |
+| M-P-L | 2+1.2 =3.2 (X)  |
+| M-P-R | 2+2 = 4 (X) |
+| M-P-B | P: 3.5 |
+| M-L-B | L: 4 (X) |
+| M-R-B | L: 2.5 + 2 = 4.5 (X) |
+| M-P-B-A | 3.5 + 2.5 = 6 (X) |
+| M-R-A | 2.5 + 2 = 4.5 |
+
+With this and equivalent tables for the other cities (left as an excercise we can fill a Matrix / Table with the lesser of the paths from a city to another. We are not limited to choosing one city only once, so we could choose loops around them all that allows for a minimal loop that goes through all of them.
+
+EXTRA QUESTION: What would be the loop's timing if you start from another city? 
+
+
+</details>
+
+</details>
 
 🧷  Just as "finding your keys in the morning" can be subdivided into rooms, draws, and pockets, algorithms can be divided into smaller algorithms. And just as finding your keys, finding the answer to the problem can be just as tedious and frustrating 🧠🔑
 
