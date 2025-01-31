@@ -66,9 +66,11 @@ flowchart TD
 🔗 Algorithms are considered better when they have speed (less steps) ⚡ and precision (a more accurate answer) 🔍. 
 
 <details><summary>📒</summary>
-Working at a logistics company that delivers and picks up You’re given a list of cities and times of flight. You need the shortest plane route visiting them all. This is famously the Traveling Salesman Problem.
+As you are working at a logistics company that delivers packages, you’re given a list of cities and travel-times between available airports. You should use it to design the new delivery route of your only plane. You need the fastest plane route visiting all the cities, and finishing where you started. 
 
-QUESTION: What is the least time you need to visit all of them and be back to your starting point? 
+This is famously the Traveling Salesman Problem.
+
+QUESTION: What is the least time you need to visit all of them and be back to your starting point? (this is called a Hamiltonian Cycle) 
 
 Modeling: Represent each city as a node, roads as edges with distances.
 
@@ -106,7 +108,9 @@ flowchart TD
 <details>
 
 <summary>SOLUTION: </summary>
-We can find the time from one city, say Madrid, to all the next as follows
+
+We can find the time from one city, say Madrid, to all the destinations as follows:
+
 |Route | Time |
 |-------|------|
 | M-P   | 2    |
@@ -120,7 +124,17 @@ We can find the time from one city, say Madrid, to all the next as follows
 | M-P-B-A | 3.5 + 2.5 = 6 (X) |
 | M-R-A | 2.5 + 2 = 4.5 |
 
-With this and equivalent tables for the other cities (left as an excercise we can fill a Matrix / Table with the lesser of the paths from a city to another. We are not limited to choosing one city only once, so we could choose loops around them all that allows for a minimal loop that goes through all of them.
+Here each chain of letters signals a route, and we can try getting to a city through different routes:
+- We could go to London directly or through Paris. 
+  - Madrid-Paris takes 2h.
+  - Madrid-London takes 2h30m. 
+  - Is it possible it would be faster by going through Paris?
+    - Madrid-Paris-London takes 3h15m! ❌
+    - So the Direct flight is better! We mark that one as the route Madrid-x-London
+  - There are other paths that would end up in Paris, but as they are already over (or equal to) the 2h:30m time we already have, we may ignore these.
+
+
+With this and equivalent tables for the other cities (left as an exercise) we can fill a Matrix / Table with the lesser of the paths from a city to another. We are not limited to choosing one city only once, so we could choose loops around them all that allows for a minimal loop that goes through all of them.
 
 EXTRA QUESTION: What would be the loop's timing if you start from another city? 
 
