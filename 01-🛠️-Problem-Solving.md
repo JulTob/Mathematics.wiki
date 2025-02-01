@@ -139,7 +139,8 @@ With this and equivalent tables for the other cities (left as an exercise) we ca
 EXTRA QUESTION: What would be the loop's timing if you start from another city? 
 
 <details>
-<summary> Algorithm (Ada) <\summary>
+
+<summary> Algorithm (Ada) </summary>
 
 ```ada
 with Ada.Text_IO; use Ada.Text_IO;
