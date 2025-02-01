@@ -148,18 +148,16 @@ with Ada.Integer_Text_IO; use Ada.Integer_Text_IO;
 
 procedure Traveling_Salesman is
 
-   -- Enumeration for Cities
+   -- 1. Define the Set of Cities
    type City is (Madrid, Paris, Berlin, London, Rome, Athens);
    subtype City_Index is City;
 
-   -- Large value representing "infinity" (no direct route)
+   -- 2. Define "Infinity" for Unreachable Paths
    Infinity : constant Integer := 10_000;
 
-   -- Travel time matrix in minutes (City x City)
-   type Travel_Time_Matrix is array (City_Index, City_Index) of Integer;
-
-   -- Original Travel Times (Direct Flights Only)
-   Travel_Times : constant Travel_Time_Matrix := 
+   -- 3. Define the Distance Matrix (Graph Representation)
+   type Distance_Matrix_Type is array (City_Index, City_Index) of Integer;
+   Distance_Matrix : Distance_Matrix_Type :=
      ((  Infinity, 120, Infinity, 150, 150, Infinity),  -- Madrid
       (120,   Infinity,  90,  75, 120, Infinity),      -- Paris
       (Infinity,  90,  Infinity,  90, 120, 150),      -- Berlin
@@ -167,35 +165,27 @@ procedure Traveling_Salesman is
       (150, 120, 120, 150,   Infinity, 120),           -- Rome
       (Infinity, Infinity, 150, Infinity, 120,  Infinity)); -- Athens
 
-   -- Trip_Times matrix to store dynamically computed shortest paths
-   Trip_Times : Travel_Time_Matrix;
-
-   -- Path tracking structure
+   -- 4. Define a Structure to Track a Path and Its Cost
    type Path_Array is array (1 .. City'Pos(Athens) + 1) of City;
-
-   -- Node structure for recursion
-   type Node is record
-      City_Name : City;
+   type Tour is record
+      Current_City : City;
       Cost_So_Far : Integer;
       Path : Path_Array;
       Depth : Integer;  -- Number of cities visited
    end record;
 
-   -- Memoization for computed paths
-   Memo : array (City, City) of Integer;
-
-   -- Best cycle tracking
+   -- 5. Store the Best Tour Found
    Best_Cost : Integer := Infinity;
    Best_Path : Path_Array;
 
-   -- Procedure to Print a Matrix
-   procedure Print_Matrix(Matrix : Travel_Time_Matrix; Title : String) is
+   -- 6. Procedure to Print a Matrix (for visualization)
+   procedure Print_Matrix(Matrix : Distance_Matrix_Type; Title : String) is
    begin
       Put_Line(Title);
       for C in City loop
          for D in City loop
             if Matrix(C, D) = Infinity then
-               Put(" INF "); -- Print 'INF' for no direct route
+               Put(" INF "); -- No direct path
             else
                Put(Integer'Image(Matrix(C, D)) & " ");
             end if;
@@ -205,100 +195,101 @@ procedure Traveling_Salesman is
       New_Line;
    end Print_Matrix;
 
-    type check is array(City) of Boolean;
-   -- Recursive function to compute shortest TSP using Nodes (Branch & Bound)
-   procedure Solve_TSP(Current_Node : in Node; Visited : in out check) is
+   -- 7. Function to Find the Shortest Hamiltonian Cycle (Recursive Search)
+   type Visited_Set is array (City) of Boolean;
+
+   procedure Find_Shortest_Cycle(Current_Tour : in Tour; Visited : in out Visited_Set) is
    begin
       -- If all cities have been visited, return to Madrid
-      if Current_Node.Depth = City'Pos(Athens) then
+      if Current_Tour.Depth = City'Pos(Athens) then
          declare
-            Final_Cost : Integer := Current_Node.Cost_So_Far + Trip_Times(Current_Node.City_Name, Madrid);
+            Final_Cost : Integer := Current_Tour.Cost_So_Far + Distance_Matrix(Current_Tour.Current_City, Madrid);
          begin
             if Final_Cost < Best_Cost then
                Best_Cost := Final_Cost;
-               Best_Path := Current_Node.Path;
-               Best_Path(Current_Node.Depth + 1) := Madrid; -- Completing the cycle
+               Best_Path := Current_Tour.Path;
+               Best_Path(Current_Tour.Depth + 1) := Madrid; -- Completing the cycle
             end if;
          end;
          return;
       end if;
 
       -- If the current cost exceeds the best known solution, prune this path
-      if Current_Node.Cost_So_Far >= Best_Cost then
+      if Current_Tour.Cost_So_Far >= Best_Cost then
          return;
       end if;
 
       -- Try visiting each unvisited city
       for Next in City loop
-         if not Visited(Next) and then Trip_Times(Current_Node.City_Name, Next) < Infinity then
+         if not Visited(Next) and then Distance_Matrix(Current_Tour.Current_City, Next) < Infinity then
             declare
-               New_Node : Node;
+               Next_Tour : Tour;
             begin
-               -- Initialize the new node
-               New_Node.City_Name := Next;
-               New_Node.Cost_So_Far := Current_Node.Cost_So_Far + Trip_Times(Current_Node.City_Name, Next);
-               New_Node.Path := Current_Node.Path;
-               New_Node.Path(Current_Node.Depth + 1) := Next;
-               New_Node.Depth := Current_Node.Depth + 1;
+               -- Move to the next city
+               Next_Tour.Current_City := Next;
+               Next_Tour.Cost_So_Far := Current_Tour.Cost_So_Far + Distance_Matrix(Current_Tour.Current_City, Next);
+               Next_Tour.Path := Current_Tour.Path;
+               Next_Tour.Path(Current_Tour.Depth + 1) := Next;
+               Next_Tour.Depth := Current_Tour.Depth + 1;
 
                -- Mark as visited
                Visited(Next) := True;
-               Solve_TSP(New_Node, Visited);
-               Visited(Next) := False; -- Unmark for the next branch
+               Find_Shortest_Cycle(Next_Tour, Visited);
+               Visited(Next) := False; -- Unmark for other possibilities
             end;
          end if;
       end loop;
-   end Solve_TSP;
+   end Find_Shortest_Cycle;
 
-   -- Main Execution
+   -- 8. Main Execution: Solve the TSP Problem
 begin
-   -- Initialize Trip_Times to direct travel times
-   Trip_Times := Travel_Times;
-   Print_Matrix(Trip_Times, "Initial Travel Time Matrix (Direct Flights Only):");
+   -- Step 1: Print Initial Distance Matrix
+   Print_Matrix(Distance_Matrix, "Initial Distance Matrix (Direct Flights Only):");
 
-   -- Floyd-Warshall Algorithm: Compute all-pairs shortest paths
+   -- Step 2: Apply Floyd-Warshall Algorithm to Compute Shortest Paths Between Cities
    for Via in City loop
       for From in City loop
          for To in City loop
-            if (Trip_Times(From, Via) /= Infinity and Trip_Times(Via, To) /= Infinity) then
-               if Trip_Times(From, Via) + Trip_Times(Via, To) < Trip_Times(From, To) then
-                  Trip_Times(From, To) := Trip_Times(From, Via) + Trip_Times(Via, To);
+            if (Distance_Matrix(From, Via) /= Infinity and Distance_Matrix(Via, To) /= Infinity) then
+               if Distance_Matrix(From, Via) + Distance_Matrix(Via, To) < Distance_Matrix(From, To) then
+                  Distance_Matrix(From, To) := Distance_Matrix(From, Via) + Distance_Matrix(Via, To);
                end if;
             end if;
          end loop;
       end loop;
    end loop;
 
-   -- Print Final Matrix
-   Print_Matrix(Trip_Times, "Final Travel Time Matrix (All-Pairs Shortest Paths):");
+   -- Step 3: Print Final Distance Matrix After Shortest Path Computation
+   Print_Matrix(Distance_Matrix, "Final Distance Matrix (All-Pairs Shortest Paths):");
 
-   -- Compute the shortest cycle from Madrid using Node-based recursion
+   -- Step 4: Solve TSP from Madrid Using Recursive Pruning
    declare
-      Start_Node : Node;
-      Visited : check := (others => False);
+      Start_Tour : Tour;
+      Visited : Visited_Set := (others => False);
    begin
-      Start_Node.City_Name := Madrid;
-      Start_Node.Cost_So_Far := 0;
-      Start_Node.Path := (others => Madrid);  -- Initialize path
-      Start_Node.Path(1) := Madrid;
-      Start_Node.Depth := 1;
+      Start_Tour.Current_City := Madrid;
+      Start_Tour.Cost_So_Far := 0;
+      Start_Tour.Path := (others => Madrid);  -- Initialize path
+      Start_Tour.Path(1) := Madrid;
+      Start_Tour.Depth := 1;
       Visited(Madrid) := True;
 
-      Solve_TSP(Start_Node, Visited);
+      Find_Shortest_Cycle(Start_Tour, Visited);
    end;
 
-   -- Output the result in hours and minutes
+   -- Step 5: Output the Result in Hours and Minutes
    Put_Line("Minimum travel time for the optimal round-trip: " &
             Integer'Image(Best_Cost / 60) & " hours " &
             Integer'Image(Best_Cost mod 60) & " minutes");
 
-   -- Print the optimal path taken
+   -- Step 6: Print the Optimal Path Taken
    Put_Line("Optimal route: ");
    for I in 1 .. City'Pos(Athens) + 1 loop
       Put(City'Image(Best_Path(I)) & " → ");
    end loop;
    Put_Line("");
 end Traveling_Salesman;
+
 ```
 
 </details>
