@@ -105,6 +105,51 @@ x≡a(modn),y≡b(modn)⇒x+y≡a+b(modn).
 
 This is fundamental in number theory, cryptography, and abstract algebra because it ensures that modular arithmetic is consistent with normal arithmetic rules.
 
+# 📌 What is a Modular Inverse?
+
+The modular inverse of a number $x_{(mod n)}$ is a number $y$ such that:
+```math
+x⋅y≡1_{(modn)}
+```
+
+This means $y$ "undoes" the multiplication of $x$ , leaving 1! Just like how $\frac{1}{x}$​ is the inverse of $x$ ($ẍ$) in regular arithmetic.
+
+###  🔹 Example in mod 7:
+- $3×5≡1(mod7)$
+So, the modular inverse of $3_{(mod 7)} is $5$, because:
+
+
+# 📌  When Does a Modular Inverse Exist?
+
+A modular inverse only exists if $x$ and $n$ are coprime (i.e., $gcd⁡(x,n)=1$ ).
+
+### 🔹 Key Theorem:
+```math
+\text{
+A number x has an inverse-(mod n) if and only if gcd⁡(x,n)=1.
+}
+```
+- ✅ If $gcd⁡(x,n)=1$, the inverse exists.
+- ❌ If $gcd⁡(x,n)≠1$, the inverse does not exist.
+
+# 📌 Finding Modular Inverses in Mod 12
+
+x |	gcd⁡(x,12) |	Inverse Exists? 
+--|--------------|-----------------------
+1 |	1 |   	✅ Yes
+2 |	2 |	❌ No
+3  |	3 |	❌ No
+4 |	4 |	❌ No
+5 |	1 |	✅ Yes
+6 |	6 |	❌ No
+7 |	1 |	✅ Yes
+8 |	4 |	❌ No
+9 |	3 |	❌ No
+10 |	2 |	❌ No
+11 |	1 |	✅ Yes
+
+Even if $ℤ_{12}$ has _some_ inverses, it is not a field, as not all of them have one.
+
 
 # Teorema Chino del Resto
 
