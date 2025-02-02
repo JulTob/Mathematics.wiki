@@ -112,11 +112,11 @@ The modular inverse of a number $x_{(mod n)}$ is a number $y$ such that:
 x⋅y≡1_{(modn)}
 ```
 
-This means $y$ "undoes" the multiplication of $x$ , leaving 1! Just like how $\frac{1}{x}$​ is the inverse of $x$ ($ẍ$) in regular arithmetic.
+This means $y$ "undoes" the multiplication of $x$ , leaving 1! Just like how $\frac{1}{x}$​ is the inverse of $x$ ($x¨$) in regular arithmetic.
 
 ###  🔹 Example in mod 7:
 - $3×5≡1(mod7)$
-So, the modular inverse of $3_{(mod 7)} is $5$, because:
+So, the modular inverse of $3_{(mod 7)}$ is $5$, because:
 
 
 # 📌  When Does a Modular Inverse Exist?
