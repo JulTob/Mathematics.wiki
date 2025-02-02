@@ -1,8 +1,10 @@
 <img src="https://media3.giphy.com/media/8qUjDf9PZlHZ6/giphy.gif?cid=790b7611d77f9f971c532c80e768ad5fd58ed37f3928ae8e&rid=giphy.gif&ct=g" 
 width= 200 align="right">
 
-> $\color{white}\text{“The utmost abstractions are the true weapons}$ 
-> $\color{white}\text{ with which to control our thought}$ 
+> $\color{white}\text{“The utmost abstractions }$ 
+> $\color{white}\text{“are the true weapons}$ 
+> $\color{white}\text{ with which to control}$ 
+> $\color{white}\text{ our thought}$ 
 > $\color{white}\text{ of concrete fact.”}$  
 > - $\color{white}Whitehead$
 
