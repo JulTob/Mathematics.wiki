@@ -12,7 +12,7 @@ width= 200 align="right">
 
 
 
-📕 Math is $\color{gray}\text{The art of turning the universe into a solvable puzzle.}$ Many of our math problems, such as life, tend to break down into two big steps:
+📕 Math is $\color{gray}\text{The art of turning the universe into a solvable puzzle.}$ Many of our math problems, such as life, tend to break down into steps:
 
 * ✒️ We model the messy real world into a simplified framework.
 * 📐 We compute solutions within that framework.
