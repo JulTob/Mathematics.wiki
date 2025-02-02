@@ -1,6 +1,17 @@
 <img src="https://media3.giphy.com/media/8qUjDf9PZlHZ6/giphy.gif?cid=790b7611d77f9f971c532c80e768ad5fd58ed37f3928ae8e&rid=giphy.gif&ct=g" 
 width= 200 align="right">
 
+> $\color{white}\text{“The utmost abstractions are the true weapons}$ 
+> $\color{white}\text{ with which to control our thought}$ 
+> $\color{white}\text{ of concrete fact.”}$  
+> - $\color{white}Whitehead$
+
+> $\color{Silver}\text{ There is nothing so practical}$ 
+> $\color{Silver}\text{ as a good theory.}$    
+> - $\color{Silver}\text{ Israel Kleiner}$
+
+
+
 📕 Math is $\color{gray}\text{The art of turning the universe into a solvable puzzle.}$ Many of our math problems, such as life, tend to break down into two big steps:
 
 * ✒️ We model the messy real world into a simplified framework.
