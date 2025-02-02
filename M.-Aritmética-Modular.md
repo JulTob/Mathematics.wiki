@@ -24,6 +24,88 @@ r ∈ [0,m) ⊂ ℕ
 ```
 también se le llama el menor residuo (no negativo).
 
+# 📌 Theorem: Modular addition
+
+If:
+```math
+x≡a(mod12)
+```
+```math
+y≡b(mod12)
+```
+
+Then:
+```math
+x+y≡(a+b)(mod12)
+```
+
+### 📌 Proof
+
+Since $x≡a(mod12)$, by the definition of modular congruence, we know:
+* $x=a+12k$ for some integer $k$.
+
+Similarly, since $y≡b(mod12)$, we also have:
+* $y=b+12m$ for some integer $m$.
+
+Now, add both equations:
+```math
+x+y=(a+12k)+(b+12m)
+```
+```math
+x+y=(a+b)+12(k+m)
+```
+
+Since $12(k+m)$ is a multiple of $12$, we conclude:
+```math
+x+y≡a+b(mod12)
+```
+✅ Proof Complete! 🎉
+
+# 📌 Theorem (Modular Multiplication)
+
+If:
+```math
+x≡a(mod12),y≡b(mod12)
+```
+Then:
+```math
+x⋅y≡a⋅b(mod12)
+```
+### 📌 Proof
+Since $x≡a(mod12)$, by the definition of modular congruence, we write:
+- $x=a+12k$ for some integer $k$.
+
+Similarly, since $y≡b(mod12)$, we also have:
+- $y=b+12m$ for some integer $m$.
+
+Now, multiply both sides:
+- $x⋅y=(a+12k)⋅(b+12m)$
+
+Expanding using the distributive property:
+- $x⋅y=a⋅b+12k⋅b+12m⋅a+12k⋅12m$
+
+Rewriting:
+- $x⋅y=a⋅b+12(kb+ma+12km)$
+
+Since $12(kb+ma+12km)$ is a multiple of 12, it follows that:
+- $x⋅y≡a⋅b(mod12)$
+
+✅ Proof Complete! 🎉
+
+
+# 📌 Why This Works
+
+This is a general property of modular arithmetic, which holds for any modulus $n$:
+```math
+x≡a(modn),y≡b(modn)⇒x⋅y≡a⋅b(modn)
+```
+```math
+x≡a(modn),y≡b(modn)⇒x+y≡a+b(modn).
+```
+
+This is fundamental in number theory, cryptography, and abstract algebra because it ensures that modular arithmetic is consistent with normal arithmetic rules.
+
+
 # Teorema Chino del Resto
 
 
