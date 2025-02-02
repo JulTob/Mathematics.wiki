@@ -2,7 +2,7 @@
 width= 200 align="right">
 
 > $\color{white}\text{“The utmost abstractions }$ 
-> $\color{white}\text{“are the true weapons}$ 
+> $\color{white}\text{ are the true weapons}$ 
 > $\color{white}\text{ with which to control}$ 
 > $\color{white}\text{ our thought}$ 
 > $\color{white}\text{ of concrete fact.”}$  
