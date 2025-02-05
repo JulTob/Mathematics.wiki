@@ -8,72 +8,80 @@
 >  [!NOTE]
 >  $\color{cyan}\text{μὴ εἶναι βασιλικὴν ἀτραπὸν ἐπί γεωμετρίαν}$     
 >  _"There’s no royal road to mathematics."_  
->  - 𓁞 _Euclides, to the pharao Ptolemy I of Egypt_ 𓁛
+>  - 𓁞 Euclides, _in answer to the pharao Pharaoh I_ 𓁛
 
+# 🌟 What is 𝑀𝑎𝑡ℎ𝑒𝑚𝑎𝑡𝑖𝑐𝑠?
 
+🦋 $\color{gold}𝑀𝑎𝑡ℎ𝑒𝑚𝑎𝑡𝑖𝑐𝑠$ is the art of abstraction, the pursuit of eternal truths, and the foundation upon which all knowledge is built. 
 
-🦋 _Mathematics is the study of emergent properties, such as_ $\color{#52BFDD}patterns$ and $\color{#43BFDD} relationships $.
+To its core, $\color{gold}𝑀𝑎𝑡ℎ𝑒𝑚𝑎𝑡𝑖𝑐𝑠$ is the study of $\color{tomato}𝚎𝚖𝚎𝚛𝚐𝚎𝚗𝚝$ properties:
+* ⛩️ The interplay of $\color{#52BFDD}patterns$ and $\color{#43BFDD}relationships$.
+* ⛩️ The symphony of $\color{#888}structure$ and $\color{#5E8}logic$.
+* ⛩️ The quest for $\color{#C98}certainty$ within the boundless infinite.
 
 📌 Mathematics aims to answers definite questions under chosen axioms.
+- 🏛️ What is infinity?
+- 🏛️ What is truth?
+- 🏛️ Can we prove that which seems self-evident? 
 
-🔭 We don’t decide if it’s true, we decide to ask the question.
+## 🌟 Mathematics is $\color{#0db}Discovery$ and $\color{#0cc}Invention$
+🔭 We don’t decide if it’s true, we only decide to ask the question.
 
-🔬 Math is about really finding consistency and meaning through proof.
+🔬 Math uses abstract tools to find consistency and meaning through proof.
 
-🔩 Axioms are built, and the rest is discovered.
+🔩 Axioms are built, and the rest is discovered. We are both architects and archaeologists, building new structures, yet also unearthing treasures within.
 
-#  0. [Fundamentals of Math](https://github.com/JulTob/Mathematics/wiki/0-%F0%9F%8F%97--F%E1%B4%9C%C9%B4%E1%B4%85%E1%B4%80%E1%B4%8D%E1%B4%87%C9%B4%E1%B4%9B%E1%B4%80%CA%9F%EA%9C%B1-%E1%B4%8F%EA%9C%B0-M%E1%B4%80%E1%B4%9B%CA%9C)
+#  0. Fundamentals: The Essence of Mathematical Thinking
 
-
-⚙️ Here you will learn the basic tools of mathematics:
+⚙️ Mathematics begins not with numbers, but with thought. Here you will learn the art of mathematics:
 
 [<img src="https://img.youtube.com/vi/B1J6Ou4q8vE/0.jpg"
 width = 200 align="left">](https://youtu.be/B1J6Ou4q8vE)
 
-### 💡 Problem-Solving & Mathematical Thinking
-- 💡 Riddles, logic-based “tricks,” pattern spotting.
+### 💡 Problem Solving & Logical Thinking
+💡 Riddles, paradoxes, and the joy of structured thought.
 
-### 🪙 Numbers, Notation, and Bases
-- 🪙 Converting bases, clever arithmetic shortcuts, “guess my number” games.
+### 🪙 Numbers & Notation
+🪙 The abstract symbols that shape our understanding of reality.
 
-### 🧰 Sets
-* 🧰 The stars of mathematics.
-* 🧰 Venn diagram, brain-teasers, set-partition puzzles.
+### 🧰 Sets & Structures
+* 🧰 The fundamental building blocks of mathematics.
 
-### ⚖️  [Algebra](https://github.com/JulTob/Mathematics/wiki/0.3.-%F0%9F%8D%8F--P%CA%80%E1%B4%87-A%CA%9F%C9%A2%E1%B4%87%CA%99%CA%80%E1%B4%80)
-- ⚖️ Introduction of variables and manipulations. 
-- ⚖️ “Find the unknown” style riddles.
+### ⚖️  Algebra
+- ⚖️ The art of abstraction, the key to unlocking the unknown.
 
 
-
-# 1. 🔎[Mathematical Language & Logic](https://github.com/JulTob/Mathematics/wiki/1.--%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%8F%AB-Mathematical-Language)
-
-🏗️ The foundation of mathematics. 
+# 1. 🔎 Language & Logic: The Foundation of Proof
+🏗️ Mathematics is not just calculation. It is reasoning, proof, and validity. 
 
 <img src='https://drscdn.500px.org/photo/156643821/m%3D900/v2?sig=2c7787c8c33bbfeb449f158fc0b5d24db4c43b399ce092d07ca496d7ded899ac' width=200 align=right>
 
- 🏛 Strongly related to philosophy. It deals with the principles of reasoning and inference. In mathematics, logic helps us ensure the soundness of arguments, proofs, and mathematical reasoning, enabling mathematicians to establish the validity of statements and proofs.
+🏛 Strongly related to philosophy. It deals with the principles of reasoning and inference. In mathematics, logic helps us ensure the soundness of arguments, proofs, and mathematical reasoning, enabling mathematicians to establish the validity of statements and proofs.
 
-🧠 Logical thinking allows mathematicians to create and follow precise steps to arrive at valid conclusions. 
 
-> _In mathematics, the art of asking questions is more valuable than_ _solving problems._ 
-> - _Georg Cantor_
+> $\text{\color{#F38}In mathematics,}$
+> $\text{\color{#F38}the art of asking questions }$
+> $\text{\color{#F38}is more valuable }$
+> $\text{\color{#F38}than solving problems.}$
+> - $\text{\color{#F38}Georg Cantor}$
 
 ### 🔧 Proofs, Statements, and Reasoning
-- 🔧 Deductive logic puzzles, truth-tellers vs. liars, “if-then” style riddles.
+- 🔧 Deductive logic and the rigorous process of establishing truth.
 
-### 🔨 Formal Systems & Axiomatic Methods
-- 🔨 Puzzle flavor: Constructing minimal axioms, puzzle hunts for contradictions.
+### 🛡️ Axiomatic Systems
+- 🛡️ The rules that shape entire mathematical worlds.
 
+### 🔨 Paradoxes & Incompleteness
+- 🔨 The limits of knowledge and the mysteries of infinity.
 
-
-
-# 2. 🫘 [Arithmetics](https://github.com/JulTob/Mathematics/wiki/2.-Arithmetics)
+# 2. 🫘 Arithmetics
 
 [<img src="https://img.youtube.com/vi/094y1Z2wpJg/0.jpg"
 width = 200 align="left">](https://youtu.be/094y1Z2wpJg)
 
-> Arithmetics, from the greek $\color{#42BFDD}Arithmos$ (_number_), is the study of $\color{#BBE6E4}numbers$. 
+$\text{\color{#0ea}Arithmetics is The Poetry of Numbers}$
+
+> $\color{#09f}Arithmetic$, from the greek $\color{#0ae}Arithmos$ (_number_), is the study of $\color{#0bd}numbers$. 
 
 🐏 It was, probably, the first field to appear in mathematics. It relates to numbers, their meaning, properties, and operations that can be applied to numbers: Addition, subtraction, multiplication, division...
 
@@ -83,45 +91,47 @@ width = 200 align="left">](https://youtu.be/094y1Z2wpJg)
 
 ### ⚙️ Operations: +, −, ×, ÷, Exponents, and Logs
 
-# 3. 📏 [Geometry](https://github.com/JulTob/Mathematics/wiki/3.-%F0%9F%93%90-G%E1%B4%87%E1%B4%8F%E1%B4%8D%E1%B4%87%E1%B4%9B%CA%80y)
+# 3. 📏 Geometry
 
    <img src="https://images.unsplash.com/photo-1440342359743-84fcb8c21f21?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
 width= 200 align="right">
 
-> Concerns with Space and relationships of objects in spaces. 
+$\text{\color{#0f9}The Mathematics of Space.}$
+
+> Concerns with Space and relationships of objects in spaces. The universe is written in the language of geometry.
 
 ### 🧩 Shapes, Angles, Transformations
 
-###   📐 [Trigonometry](https://github.com/JulTob/Mathematics/wiki/3T.-Trigonometry)
-* 🪭 The specific field concerned with triangles.
+###   📐 Trigonometry
+* 🪭 The specific field concerned with triangles and waves.
 
 ### 💎 Geometric Algebra
 
-### 🪩 Non-Euclidean Geometries
-* 🪩 “Is it possible to tile a sphere with pentagons?” (hello, soccer balls!).
+### ⚽️ Non-Euclidean Geometries
+* ⚽️ “Is it possible to tile a sphere with pentagons?” 
 
-# 4. ⚖️ [Algebra](https://github.com/JulTob/Mathematics/wiki/4.-Algebra)
+# 4. ⚖️ Algebra
 
-> 📍 The study of structure. How mathematical models are organised. From the Arabic $\color{#4ECDC4}Al‒Jabr$ (_"reallocation"_)
+> 📍 The Language of Abstraction and the study of abstract structures. How mathematical models are organized. From the Arabic $\color{#18f}Al‒Jabr$ (_"reallocation"_)
 
-🪬 Algebra uses symbols to represent values, that may be variable. It explores the rules of mathematics.
+🪬 Algebra uses $\color{#189}symbols$ to represent entities, reducing our focus into one specific aspect we care about. 
 
 ### 💫 Equations & Expressions
-- 💫 Solve for x in clever ways, factoring challenges.
+- 💫 The art of balance.
 
-### ✨ Polynomials, Quadratics
+### ✨ Polynomials & Factorization
+- The secret structure of numbers.
 
 ### ☄️ Systems of Equations
+- How multiple truths tie together.
 
-
-# 5. 💉 [Functions](https://github.com/JulTob/Mathematics/wiki/5.-%F0%9F%92%89-Functions)
+# 5. 💉 Functions
 
 ### 🩻 Mappings & Transformations
 
 ### 🌡️ Graphing & Behavior
 
-# 6. [📊Calculus](https://github.com/JulTob/Mathematics/wiki/6.-Calculus)
-
+# 6. 📊Calculus
 > Discovered by Gottfried Leibniz and Isaac Newton.
 
 ### 📊 Differentiation & Integration
