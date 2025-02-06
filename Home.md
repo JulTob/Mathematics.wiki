@@ -313,12 +313,18 @@ Uncertainty
 ***
 
 
-# 🪽 Maths in Today's world
-> 🎹 “Music is the pleasure the human soul experiences from counting without being aware that it is counting.”
-> – Gottfried Leibniz
+# 🪽 The Music of Mathematics
 
-  <img src="https://drscdn.500px.org/photo/1061231064/m%3D900/v2?sig=c0f009ec2d769e2f1e2571c6dcdb7c320ab702ebbc8a62d8224fb73404f1c701"
+<img src="https://drscdn.500px.org/photo/1061231064/m%3D900/v2?sig=c0f009ec2d769e2f1e2571c6dcdb7c320ab702ebbc8a62d8224fb73404f1c701"
 width= 200 align="right">
+
+> 🎹 $\text{\color{#9F8}“Music is the pleasure}$ 
+> $\text{\color{#9F8}the human soul experiences}$
+> $\text{\color{#9F8} from counting without being}$
+> $\text{\color{#9F8} aware that it is counting.”}$      
+> * $\text{\color{#9F8}Gottfried Leibniz}$
+
+  
 
 > ⚙️🔭🧬🔬⚗️💻 Mathematics is the engine that runs the industrial civilization
 > the language of science and technology
