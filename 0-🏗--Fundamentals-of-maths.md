@@ -1,8 +1,11 @@
 # 🏗 Fundamentals of Math
 
 
-> 👶 All mathematicians were very young when they were born.   
->    － **Ian Steward, David Tall**: _The Fundations of Mathematics_. 
+> 👶 $\text{\color{#19e}All mathematicians }$
+> $\text{\color{#19e}were very young }$
+> $\text{\color{#19e}when they }$
+> $\text{\color{#19e} were born.}$        
+> － $\text{\color{#19e}Ian Steward, David Tall: The Fundations of Mathematics.}$ 
 
 
 # 🧩 What is mathematics?
@@ -10,11 +13,34 @@
 <img src="https://media2.giphy.com/media/q9O6eciA5MrVEa6TsF/giphy.gif?cid=790b761184ac74703d71a89cc968d2c009efad17fc8d32fa&rid=giphy.gif&ct=g"
 width= 200 align="right">
 
-> 🌳 Many have thought that one must teach all mathematics deductively throughout, by starting with a definite number of axioms and deducing everything from these by means of logic.   
-> This method, which some seek to maintain on the authority of Euclid, certainly does not correspond to the historical development of mathematics.   
-> In fact, **mathematics has grown like a tree**, which does not start from its tiniest roots and grow merely upward, but rather sends its roots deeper and deeper at the same time and rate that its branches and leaves are spreading upwards. 
-> Just so mathematics began its development **from a certain standpoint corresponding to normal human understanding** and has progressed, from that point, according to the demands of science itself and of the then prevailing interests, now in one direction toward new knowledge, now in the other through the study of fundamental principles.    
->    － Felix Klein
+> 🌳 $\text{\color{#1ad}Many have thought that one must}$ 
+> $\text{\color{#1ad}teach all mathematics deductively}$ 
+> $\text{\color{#1ad}throughout, by starting with a definite}$ 
+> $\text{\color{#1ad}number of axioms and deducing everything}$ 
+> $\text{\color{#1ad}from these by means of logic.}$    
+> $\text{\color{#1ad}This method, which some seek to maintain}$ 
+> $\text{\color{#1ad}on the authority of Euclid,}$ 
+> $\text{\color{#1ad}certainly does not correspond}$ 
+> $\text{\color{#1ad}to the historical development}$ 
+> $\text{\color{#1ad}of mathematics.}$     
+> $\text{\color{#1ad}In fact, mathematics has grown like a tree,}$ 
+> $\text{\color{#1ad}which does not start from its tiniest roots}$ 
+> $\text{\color{#1ad}and grow merely upward,}$ 
+> $\text{\color{#1ad}but rather sends its roots}$ 
+> $\text{\color{#1ad}deeper and deeper at the same time}$ 
+> $\text{\color{#1ad}and rate that its branches and leaves}$ 
+> $\text{\color{#1ad}are spreading upwards. }$     
+> $\text{\color{#1ad}Just so mathematics began its development}$ 
+> $\text{\color{#1ad}from a certain standpoint corresponding to normal human understanding}$ 
+> $\text{\color{#1ad}and has progressed, from that point,}$ 
+> $\text{\color{#1ad}according to the demands of science}$ 
+> $\text{\color{#1ad}itself and of the then prevailing interests,}$ 
+> $\text{\color{#1ad} now in one direction toward new knowledge, }$ 
+> $\text{\color{#1ad}now in the other through the study}$  
+> $\text{\color{#1ad}of fundamental principles.}$  
+> - $\text{\color{#1ad}Felix Klein}$  
+>        
+
 
 
 
@@ -35,26 +61,21 @@ as a subject, is the study of $\color{Aqua}\text{Emergent Structures}$.
 > ### $\color{Aqua}Emergence$: 
 > - 🛠 New properties (structures, numbers, shapes, theorems) that appear as we combine simple elements.  
 > - 🛠 The attributes and objects that "emerge" from the interaction of elements forming certain $\color{Lime}structures$.
-> 🪚 In linguistic terms: The _verbs_ that arise from the interactions of **nouns**.
+> - 🪚 In linguistic terms: The $\color{#1bc}verbs$ that arise from the interactions of **nouns**.
 > ### $\color{Lime}Structure$:
-> The “rules” or “framework” behind these combinations. We look for patterns to see which structures are possible, impossible, surprising, or fundamental.
+> The $\color{#888}rules$ or $\color{#927}framework$ behind these combinations. We look for patterns to see which structures are possible, impossible, surprising, or fundamental.
 
-🛠 Therefor $\color{Gold}Mathematics$ studies how objects interact and form larger entities, like sets or functions.
+🛠 Therefor $\color{Gold}Mathematics$ studies how objects interact and form larger entities, like $\color{#897}sets$ or $\color{#8A6}functions$ .
 
 🐉 In short:
-- 🌲 We define some axioms (our starting beliefs).
-- 🎄 We discover conclusions (theorems) that follow logically from those axioms.
+- 🌲 We define some $\color{#8B5}axioms$ (our starting beliefs).
+- 🎄 We discover $\color{#8C4}conclusions$ (theorems) that follow logically from those axioms.
 
 ⚙️ One **could** argue that this encompasses absolutely everything.
 
-> [!IMPORTANT]
-> ### 🏗️ $\color{orange}Fundamentals:$
-> 🏫 The tools to reason, count, compare, and prove.   
-> 🏭 They are our base-case “verbs”: we do things like counting, grouping, relating—all the building blocks of advanced math.
-
 🏛️ In a linguistic sense, mathematical nouns (like numbers) actually come from mathematical verbs (like counting). “Two” is meaningless without the act of counting. This interplay makes math both an inventive act (choosing how we formalize counting) and a discovering act (once we set the rules, certain truths become inevitable).
 
-🧱 The parts that conform _Mathematics_ are denoted $\color{Gold}structural⠀theorems$, if these are found to exist. One could also argue that there is no need for elemental objects in mathematics, but some may be taken as $\color{Aqua}axioms$ in certain fields.
+🧱 The parts that conform \color{#8C4}Mathematics$ are denoted $\color{Gold}structural⠀theorems$, if these are found to exist. One could also argue that there is no need for elemental objects in mathematics, but some may be taken as $\color{Aqua}axioms$ in certain fields.
 
 🪜 The presence of elements can be derived from the attributes that belong to a lower layer of existence (an abstraction layer, such as in understanding a computer) but going down to a fundamental necessary level we can find this level absent of objects. _Nothing_ can have properties, or so to say: absence is one of the properties present in the _nothingness_.
 
@@ -174,7 +195,7 @@ So, what do mathematicians do?
 2. Prove theorems.
 3. Possibly invent new axioms if needed (e.g., the Axiom of Choice in Set Theory).
 
-> [!]IMPORTANT
+> [!]NOTE
 > A puzzle to ponder:
 > Russell’s Paradox:
 > “Does the set of all sets that do not contain themselves… contain itself?” Try to see how something as innocent as “the set of all sets” can lead to contradictions.
