@@ -128,8 +128,10 @@ $\text{\color{#0f9}The Mathematics of Space.}$
 # 5. 💉 Functions
 
 ### 🩻 Mappings & Transformations
+How one thing becomes another.
 
 ### 🌡️ Graphing & Behavior
+Understanding the dance of variables.
 
 # 6. 📊Calculus
 > Discovered by Gottfried Leibniz and Isaac Newton.
@@ -145,15 +147,20 @@ $\text{\color{#0f9}The Mathematics of Space.}$
 
 
 # 7. 🃏 Probability & Statistics
+Uncertainty
 
 ### ♠️ Basic Probability, Combinatorics
-- ♠️ Monty Hall, dice probability, card-shuffling paradoxes.
+- ♠️ The hidden order in randomness.
 ### ♣️ Distributions & Data
-- ♣️ “Which distribution does this random phenomenon follow?”
+- ♣️ Extracting truth from numbers.
 ###  ♥️ Stochastic Processes
 - ♥️ Markov chain puzzles, random walks, gambler’s ruin scenarios.
 ### ♦️ Bayesian Statistics
-- ♦️ Believe updating, certainty.
+- ♦️ Updating beliefs with evidence.
+
+
+
+
 
 # 8. 🀄️ Discrete Mathematics
 
@@ -165,6 +172,13 @@ $\text{\color{#0f9}The Mathematics of Space.}$
 
 ### 🌗 Logic Circuits & Boolean Algebra
 - 🌘 Minimal logic gates to achieve a certain output.
+
+
+
+
+
+
+
 
 # 9. ⭐️ Number Theory
 
@@ -312,6 +326,10 @@ width= 200 align="right">
 > 
 
 🐉 Mathematics is everywhere: from phones and airplanes to face recognition, disease spread, elections, and universe modeling. It forms the core logic of modern technology, science, and even our daily puzzles!
+
+
+
+
 
 ♻️ But remember: Mathematics exists before its applications. It’s essential. 
 
