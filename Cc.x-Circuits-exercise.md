@@ -2,24 +2,7 @@
 
 El circuito siguiente representa una fuente de corriente controlada por tensión. Obtenga el valor de la corriente Io en función de la tensión V1 y de las resistencias. ¿Depende la corriente del valor de la carga RL? 
 
-```
-🔴 V₁
-│  Ⓐ
-🟧2R  
-│  Ⓑ
-├🟨R───╮ Ⓒ
-│⠀⠀⠀⠀⠀│
-└┤╲⠀ ⠀│
- │∓⟩──┼───🟢V₀
-┌┤╱ ⠀⠀│
-│⠀⠀⠀⠀⠀│
-├🟨R───╯ Ⓓ
-│Ⓔ
-├──────┐↴I₀
-🟧2R   🟦 Rʟ
-│      ⏚Ⓖ
-⏚Ⓕ
-```
+
 ```mermaid
 ---
 config:
@@ -32,20 +15,55 @@ flowchart TD
     style V1 fill:#080,stroke:#050,stroke-width:4px
     R2@{ shape: rect, label: "2·R 💡💡" }
     style R2 fill:#07F,stroke:#037,stroke-width:4px
-    V1 o--o R2
+    V1 o--o|Ⓐ| R2
     linkStyle 0 stroke: #0F0
-    N1@{ shape: sm-circ, label: "🔆" }
-    style N1 fill:#09E,stroke:#046,stroke-width:4px
+    N1@{ shape: circ, label: "🔆Ⓑ" }
+    style N1 fill:#046,stroke:#09E,stroke-width:4px
     R2 o--o N1
     linkStyle 1 stroke: #0AD
     R01@{ shape: rect, label: "R💡" }
-    R02@{ shape: rect, label: "R💡" }
     style R01 fill:#0AB,stroke:#055,stroke-width:4px
-    style R02 fill:#0AB,stroke:#055,stroke-width:4px
     N1 o--o R01
+    linkStyle 2 stroke: #0E9
     OP@{ shape: flip-tri, label: "OP" }
     style OP fill:#0b7,stroke:#053,stroke-width:4px
     N1 o--o|"－"| OP
+    linkStyle 3 stroke: #0F8
+    N2@{ shape: circ, label: "🔆" }
+    style N2 fill:#303,stroke:#707,stroke-width:4px
+    R01 o--o|Ⓒ| N2
+    linkStyle 4 stroke: #272
+    OP  o--o N2
+    linkStyle 5 stroke: #170
+    GR@{ shape: trap-t, label: "Ground🪫" }
+    style GR fill:#951,stroke:#103,stroke-width:4px
+    R20@{ shape: rect, label: "2·R 💡💡" }
+    style R20 fill:#07F,stroke:#037,stroke-width:4px
+    R20 o--o|Ⓕ| GR
+    linkStyle 6 stroke: #17F
+    R02@{ shape: rect, label: "R💡" }
+    style R02 fill:#0AB,stroke:#055,stroke-width:4px
+    R02 o--o|Ⓓ| N2
+    linkStyle 7 stroke: #18E
+    N3@{ shape: circ, label: "🔆Ⓔ" }
+    style N3 fill:#330,stroke:#770,stroke-width:4px
+    N3 o--o R20
+    linkStyle 8 stroke: #19D
+    N3 o--o|"＋"| OP
+    linkStyle 9 stroke: #1AC
+    N3 o--o R02
+    linkStyle 10 stroke: #1BB
+    V2@{ shape: circle, label: "V0📡" }
+    style V2 fill:#800,stroke:#500,stroke-width:4px
+    N2 o--o V2
+    linkStyle 11 stroke: #23A
+    RL@{ shape: lin-rect, label: "RL 🔌" }
+    style RL fill:#666,stroke:#333,stroke-width:4px
+    N3 o----o RL
+    linkStyle 12 stroke: #23A
+    GR2@{ shape: trap-t, label: "Gr🪫" }
+    style GR2 fill:#951,stroke:#103,stroke-width:4px
+    RL o--o|Ⓖ| GR2
 
 
 ```
