@@ -20,6 +20,35 @@ El circuito siguiente representa una fuente de corriente controlada por tensión
 │      ⏚Ⓖ
 ⏚Ⓕ
 ```
+```mermaid
+---
+config:
+  look: handDrawn
+  theme: dark
+  
+---
+flowchart TD
+    V1@{ shape: circle, label: "V1🔋" }
+    style V1 fill:#080,stroke:#050,stroke-width:4px
+    R2@{ shape: rect, label: "2·R 💡💡" }
+    style R2 fill:#07F,stroke:#037,stroke-width:4px
+    V1 o--o R2
+    linkStyle 0 stroke: #0F0
+    N1@{ shape: sm-circ, label: "🔆" }
+    style N1 fill:#09E,stroke:#046,stroke-width:4px
+    R2 o--o N1
+    linkStyle 1 stroke: #0AD
+    R01@{ shape: rect, label: "R💡" }
+    R02@{ shape: rect, label: "R💡" }
+    style R01 fill:#0AB,stroke:#055,stroke-width:4px
+    style R02 fill:#0AB,stroke:#055,stroke-width:4px
+    N1 o--o R01
+    OP@{ shape: flip-tri, label: "OP" }
+    style OP fill:#0b7,stroke:#053,stroke-width:4px
+    N1 o--o|"－"| OP
+
+
+```
 
 ```Ada
 Con realimentación negativa >> ccv
