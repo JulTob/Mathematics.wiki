@@ -75,11 +75,11 @@ flowchart TD
 - $① 🟠IⒶⒷ = 🟡IⒷⒸ$
 - $② 🟡IⒹⒺ = 🟠IⒺⒻ + 🔵IⒺⒼ$
 - $③ 🔵IⒺⒼ = I₀ = \frac{V_x}{R_L}$
-- $①→④ 🟠\frac{(V₁-V_x)}{2R} = 🟡\frac{(V_x-V₀)}{R}
+- $①→④ 🟠\frac{(V₁-V_x)}{2R} = 🟡\frac{(V_x-V₀)}{R}$
   - $④ V₁+2·V₀ = 3·V_x$
-- $②→⑤ 🟡\frac{(V₀-V_x)}{R} = 🟠\frac{V_x{2R} + 🔵\frac{V_x}{R_L}
+- $②→⑤ 🟡\frac{(V₀-V_x)}{R} = 🟠\frac{V_x}{2R} + 🔵\frac{V_x}{R_L}$
   - ⑤ $V₀ = V_x + (\frac{V_x}{2}) + V_x(\frac{R}{R_L})$
-- $④&⑤→⑥ V₁ + 2·(V_x + (V_x:2) + V_x(R:R_L)) = 3·V_x
+- $④＆⑤→⑥ V₁ + 2·(V_x + (V_x:2) + V_x(R:R_L)) = 3·V_x$
   - $⑥ V₁ = V_x ( 3 - 2 - 1 - (2R:R_L) )$
   - $⑥ V₁ = V_x ( -2R : R_L )$
 - $③ 🔵 I₀ = V₁(R_L:(-2R)):R_L = V₁(1:(-2R)) = - V₁:2R$
