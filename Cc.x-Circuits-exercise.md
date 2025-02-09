@@ -16,54 +16,55 @@ flowchart TD
     R2@{ shape: rect, label: "2·R 💡💡" }
     style R2 fill:#07F,stroke:#037,stroke-width:4px
     V1 o--o|Ⓐ| R2
-    linkStyle 0 stroke: #0F0
+    linkStyle 0 stroke: #0F0, stroke-width:4px
     N1@{ shape: circ, label: "🔆Ⓑ" }
     style N1 fill:#046,stroke:#09E,stroke-width:4px
     R2 o--o N1
-    linkStyle 1 stroke: #0AD
+    linkStyle 1 stroke: #0AD, stroke-width:4px
     R01@{ shape: rect, label: "R💡" }
     style R01 fill:#0AB,stroke:#055,stroke-width:4px
     N1 o--o R01
-    linkStyle 2 stroke: #0E9
+    linkStyle 2 stroke: #0E9, stroke-width:4px
     OP@{ shape: flip-tri, label: "OP" }
     style OP fill:#0b7,stroke:#053,stroke-width:4px
     N1 o--o|"－"| OP
-    linkStyle 3 stroke: #0F8
+    linkStyle 3 stroke: #0F8, stroke-width:4px
     N2@{ shape: circ, label: "🔆" }
     style N2 fill:#303,stroke:#707,stroke-width:4px
     R01 o--o|Ⓒ| N2
-    linkStyle 4 stroke: #272
+    linkStyle 4 stroke: #272, stroke-width:4px
     OP  o--o N2
-    linkStyle 5 stroke: #170
+    linkStyle 5 stroke: #170, stroke-width:4px
     GR@{ shape: trap-t, label: "Ground🪫" }
     style GR fill:#951,stroke:#103,stroke-width:4px
     R20@{ shape: rect, label: "2·R 💡💡" }
     style R20 fill:#07F,stroke:#037,stroke-width:4px
     R20 o--o|Ⓕ| GR
-    linkStyle 6 stroke: #17F
+    linkStyle 6 stroke: #17F, stroke-width:4px
     R02@{ shape: rect, label: "R💡" }
     style R02 fill:#0AB,stroke:#055,stroke-width:4px
     R02 o--o|Ⓓ| N2
-    linkStyle 7 stroke: #18E
+    linkStyle 7 stroke: #18E, stroke-width:4px
     N3@{ shape: circ, label: "🔆Ⓔ" }
     style N3 fill:#330,stroke:#770,stroke-width:4px
     N3 o--o R20
-    linkStyle 8 stroke: #19D
+    linkStyle 8 stroke: #19D, stroke-width:4px
     N3 o--o|"＋"| OP
-    linkStyle 9 stroke: #1AC
+    linkStyle 9 stroke: #1AC, stroke-width:4px
     N3 o--o R02
-    linkStyle 10 stroke: #1BB
+    linkStyle 10 stroke: #1BB, stroke-width:4px
     V2@{ shape: circle, label: "V0📡" }
     style V2 fill:#800,stroke:#500,stroke-width:4px
     N2 o--o V2
-    linkStyle 11 stroke: #23A
+    linkStyle 11 stroke: #804, stroke-width:4px
     RL@{ shape: lin-rect, label: "RL 🔌" }
     style RL fill:#666,stroke:#333,stroke-width:4px
     N3 o----o RL
-    linkStyle 12 stroke: #23A
+    linkStyle 12 stroke: #23A, stroke-width:4px
     GR2@{ shape: trap-t, label: "Gr🪫" }
     style GR2 fill:#951,stroke:#103,stroke-width:4px
     RL o--o|Ⓖ| GR2
+    linkStyle 13 stroke: #897, stroke-width:4px
 
 
 ```
@@ -102,6 +103,55 @@ flowchart TD
 
 Plantee las ecuaciones de malla en términos de las corrientes de malla I1, I2 en el siguiente circuito. Especifique el valor de las tensiones en las bobinas en función de las mismas corrientes I1, I2.
 DATOS: Vs= 180 ∟0° (V); M=4H; L1 =5H; L2 =6H; R=10 Ω; C=1mF; 𝜔=20rad/s
+
+
+```mermaid
+graph LR;
+    L1@{ shape: cyl, label: "🧲L1" }
+    style L1 fill:#406,stroke:#90E,stroke-width:4px
+    L2@{ shape: cyl, label: "🧲L2" }
+    style L2 fill:#604,stroke:#E09,stroke-width:4px
+
+    N1@{ shape: circ, label: "🔆" }
+    style N1 fill:#000,stroke:#444,stroke-width:4px
+
+    C1@{ shape: circ, label: "🪙" }
+    style C1 fill:#000,stroke:#444,stroke-width:4px
+
+  A[Battery ∿Vs] --o |<span style='color:orange;'>I1</span>| L1  
+  linkStyle 0 stroke: orange, stroke-width:8px
+  L1 o--o N1
+  linkStyle 1 stroke: orange, stroke-width:8px
+  N1 o--o R
+  linkStyle 2 stroke: yellow, stroke-width:4px
+  N1 o--o L2
+  linkStyle 3 stroke: red, stroke-width:4px
+  L1 o-.-o |<span style='color:pink;'>M</span>| L2  
+  linkStyle 4 stroke: pink, stroke-width:6px
+  L2 o--o C1
+  linkStyle 5 stroke: red, stroke-width:4px
+
+
+
+  %% Define Colors
+  classDef source fill:#992222,stroke:#ff0000,stroke-width:2px;
+  classDef inductor shape:cyl,fill:#229922,stroke:#008000,stroke-width:2px;
+  classDef resistor fill:#229922,stroke:#ff9900,stroke-width:2px;
+  classDef capacitor fill:#222299,stroke:#0000ff,stroke-width:2px;
+  classDef current stroke:#990000,stroke-width:2px;
+  classDef mutual stroke:#000099,stroke-width:2px,dashed;
+
+  %% Apply Colors
+  class A source;
+  class B,D inductor;
+  class C resistor;
+  class E capacitor;
+
+  %% Highlight Currents & Mutual Inductance
+  class B,D current;
+  class B,D mutual;
+```
+
 
 ```Ada
               M
