@@ -114,23 +114,35 @@ graph LR;
 
     N1@{ shape: circ, label: "🔆" }
     style N1 fill:#000,stroke:#444,stroke-width:4px
+    N2@{ shape: circ, label: "🔆" }
+    style N2 fill:#000,stroke:#444,stroke-width:4px
 
-    C1@{ shape: circ, label: "🪙" }
-    style C1 fill:#000,stroke:#444,stroke-width:4px
+    C1@{ shape: procs, label: "C1 🪙" }
+    style C1 fill:#055,stroke:#0AA,stroke-width:4px
 
-  A[Battery ∿Vs] --o |<span style='color:orange;'>I1</span>| L1  
+    R@{ shape: rect, label: "R" }
+    style R fill:#500,stroke:#A00,stroke-width:4px
+
+  A[Battery ∿Vs] --o |<span style='color:orange;'>I1+I2</span>| L1  
   linkStyle 0 stroke: orange, stroke-width:8px
   L1 o--o N1
-  linkStyle 1 stroke: orange, stroke-width:8px
-  N1 o--o R
-  linkStyle 2 stroke: yellow, stroke-width:4px
-  N1 o--o L2
-  linkStyle 3 stroke: red, stroke-width:4px
   L1 o-.-o |<span style='color:pink;'>M</span>| L2  
-  linkStyle 4 stroke: pink, stroke-width:6px
+
+  linkStyle 1 stroke: orange, stroke-width:8px
+  linkStyle 2 stroke: pink, stroke-width:6px
+  N1 o--o |<span style='color:yellow;'>I2</span>|R
+  linkStyle 3 stroke: yellow, stroke-width:4px
+  N1 o--o |<span style='color:red;'>I1</span>|L2
+  linkStyle 4 stroke: red, stroke-width:4px
+
   L2 o--o C1
   linkStyle 5 stroke: red, stroke-width:4px
-
+  N2 o--o C1
+  linkStyle 6 stroke: red, stroke-width:4px
+  A o--o N2
+  linkStyle 7 stroke: orange, stroke-width:4px
+  N2 o--o R
+  linkStyle 8 stroke: yellow, stroke-width:4px
 
 
   %% Define Colors
