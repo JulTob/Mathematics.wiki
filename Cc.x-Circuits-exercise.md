@@ -114,26 +114,26 @@ config:
   theme: dark
 ---
 graph LR;
-    L1@{ shape: cyl, label: "🧲L1" }
+    L1@{ shape: cyl, label: "💈L1" }
     style L1 fill:#406,stroke:#90E,stroke-width:4px
-    L2@{ shape: cyl, label: "🧲L2" }
+    L2@{ shape: cyl, label: "💈L2" }
     style L2 fill:#604,stroke:#E09,stroke-width:4px
 
     N1@{ shape: circ, label: "🔆" }
-    style N1 fill:#000,stroke:#444,stroke-width:4px
+    style N1 fill:#000,stroke:#444,stroke-width:2px
     N2@{ shape: circ, label: "🔆" }
-    style N2 fill:#000,stroke:#444,stroke-width:4px
+    style N2 fill:#000,stroke:#444,stroke-width:2px
 
-    C1@{ shape: procs, label: "C1 🪙" }
+    C1@{ shape: procs, label: "C1 ⏳" }
     style C1 fill:#055,stroke:#0AA,stroke-width:4px
 
-    R@{ shape: rect, label: "R" }
+    R@{ shape: rect, label: "R💡" }
     style R fill:#500,stroke:#A00,stroke-width:4px
 
-  A[Battery ∿Vs] --o |<span style='color:orange;'>I1+I2</span>| L1  
+  A[Battery 🔋∿Vs🔋] --o |<span style='color:orange;'>I1+I2</span>| L1  
   linkStyle 0 stroke: orange, stroke-width:8px
   L1 o--o N1
-  L1 o-.-o |<span style='color:pink;'>M</span>| L2  
+  L1 o-.-o |<span style='color:pink;'>🧲M🧲</span>| L2  
 
   linkStyle 1 stroke: orange, stroke-width:8px
   linkStyle 2 stroke: pink, stroke-width:6px
@@ -151,39 +151,16 @@ graph LR;
   N2 o--o R
   linkStyle 8 stroke: yellow, stroke-width:4px
 
-
-  %% Define Colors
-  classDef source fill:#992222,stroke:#ff0000,stroke-width:2px;
-  classDef inductor shape:cyl,fill:#229922,stroke:#008000,stroke-width:2px;
-  classDef resistor fill:#229922,stroke:#ff9900,stroke-width:2px;
-  classDef capacitor fill:#222299,stroke:#0000ff,stroke-width:2px;
-  classDef current stroke:#990000,stroke-width:2px;
-  classDef mutual stroke:#000099,stroke-width:2px,dashed;
-
-  %% Apply Colors
+  classDef source fill:#500,stroke:#ff0000,stroke-width:2px;
   class A source;
-  class B,D inductor;
-  class C resistor;
-  class E capacitor;
 
-  %% Highlight Currents & Mutual Inductance
-  class B,D current;
-  class B,D mutual;
 
-  %% Force straight lines
-  %% clinkStyle default interpolate bumpX;
 
 
 ```
 
 
-```Ada
-              M
-            ◯⇄🧲⇄◯
-┌───────🟪L1───┬──🟦L2────┐
-🔋∿Vs   𝕀₁⟳   🟩R   𝕀₂⟳  🟨C
-└─────────────┴──────────┘
-```
+
 ```Ada
 VL1 = 𝚒·𝜔·L1·𝕀₁ - 𝚒·𝜔·M·𝕀₂
     = 𝚒·100·𝕀₁ - 𝚒·80·𝕀₂
