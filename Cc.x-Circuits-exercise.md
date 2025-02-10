@@ -8,8 +8,9 @@ El circuito siguiente representa una fuente de corriente controlada por tensión
 config:
   look: handDrawn
   theme: dark
-  
+
 ---
+
 flowchart TD
     V1@{ shape: circle, label: "V1🔋" }
     style V1 fill:#080,stroke:#050,stroke-width:4px
@@ -185,8 +186,54 @@ graph LR;
 
 El circuito mostrado ha estado durante mucho tiempo con el interruptor en la posición A. En el instante t=0, el interruptor pasa a la posición B. Calcular como evoluciona la tensión en bornes del condensador Vc(t) para t ≥0.
 
+- ### R= 10kΩ 
+- ### C= 1 μF
+```mermaid
+---
+config:
+  look: handDrawn
+  theme: dark
+---
+
+graph TD;
+  Vs@{ shape: loop-limit, label: "🔋12V🔋" }
+  R1@{ shape: stadium, label: "💡R" }
+  Sw@{ shape: diamond, label: "Switch 🕹️" }
+  R2@{ shape: stadium, label: "💡2R💡" }
+  NA@{ shape: circ, label: "🔆" }
+  R3@{ shape: stadium, label: "💡R" }
+  C@{ shape: processes, label: "C(Vc)" }
+  Gr@{ shape: trap-t, label: "🔌Ground🔌" }
+
+  classDef Node fill:#555,stroke:#AAA,stroke-width:2px;
+  classDef source fill:#500,stroke:#f00,stroke-width:2px;
+  classDef resistance fill:#005,stroke:#00A,stroke-width:2px;
+  classDef switch fill:#050,stroke:#0A0,stroke-width:2px;
+  classDef cond fill:#055,stroke:#0AA,stroke-width:2px;
+  classDef ground fill:#550,stroke:#AA0,stroke-width:2px;
+  class Vs source;
+  class R1,R2,R3 resistance;
+  class Sw switch;
+  class NA Node;
+  class Gr ground;
+  class C cond;
+
+  Vs o---o R1
+  R1 o----o Sw
+  Sw o-.-o|t<0| R2 
+  Sw o-.-o|t>0| NA 
+  R2 o---o NA
+  NA o---o R3 
+  R3 o---o Gr
+  NA o---o C 
+  C o---o Gr
+
+  linkStyle default stroke: gold, stroke-width:4px
+
+
+```
 ```Ada
--- R= 10kΩ C= 1 μF --
+--  --
 🔴12V
 │
 🟧R
@@ -200,53 +247,19 @@ El circuito mostrado ha estado durante mucho tiempo con el interruptor en la pos
 ⏚
 
 ```
-The resultant circuits are:
-```Ada
--- A  
----- t<0
-🔴12V
-│
-🟧R
-│ 
-│   
-╰────🟨2R──┐
-          ​ │
-┌──────────┤
-🟧R     VC±🟩C
-├──────────┘
-⏚
 
-```
+- si $t⟶∞$:
+  * C es un abierto
+  * $V_c(∞)= I·R/2 = (12:R)(R:2)= 6[V]$
 
-```Ada
--- B
----- t>0
-🔴12V
-│
-🟧R
-│   ​ 
-├──────────┐
-🟧R     VC±🟩C
-├──────────┘
-⏚
+* $s = -1:(Req·C)= -1:5k·Ⅹ(-6) = -Ⅹ(3):5 = -200 [s̈]$
 
-```
-```Ada
-si t⟶∞:
-  C es un abierto
-  Vc(∞)= I·R/2 = (12:R)(R:2)= 6[V]
-
-s = -1:(Req·C)= -1:5k·Ⅹ(-6) = -Ⅹ(3):5 = -200 [s̈]
-
-Vc(t) = Vc(∞) + [Vc(0) - Vc(∞)] · e(st)
-Vc(t) = 6 + [3-6]· e(-200t)
-Vc(t) = 6 + -3·e(-200t) [V]
+$V_c(t) = V_c(∞) + [V_c(0) - V_c(∞)] · e(st)$
+$V_c(t) = 6 + [3-6]· e(-200t)$
+$V_c(t) = 6 + -3·e(-200t) [V]$
 
 
 
-```
-
-***
 
 
 
