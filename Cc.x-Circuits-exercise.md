@@ -66,6 +66,8 @@ flowchart TD
     RL o--o|Ⓖ| GR2
     linkStyle 13 stroke: #897, stroke-width:4px
 
+  %% Force straight lines
+  linkStyle default interpolate basis;
 
 ```
 
@@ -106,6 +108,11 @@ DATOS: Vs= 180 ∟0° (V); M=4H; L1 =5H; L2 =6H; R=10 Ω; C=1mF; 𝜔=20rad/s
 
 
 ```mermaid
+---
+config:
+  look: handDrawn
+  theme: dark
+---
 graph LR;
     L1@{ shape: cyl, label: "🧲L1" }
     style L1 fill:#406,stroke:#90E,stroke-width:4px
@@ -162,6 +169,11 @@ graph LR;
   %% Highlight Currents & Mutual Inductance
   class B,D current;
   class B,D mutual;
+
+  %% Force straight lines
+  %% clinkStyle default interpolate bumpX;
+
+
 ```
 
 
