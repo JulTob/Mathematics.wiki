@@ -76,7 +76,7 @@ as a subject, is the study of $\color{Aqua}\text{Emergent Structures}$.
 
 🏛️ In a linguistic sense, mathematical nouns (like numbers) actually come from mathematical verbs (like counting). “Two” is meaningless without the act of counting. This interplay makes math both an inventive act (choosing how we formalize counting) and a discovering act (once we set the rules, certain truths become inevitable).
 
-🧱 The parts that conform \color{#8C4}Mathematics$ are denoted $\color{Gold}structural⠀theorems$, if these are found to exist. One could also argue that there is no need for elemental objects in mathematics, but some may be taken as $\color{Aqua}axioms$ in certain fields.
+🧱 The parts that conform $\color{#8C4}Mathematics$ are denoted $\color{Gold}\text{structural⠀theorems}$, if these are found to exist. One could also argue that there is no need for elemental objects in mathematics, but some may be taken as $\color{Aqua}axioms$ in certain fields.
 
 🪜 The presence of elements can be derived from the attributes that belong to a lower layer of existence (an abstraction layer, such as in understanding a computer) but going down to a fundamental necessary level we can find this level absent of objects. _Nothing_ can have properties, or so to say: absence is one of the properties present in the _nothingness_.
 
