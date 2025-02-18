@@ -1,6 +1,5 @@
 
 
-
 > Nature's great book is written in mathematical symbols.      
 > ❦ $Galileo Galilei$
 
@@ -66,6 +65,11 @@ width = 200
 align="right">](https://youtu.be/rV7WjNWHOsI)
 
 ## 🔰 Addition 
+```math
+\color{#666}
+\text{Addition means combining two quantities.}
+```
+
 ⚜️ To 
 $\color{Gold}Add$
 means to make a set of elements (say, apples) with the element of two different sets.  
@@ -112,6 +116,8 @@ style id5 fill:#330,stroke:#550,stroke-width:2px
   ideq ==> id5n
   id5n <--> id5
 ```
+
+Addition models a certain behavior of things. If you have two boxes filled with the same kind of _stuff_ (technical term: _stuff_), and you pour them into a bigger box, the amount of stuff doesn’t disappear or grow, it just adds up.
 
 ### ♦️ Associative property
 
@@ -214,7 +220,7 @@ a + a̚ = 0
 ```math
 \text{\color{gold}profit} = \text{\color{green}Selling Price} - \text{\color{red}Cost Price}
 ```
-⚜️ So we see our profit is $\color{red}￢0.50€$. Our friend is looking at us weird: "Where am I going to get the '-50' cents coins from?". "Look at it this way." we say " $\color{green}Sells$ are like going up, and $\color{red}Costs$ are like going down. Profit is just the point where you end. If you are below were you started, you generate a new type of number: Debt. Debt and profit are opposites, so they can be put together, but in opposite directions. That sign only tells us the direction of the money: it is going out of your pocket, not into it."
+⚜️ So we see our profit is $\color{red}￢0.50€$. Our friend is looking at us weird: "Where am I going to get the '-50' cents coins from?". "Look at it this way." we would explain, " $\color{green}Sells$ are like going up, and $\color{red}Costs$ are like going down. Profit is just the point where you end. If you are below were you started, you generate a new type of number: Debt. Debt and profit are opposites, so they can be put together, but in opposite directions. That sign only tells us the direction of the money: it is going out of your pocket, not into it."
 
 
 
@@ -300,8 +306,36 @@ xychart-beta
 ```
 
 
+⚜️ But multiplication is also something more. Multiplication introduces a scaling factor, or a conversion rate, a price.
+```math
+\color{#888}
+a×b=c
+```
+⚜️ Here, $a$ represents the original amount, $b$ is the scaling factor, and $c$ is the new, scaled amount.
+```mermaid
+---
+config:
+  look: handDrawn
+  theme: dark
 
+---
+graph TD
+    subgraph Mult
+        A@{ shape: hex, label: "🪙🪙🪙<br>🪙🪙🪙<br>🪙🪙🪙"}
+        style Mult fill:blue,stroke:Cyan,stroke-width:2px
+        A
+    end
+    subgraph Output
+        style Output fill:darkred,stroke:tomato,stroke-width:2px
+        F@{ shape: rect, label: "🍬<br>🍬<br>🍬<br>" }
+    end
+    Mult -->|⨯ ¹/₃| Output
 
+    linkStyle 0 stroke:aqua,stroke-width:2px,color:Aquamarinem
+
+```
+
+⚜️ Think of this as a cost. You have $\color{tomato}a$ apples, and they cost $b \text{gold pieces}$. Then $c$ is the total amount of gold you can get if you sell them all.
 
 
 ### ♦️ Associative property
