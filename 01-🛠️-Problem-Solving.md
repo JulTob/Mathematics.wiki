@@ -50,17 +50,17 @@ flowchart TD
     Z@{ shape: dbl-circ, label: "🦓" }
     C@{ shape: dbl-circ, label: "🐊" }
     P@{ shape: dbl-circ, label: "🐘" }
-    T@{ shape: dbl-circ, label: "🐢" }
     G@{ shape: dbl-circ, label: "🐅" }
-    L ==x Z 
-    L ==x T
-    C ==x Z
+    T@{ shape: dbl-circ, label: "🐢" }
     C ==x T
+    L ==x T
     C ==x L
     G ==x P
+    L ==x Z 
+    C ==x Z
+
+
     G ==x Z
-
-
     linkStyle 0,1,2,3,4,5,6 stroke: tomato
 ```
 
