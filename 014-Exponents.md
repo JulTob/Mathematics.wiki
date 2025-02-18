@@ -1,4 +1,5 @@
 # 🏵 **Exponents**
+## The Magic of Scaling
 
 [<img 
 src="https://img.youtube.com/vi/K_TD9GuP9uQ/maxresdefault.jpg"
