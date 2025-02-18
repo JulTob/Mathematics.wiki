@@ -1,6 +1,72 @@
 [<img src="https://img.youtube.com/vi/ORcMsKGzW3s/0.jpg"
 width = 200 align="right">](https://youtu.be/ORcMsKGzW3s)
 
+# Linearity: When Stuff Scales Nicely
+
+A system is linear if addition and multiplication work predictably. That means:
+
+- If you sum two inputs, is like summing the outputs.
+- If you scale an input, the output scales by the same factor.
+```mermaid
+graph LR
+    x@{ shape: dbl-circ, label: "𝓍" }
+    x --> fx
+    subgraph LinearSystem
+        style LinearSystem fill:darkred,stroke:tomato,stroke-width:2px
+        fx@{ shape: hex, label: "𝒻(𝓍)" }
+end
+```
+```mermaid
+graph LR
+    x@{ shape: dbl-circ, label: "𝓍" }
+    y@{ shape: dbl-circ, label: "𝓎" }
+    xy@{ shape: circ, label: "𝓍+𝓎" }
+    x --o xy
+    y --o xy
+    xy --> fxay
+    x --> fx
+    y --> fy
+
+    subgraph Adding
+        style Adding fill:darkred,stroke:tomato,stroke-width:2px
+        fx@{ shape: hex, label: "𝒻(𝓍)" }
+        fy@{ shape: hex, label: "𝒻(𝓎)" }
+        fxy@{ shape: hex, label: "𝒻(𝓍+𝓎)" }
+        fxay@{ shape: hex, label: "𝒻(𝓍)+𝒻(𝓎)" }
+        fxy <==> fxay
+        fx --o fxy
+        fy --o fxy 
+    end
+
+
+```
+
+    
+```mermaid
+graph LR
+    x@{ shape: dbl-circ, label: "𝚊𝓍" }
+    x --> fx
+    subgraph LinearSystem
+        style LinearSystem fill:darkred,stroke:tomato,stroke-width:2px
+        fx@{ shape: hex, label: "𝒻(𝚊𝓍)" }
+        afx@{ shape: hex, label: "𝚊𝒻(𝓍)" }
+        fx <==> afx
+     end
+```
+For example, if you buy 2 apples for $1 each, the total cost is simply:
+```math
+2×1=2
+```
+
+And if you buy 3 apples instead, the cost is:
+```math
+3×1=3
+```
+
+Nothing unexpected happens: the relationship is straightforward. This makes linear functions incredibly useful in engineering, physics, and even art (perspective drawing relies on linear transformations!).
+
+
+***
 
 # Conjuntos:
 * `𝑎∈𝔸` 𝑎 Pertenece a 𝔸
