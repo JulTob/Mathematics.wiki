@@ -1,0 +1,1 @@
+![Footer](https://www.theparisreview.org/blog/wp-content/uploads/2019/07/istock-512102071-1024x711.jpg)
