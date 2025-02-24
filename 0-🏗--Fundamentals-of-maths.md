@@ -19,13 +19,16 @@ width= 200 align="right">
 > $\text{\color{#1ad}throughout, by starting with a definite}$ 
 > $\text{\color{#1ad}number of axioms and deducing everything}$ 
 > $\text{\color{#1ad}from these by means of logic.}$    
-> $\text{\color{#1ad}This method, which some seek to maintain}$ 
+> $\text{\color{#1ad}This method, which }$ 
+> $\text{\color{#1ad} some seek to maintain}$ 
 > $\text{\color{#1ad}on the authority of Euclid,}$ 
 > $\text{\color{#1ad}certainly does not correspond}$ 
 > $\text{\color{#1ad}to the historical development}$ 
 > $\text{\color{#1ad}of mathematics.}$     
-> $\text{\color{#1ad}In fact, mathematics has grown like a tree,}$ 
-> $\text{\color{#1ad}which does not start from its tiniest roots}$ 
+> $\text{\color{#1ad}In fact, mathematics }$ 
+> $\text{\color{#1ad} has grown like a tree,}$ 
+> $\text{\color{#1ad}which does not start }$ 
+> $\text{\color{#1ad} from its tiniest roots}$ 
 > $\text{\color{#1ad}and grow merely upward,}$ 
 > $\text{\color{#1ad}but rather sends its roots}$ 
 > $\text{\color{#1ad}deeper and deeper at the same time}$ 
