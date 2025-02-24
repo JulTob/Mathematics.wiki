@@ -16,8 +16,10 @@ width= 200 align="right">
 
 > 🌳 $\text{\color{#1ad}Many have thought that one must}$ 
 > $\text{\color{#1ad}teach all mathematics deductively}$ 
-> $\text{\color{#1ad}throughout, by starting with a definite}$ 
-> $\text{\color{#1ad}number of axioms and deducing everything}$ 
+> $\text{\color{#1ad}throughout, by starting }$ 
+> $\text{\color{#1ad} with a definite}$ 
+> $\text{\color{#1ad}number of axioms }$ 
+> $\text{\color{#1ad} and deducing everything}$ 
 > $\text{\color{#1ad}from these by means of logic.}$    
 > $\text{\color{#1ad}This method, which }$ 
 > $\text{\color{#1ad} some seek to maintain}$ 
