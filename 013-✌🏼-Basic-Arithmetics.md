@@ -772,7 +772,7 @@ procedure Sum_List is
    subtype Number is Integer;  
       -- Change this to Float, Natural, etc., if needed
 
-   - Flexible List of Numbers to add
+   -- Flexible List of Numbers to add
    type Number_Array is array (Positive range <>) of Number;
 
    function Sum(Arr : Number_Array) return Number is
