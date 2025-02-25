@@ -397,7 +397,7 @@ graph TD
         style Candy fill:darkred,stroke:tomato,stroke-width:2px
         F@{ shape: rect, label: "🍬<br>🍬<br>🍬<br>" }
     end
-    Candy -->|⨯ 3| Price
+    Candy -->|⨯ 3coins per candy| Price
 
     linkStyle 0 stroke:aqua,stroke-width:2px,color:Aquamarinem
 
