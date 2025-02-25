@@ -211,8 +211,8 @@ D --->|+a| C
 
 
 ### ♦️ Neutral Element
-Have you ever had a group project where one partner does absolutely nothing? Well, there exist one number that, when adding, does absolutely nothing.   
-This number is the **zero**: '0'
+Have you ever had a group project where one partner does absolutely nothing? Well, there exist one number that, when adding, does absolutely nothing too!    
+This  lazy number is the **zero**: '0'
 
 When in addition, zero is called the $\color{gold}\text{Neutral Element}$. For he is absolutely neutral, and therefor doesn't change the outcome.
 
