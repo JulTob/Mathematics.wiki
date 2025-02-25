@@ -758,7 +758,11 @@ align="right">](https://youtu.be/Wirk4o3FHPA)
 ***
 
 # Code
-You can [try coding](https://www.tutorialspoint.com/compile_ada_online.php) with these code samples:
+
+You can [try coding](https://www.tutorialspoint.com/compile_ada_online.php) your own mathematical programs with these code samples:
+
+
+### Addition
 ```Ada
 with Ada.Text_IO; use Ada.Text_IO;
 
