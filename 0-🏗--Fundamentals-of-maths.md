@@ -64,7 +64,7 @@ width = 200 align="right">](https://youtu.be/JbhBdOfMEPs)
 as a subject, is the study of $\color{Aqua}\text{Emergent Structures}$.
 
 > [!IMPORTANT]
-> ### $\color{Aqua}Emergence$: 
+> ###  $\color{Aqua}Emergence$: 
 > - 🛠 New properties (structures, numbers, shapes, theorems) that appear as we combine simple elements.  
 > - 🛠 The attributes and objects that "emerge" from the interaction of elements forming certain $\color{Lime}structures$.
 > - 🪚 In linguistic terms: The $\color{#1bc}verbs$ that arise from the interactions of **nouns**.
@@ -215,9 +215,9 @@ So, what do mathematicians do?
 🪔  Recursive Nature: Math can study itself, producing fields like Mathematical Logic, Model Theory, and Metamathematics.
 🕯️ Layers of Abstraction: We start from “counting apples,” then formalize to “integers,” then discover new realms like “negative numbers,” “fractions,” and “infinities”—all from an initial drive to count or compare.
 
-> [!]IMPORTANT
-> A puzzle to ponder:
-> “The House from LEGO” Paradox
+> [!]IMPORTANT   
+> A puzzle to ponder:    
+> “The House from LEGO” Paradox   
 > When you assemble LEGO bricks into a house, where exactly does the house exist? Disassemble the bricks and the “house” vanishes. This is an analogy for emergent structures: the “house” emerges from how the bricks are arranged, yet has no independent existence beyond them.
 
 ![When you put the lego pieces back, where does the house go?](https://imgs.xkcd.com/comics/lego.png)
