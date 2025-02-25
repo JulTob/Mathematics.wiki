@@ -270,9 +270,7 @@ Uncertainty
 - 🪿 Derivatives pricing, interest rate, Kelly betting strategies.
 
 
-# 9. 🦄 Fuzzy Mathematics
-### 🐴 Fuzzy Logic & Sets
-- 🐴 “Degrees of truth,” boundary-bending logic riddles.
+
 
 
 
