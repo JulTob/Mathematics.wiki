@@ -210,6 +210,24 @@ D --->|+a| C
 ⚜️ These properties are why **adding** numbers is so flexible!
 
 
+### ♦️ Neutral Element
+Have you ever had a group project where one partner does absolutely nothing? Well, there exist one number that, when adding, does absolutely nothing.   
+This number is the **zero**: '0'
+
+When in addition, zero is called the $\color{gold}\text{Neutral Element}$. For he is absolutely neutral, and therefor doesn't change the outcome.
+
+```mermaid
+---
+config:
+  look: handDrawn
+  theme: dark
+---
+graph LR
+
+I(ℝ₀)
+
+I --->|+0| I
+```
 
 
 
@@ -370,16 +388,16 @@ config:
 
 ---
 graph TD
-    subgraph Mult
+    subgraph Price
         A@{ shape: hex, label: "🪙🪙🪙<br>🪙🪙🪙<br>🪙🪙🪙"}
-        style Mult fill:blue,stroke:Cyan,stroke-width:2px
+        style Price fill:blue,stroke:Cyan,stroke-width:2px
         A
     end
-    subgraph Output
-        style Output fill:darkred,stroke:tomato,stroke-width:2px
+    subgraph Candy
+        style Candy fill:darkred,stroke:tomato,stroke-width:2px
         F@{ shape: rect, label: "🍬<br>🍬<br>🍬<br>" }
     end
-    Mult -->|⨯ ¹/₃| Output
+    Candy -->|⨯ 3| Price
 
     linkStyle 0 stroke:aqua,stroke-width:2px,color:Aquamarinem
 
