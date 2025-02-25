@@ -1,9 +1,14 @@
-# Fuzzy Maths
-
-fuzzy mathematics is a form of alternative mathematics since it is based on a generalization of set membership 
 
 
-An element may belong to a degree to a set 
+# 🦄 Fuzzy Mathematics
+
+### 🐴 Fuzzy Logic & Sets
+- 🐴 “Degrees of truth,” boundary-bending logic riddles.
+
+Fuzzy mathematics is a form of alternative mathematics since it is based on a generalization of set membership 
+
+
+An element may belong 'to a degree' to a set 
 
 
 ## Vagueness
