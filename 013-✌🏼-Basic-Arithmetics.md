@@ -1,7 +1,7 @@
 
 
 > Nature's great book is written in mathematical symbols.      
-> ❦ $Galileo Galilei$
+> ❦ $\text{Galileo Galilei}$
 
 # 🏵 [Counting](https://github.com/JulTob/Mathematics/wiki/0.3.-%E2%9C%8C%F0%9F%8F%BC-Basic-Arithmetics#counting) 
 
