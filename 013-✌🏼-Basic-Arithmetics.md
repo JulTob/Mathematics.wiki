@@ -117,6 +117,7 @@ style id5 fill:#330,stroke:#550,stroke-width:2px
   id5n <--> id5
 ```
 
+
 Addition models a certain behavior of things. If you have two boxes filled with the same kind of _stuff_ (technical term: _stuff_), and you pour them into a bigger box, the amount of stuff doesn’t disappear or grow, it just adds up.
 
 ### ♦️ Associative property
@@ -142,7 +143,36 @@ block-beta
   𝑎   b+c:2 
   a+b+c:3
 ```
+```mermaid
+---
+config:
+  look: handDrawn
+  theme: dark
+---
+graph LR
 
+I(ℝ₀)
+A(ℝ₁)
+B(ℝ₂)
+C(ℝ₃)
+AB(ℝ₄)
+BC(ℝ₅)
+AC(ℝ₆)
+ABC(ℝ₇)
+
+I --->|+a| A 
+I --->|+b| B
+I --->|+c| C
+A --->|+b| AB
+A --->|+c| AC
+B --->|+a| AB 
+C --->|+b| BC
+B --->|+c| BC
+C --->|+a| AC
+AC --->|+b| ABC
+AB --->|+c| ABC
+BC --->|+a| ABC 
+```
 
 ### ♦️ Commutative property
 The order of the numbers doesn’t affect the sum.
@@ -154,7 +184,27 @@ The order of the numbers doesn’t affect the sum.
 \color{silver}
 🍏🍏 ﹢ 🍎🍎🍎 ＝ 🍎🍎🍎 ﹢ 🍏🍏 
 ```
+```mermaid
+---
+config:
+  look: handDrawn
+  theme: dark
+---
+graph LR
 
+A(ℝ₀)
+B(ℝ₁)
+C(ℝ₃)
+D(ℝ₂)
+
+A --->|+a| B 
+B --->|+b| C
+A --->|a+b| C
+A --->|+b| D
+D --->|+a| C 
+
+
+```
 ⚜️ These two properties are phrased as: ___The order of summation does not affect the result___
 
 ⚜️ These properties are why **adding** numbers is so flexible!
