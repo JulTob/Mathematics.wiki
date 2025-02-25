@@ -274,11 +274,7 @@ Uncertainty
 ### 🐴 Fuzzy Logic & Sets
 - 🐴 “Degrees of truth,” boundary-bending logic riddles.
 
-# 10. 🦖 [History of Mathematics](https://github.com/JulTob/Mathematics/wiki/%F0%9D%93%97.-History)
-### 🦕 Chronological Development
-- 🦕 Who discovered zero? Can you replicate ancient geometric proofs?
-### 🦤 Biographical Anecdotes
-- 🦤 “Eratosthenes measuring Earth’s circumference,” solving ancient math challenges.
+
 
 
 
