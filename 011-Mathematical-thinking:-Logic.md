@@ -1,4 +1,6 @@
-
+> $\color{Silver}\text{ There is nothing so practical}$ 
+> $\color{Silver}\text{ as a good theory.}$    
+> - $\color{Silver}\text{ Israel Kleiner}$
 
 
 📕 Mathematics isn’t just about crunching numbers. It's the art of communication with exactitude. Therefor, mathematicians have developed a specialized language, that carries very precise meaning.
