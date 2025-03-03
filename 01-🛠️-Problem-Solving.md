@@ -6,11 +6,9 @@ width= 200 align="right">
 > $\color{white}\text{ with which to control}$ 
 > $\color{white}\text{ our thought}$ 
 > $\color{white}\text{ of concrete fact.”}$  
-> - $\color{white}Whitehead$
+> - $\color{white}\text{Alfred North Whitehead}$
 
-> $\color{Silver}\text{ There is nothing so practical}$ 
-> $\color{Silver}\text{ as a good theory.}$    
-> - $\color{Silver}\text{ Israel Kleiner}$
+
 
 
 
