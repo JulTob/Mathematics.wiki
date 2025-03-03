@@ -31,7 +31,7 @@ To its core, $\color{gold}𝑀𝑎𝑡ℎ𝑒𝑚𝑎𝑡𝑖𝑐𝑠$ is the st
 
 🔩 Axioms are built, and the rest is discovered. We are both architects and archaeologists, building new structures, yet also unearthing treasures within.
 
-#  0. Fundamentals: The Essence of Mathematical Thinking
+# Fundamentals: The Essence of Mathematical Thinking
 
 ⚙️ Mathematics begins not with numbers, but with thought. Here you will learn the art of mathematics:
 
@@ -51,28 +51,6 @@ width = 200 align="left">](https://youtu.be/B1J6Ou4q8vE)
 - ⚖️ The art of abstraction, the key to unlocking the unknown.
 
 
-# 1. 🔎 Language & Logic: The Foundation of Proof
-🏗️ Mathematics is not just calculation. It is reasoning, proof, and validity. 
-
-<img src='https://drscdn.500px.org/photo/156643821/m%3D900/v2?sig=2c7787c8c33bbfeb449f158fc0b5d24db4c43b399ce092d07ca496d7ded899ac' width=200 align=right>
-
-🏛 Strongly related to philosophy. It deals with the principles of reasoning and inference. In mathematics, logic helps us ensure the soundness of arguments, proofs, and mathematical reasoning, enabling mathematicians to establish the validity of statements and proofs.
-
-
-> $\text{\color{#F38}In mathematics,}$
-> $\text{\color{#F38}the art of asking questions }$
-> $\text{\color{#F38}is more valuable }$
-> $\text{\color{#F38}than solving problems.}$
-> - $\text{\color{#F38}Georg Cantor}$
-
-### 🔧 Proofs, Statements, and Reasoning
-- 🔧 Deductive logic and the rigorous process of establishing truth.
-
-### 🛡️ Axiomatic Systems
-- 🛡️ The rules that shape entire mathematical worlds.
-
-### 🔨 Paradoxes & Incompleteness
-- 🔨 The limits of knowledge and the mysteries of infinity.
 
 
 
