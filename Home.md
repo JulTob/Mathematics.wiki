@@ -230,13 +230,6 @@ Uncertainty
 ### 🐌 Fractals
 - Visual fractal geometry, infinite perimeter but finite area illusions.
 
-# 15. 🍍 Information Theory
-
-### 🍌 Entropy, Data Compression
-- 🍌 “Optimal code”, Huffman coding.
-
-### 🍉 Channel Capacity, Error Correction
-- 🍉 Construct minimal error-correcting codes, cryptic transmissions.
 
 
 
