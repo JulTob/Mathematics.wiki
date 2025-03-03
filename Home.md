@@ -91,24 +91,7 @@ $\text{\color{#0ea}Arithmetics is The Poetry of Numbers}$
 
 ### ⚙️ Operations: +, −, ×, ÷, Exponents, and Logs
 
-# 3. 📏 Geometry
 
-   <img src="https://images.unsplash.com/photo-1440342359743-84fcb8c21f21?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
-width= 200 align="right">
-
-$\text{\color{#0f9}The Mathematics of Space.}$
-
-> Concerns with Space and relationships of objects in spaces. The universe is written in the language of geometry.
-
-### 🧩 Shapes, Angles, Transformations
-
-###   📐 Trigonometry
-* 🪭 The specific field concerned with triangles and waves.
-
-### 💎 Geometric Algebra
-
-### ⚽️ Non-Euclidean Geometries
-* ⚽️ “Is it possible to tile a sphere with pentagons?” 
 
 
 
