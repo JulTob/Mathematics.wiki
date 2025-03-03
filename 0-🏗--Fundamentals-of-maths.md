@@ -8,68 +8,51 @@
 > $\text{\color{#19e} were born.}$        
 > － $\text{\color{#19e}Ian Steward, David Tall: The Fundations of Mathematics.}$ 
 
+Mathematics begins at its very roots—with fundamental ideas that evolve into complex structures. This section lays the groundwork for understanding what mathematics is and how it develops.
 
 # 🧩 What is mathematics?
 
 <img src="https://media2.giphy.com/media/q9O6eciA5MrVEa6TsF/giphy.gif?cid=790b761184ac74703d71a89cc968d2c009efad17fc8d32fa&rid=giphy.gif&ct=g"
 width= 200 align="right">
 
-> 🌳 $\text{\color{#1ad}Many have thought that one must}$ 
-> $\text{\color{#1ad}teach all mathematics deductively}$ 
-> $\text{\color{#1ad}throughout, by starting }$ 
-> $\text{\color{#1ad} with a definite}$ 
+Mathematics is often seen as a purely deductive discipline, built from a fixed set of axioms. As Felix Klein pointed out:
+
+> 🌳 $\text{\color{#1ad}Many have thought that one must }$ 
+> $\text{\color{#1ad}teach all mathematics deductively }$ 
+> $\text{\color{#1ad}through [...] a definite }$ 
 > $\text{\color{#1ad}number of axioms }$ 
-> $\text{\color{#1ad} and deducing everything}$ 
-> $\text{\color{#1ad}from these by means of logic.}$    
+> $\text{\color{#1ad} and deducing everything }$ 
+> $\text{\color{#1ad}from these by means of logic. }$    
 > $\text{\color{#1ad}This method, which }$ 
-> $\text{\color{#1ad} some seek to maintain}$ 
-> $\text{\color{#1ad}on the authority of Euclid,}$ 
-> $\text{\color{#1ad}certainly does not correspond}$ 
-> $\text{\color{#1ad}to the historical development}$ 
-> $\text{\color{#1ad}of mathematics.}$     
+> $\text{\color{#1ad} some seek to maintain }$ 
+> $\text{\color{#1ad}on the authority of Euclid, }$ 
+> $\text{\color{#1ad}certainly does not correspond }$ 
+> $\text{\color{#1ad}to the historical development }$ 
+> $\text{\color{#1ad}of mathematics. }$     
 > $\text{\color{#1ad}In fact, mathematics }$ 
 > $\text{\color{#1ad} has grown like a tree,}$ 
-> $\text{\color{#1ad}which does not start }$ 
-> $\text{\color{#1ad} from its tiniest roots}$ 
-> $\text{\color{#1ad}and grow merely upward,}$ 
-> $\text{\color{#1ad}but rather sends its roots}$ 
-> $\text{\color{#1ad}deeper and deeper at the same time}$ 
-> $\text{\color{#1ad}and rate that its branches and leaves}$ 
+> $\text{\color{#1ad}[that] sends its roots }$ 
+> $\text{\color{#1ad}deeper at the same time }$ 
+> $\text{\color{#1ad}that its branches }$ 
 > $\text{\color{#1ad}are spreading upwards. }$     
-> $\text{\color{#1ad}Just so mathematics began its development}$ 
-> $\text{\color{#1ad}from a certain standpoint corresponding to normal human understanding}$ 
-> $\text{\color{#1ad}and has progressed, from that point,}$ 
-> $\text{\color{#1ad}according to the demands of science}$ 
-> $\text{\color{#1ad}itself and of the then prevailing interests,}$ 
-> $\text{\color{#1ad} now in one direction toward new knowledge, }$ 
-> $\text{\color{#1ad}now in the other through the study}$  
-> $\text{\color{#1ad}of fundamental principles.}$  
 > - $\text{\color{#1ad}Felix Klein}$  
 >        
-
-
-
-
-
-
-
 
 [<img src="https://img.youtube.com/vi/JbhBdOfMEPs/0.jpg"
 width = 200 align="right">](https://youtu.be/JbhBdOfMEPs)
 
 
+🏗 In practice, $\color{Gold}Mathematics$ is the study of $\color{Aqua}\text{Emergent Structures}$: new properties, numbers, shapes, and theorems that arise when simple elements interact under certain rules.
 
-
-🏗 $\color{Gold}Mathematics$, 
-as a subject, is the study of $\color{Aqua}\text{Emergent Structures}$.
 
 > [!IMPORTANT]
-> ###  $\color{Aqua}Emergence$: 
-> - 🛠 New properties (structures, numbers, shapes, theorems) that appear as we combine simple elements.  
+> ##  $\color{Aqua}Emergence$: 
+> - 🛠 Refers to the appearance of new properties as we combine simple elements.  
 > - 🛠 The attributes and objects that "emerge" from the interaction of elements forming certain $\color{Lime}structures$.
+> -  New Structures: When basic elements (like numbers or points) interact, they form complex systems such as sets, functions, or even geometric shapes.
 > - 🪚 In linguistic terms: The $\color{#1bc}verbs$ that arise from the interactions of **nouns**.
 > ### $\color{Lime}Structure$:
-> The $\color{#888}rules$ or $\color{#927}framework$ behind these combinations. We look for patterns to see which structures are possible, impossible, surprising, or fundamental.
+> The $\color{#888}rules$ or $\color{#927}framework$ behind these combinations. We look for patterns to see which structures are possible, impossible, or fundamental.
 
 🛠 Therefor $\color{Gold}Mathematics$ studies how objects interact and form larger entities, like $\color{#897}sets$ or $\color{#8A6}functions$ .
 
