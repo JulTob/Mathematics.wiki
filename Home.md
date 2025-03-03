@@ -125,14 +125,6 @@ $\text{\color{#0f9}The Mathematics of Space.}$
 ### ☄️ Systems of Equations
 - How multiple truths tie together.
 
-# 5. 💉 Functions
-
-### 🩻 Mappings & Transformations
-How one thing becomes another.
-
-### 🌡️ Graphing & Behavior
-Understanding the dance of variables.
-
 
 
 
