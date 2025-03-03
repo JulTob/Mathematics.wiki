@@ -223,12 +223,7 @@ Uncertainty
 ### 🥨 Knot Theory
 - 🥨 “Untangling” or counting different knots.
 
-# 14. 🦋 Chaos Theory
 
-### 🐞 Sensitive Dependence on Initial Conditions
-- Double pendulum “chaos”, logistic maps.
-### 🐌 Fractals
-- Visual fractal geometry, infinite perimeter but finite area illusions.
 
 
 
