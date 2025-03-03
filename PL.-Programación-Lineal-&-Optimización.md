@@ -1,3 +1,14 @@
+
+# 17. 🍈 Programming & Optimization
+
+### 🍒 Applied Computation
+- 🍒 “Traveling Salesman” route puzzles, integer linear programming “diet problem.”
+### 🍑 Heuristics & Metaheuristics
+- 🍑 Genetic algorithms that find solutions, local minima traps.
+
+
+***
+
 # ¿Qué es la Programación Lineal?
 
 La programación lineal (PL) implica optimizar (maximizar o minimizar) una función objetivo lineal, sujeta a un conjunto de restricciones lineales. Esto se puede expresar en la forma general como:
