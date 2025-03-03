@@ -110,20 +110,7 @@ $\text{\color{#0f9}The Mathematics of Space.}$
 ### ⚽️ Non-Euclidean Geometries
 * ⚽️ “Is it possible to tile a sphere with pentagons?” 
 
-# 4. ⚖️ Algebra
 
-> 📍 The Language of Abstraction and the study of abstract structures. How mathematical models are organized. From the Arabic $\color{#18f}Al‒Jabr$ (_"reallocation"_)
-
-🪬 Algebra uses $\color{#189}symbols$ to represent entities, reducing our focus into one specific aspect we care about. 
-
-### 💫 Equations & Expressions
-- 💫 The art of balance.
-
-### ✨ Polynomials & Factorization
-- The secret structure of numbers.
-
-### ☄️ Systems of Equations
-- How multiple truths tie together.
 
 
 
