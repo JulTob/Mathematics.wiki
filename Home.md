@@ -238,12 +238,7 @@ Uncertainty
 ### 🍉 Channel Capacity, Error Correction
 - 🍉 Construct minimal error-correcting codes, cryptic transmissions.
 
-# 16. 🍇 Algorithms
 
-### 🍓 Computational Complexity
-- 🍓 P vs NP mysteries, “sorting puzzle” with minimal steps.
-### 🫐 Graph & Dynamic Programming
-- 🫐 Shortest path, scheduling or partition puzzles.
 
 
 
