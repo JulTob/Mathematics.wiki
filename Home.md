@@ -146,17 +146,7 @@ Understanding the dance of variables.
 - Strange integrals, contour-integration, fractals in the complex plane.
 
 
-# 7. 🃏 Probability & Statistics
-Uncertainty
 
-### ♠️ Basic Probability, Combinatorics
-- ♠️ The hidden order in randomness.
-### ♣️ Distributions & Data
-- ♣️ Extracting truth from numbers.
-###  ♥️ Stochastic Processes
-- ♥️ Markov chain puzzles, random walks, gambler’s ruin scenarios.
-### ♦️ Bayesian Statistics
-- ♦️ Updating beliefs with evidence.
 
 
 
