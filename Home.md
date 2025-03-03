@@ -74,23 +74,6 @@ width = 200 align="left">](https://youtu.be/B1J6Ou4q8vE)
 ### 🔨 Paradoxes & Incompleteness
 - 🔨 The limits of knowledge and the mysteries of infinity.
 
-# 2. 🫘 Arithmetics
-
-[<img src="https://img.youtube.com/vi/094y1Z2wpJg/0.jpg"
-width = 200 align="left">](https://youtu.be/094y1Z2wpJg)
-
-$\text{\color{#0ea}Arithmetics is The Poetry of Numbers}$
-
-> $\color{#09f}Arithmetic$, from the greek $\color{#0ae}Arithmos$ (_number_), is the study of $\color{#0bd}numbers$. 
-
-🐏 It was, probably, the first field to appear in mathematics. It relates to numbers, their meaning, properties, and operations that can be applied to numbers: Addition, subtraction, multiplication, division...
-
-💫 Some numbers, such as π or ℯ, have caused a lot of obsessions. People have died over these numbers. why? Well, π (pi) is irrational and transcendental, and ℯ (Euler's number) is the base of the natural logarithm and has many important properties in mathematics.
-
-### ⛓️ Integers, Rational & Irrational Numbers
-
-### ⚙️ Operations: +, −, ×, ÷, Exponents, and Logs
-
 
 
 
