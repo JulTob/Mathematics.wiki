@@ -51,36 +51,48 @@ width = 200 align="right">](https://youtu.be/JbhBdOfMEPs)
 > - 🛠 The attributes and objects that "emerge" from the interaction of elements forming certain $\color{Lime}structures$.
 > -  New Structures: When basic elements (like numbers or points) interact, they form complex systems such as sets, functions, or even geometric shapes.
 > - 🪚 In linguistic terms: The $\color{#1bc}verbs$ that arise from the interactions of **nouns**.
-> ### $\color{Lime}Structure$:
+> ## $\color{Lime}Structure$:
 > The $\color{#888}rules$ or $\color{#927}framework$ behind these combinations. We look for patterns to see which structures are possible, impossible, or fundamental.
+> Structure have rules governing these combinations. 
 
 🛠 Therefor $\color{Gold}Mathematics$ studies how objects interact and form larger entities, like $\color{#897}sets$ or $\color{#8A6}functions$ .
-
-🐉 In short:
-- 🌲 We define some $\color{#8B5}axioms$ (our starting beliefs).
-- 🎄 We discover $\color{#8C4}conclusions$ (theorems) that follow logically from those axioms.
 
 ⚙️ One **could** argue that this encompasses absolutely everything.
 
 🏛️ In a linguistic sense, mathematical nouns (like numbers) actually come from mathematical verbs (like counting). “Two” is meaningless without the act of counting. This interplay makes math both an inventive act (choosing how we formalize counting) and a discovering act (once we set the rules, certain truths become inevitable).
 
+Consider the Fibonacci sequence. Starting with two numbers (0 and 1), a simple rule (each number is the sum of the two preceding ones) generates a sequence that appears in nature and art. Here’s a small Python snippet to generate it:
+```py
+def fibonacci(n):
+    """Return the first n Fibonacci numbers."""
+    sequence = [0, 1]
+    for _ in range(2, n):
+        sequence.append(sequence[-1] + sequence[-2])
+    return sequence
+
+# Generate and display the first 10 Fibonacci numbers
+print(fibonacci(10))
+```
+```bash
+[0, 1, 1, 2, 3, 5, 8, 13, 21, 34]
+```
+
+🪜 An $\color{8B3}text{Abstraction layer}$ is the conceptualization of a set of elements that conform an estructure without considering the building blocks of these elements. As one would conceptualize a wall as a set of bricks, without worrying if those bricks are ceramic or concrete. What determines a wall is not only the bricks, but their position and the binds of the mortar that ties them together.
+
+🪜 The presence of elements can be derived from the attributes that belong to a lower layer of existence: an Abstraction Layer. A brick is itself a concrete shape of the ceramic elements. Going down to a fundamental necessary level we can find endless layers, or theoretically find this level absent of objects. _Nothing_ can have [properties](A Universe from Nothing), or so to say: absence is one of the properties present in the _nothingness_. 
+
 🧱 The parts that conform $\color{#8C4}Mathematics$ are denoted $\color{Gold}\text{structural⠀theorems}$, if these are found to exist. One could also argue that there is no need for elemental objects in mathematics, but some may be taken as $\color{Aqua}axioms$ in certain fields.
 
-🪜 The presence of elements can be derived from the attributes that belong to a lower layer of existence (an abstraction layer, such as in understanding a computer) but going down to a fundamental necessary level we can find this level absent of objects. _Nothing_ can have properties, or so to say: absence is one of the properties present in the _nothingness_.
+
 
 ⛏ As such we see that emergent properties are derived from anything and nothing, therefore are both $\color{Gold}essential$ and $\color{Gold}fundamental$.
 
 
 
 
-⛓ Mathematics is __itself__ a structure, and as such is an object of the study of mathematics.
-
-
-
-
 > [!NOTE]
 > ### Recursive Nature:
-> - 🪞 Mathematics can examine itself, making it both a subject and an object of study​​​. Mathematics is itself necessary and essential. Unavoidable.
+> - 🪞 Mathematics is __itself__ a structure. Mathematics can examine itself, making it both a subject and an object of study​​​. Mathematics is itself necessary and essential. Unavoidable.
 
 
 
@@ -120,12 +132,12 @@ width = 200 align="right">](https://youtu.be/JbhBdOfMEPs)
 
 🏷 This is: a number can be a $\color{Red}point$, but is not just a point, or can be a $\color{Cyan}symbol$, but is not the symbol we use for representation, or can be an $\color{Emerald}operation$. A number can be the result of counting, even counting nothingnesses. 
 
-☝🏻 Numbers are operations:    
-✌🏻 The act of counting   
-🤟🏻 The cardinality of the set as counted   
-🖐🏻 Numbers are produced by verbs, functions.
+- ☝🏻 Numbers are operations:    
+- ✌🏻 The act of counting   
+- 🤟🏻 The cardinality of the set as counted   
+- 🖐🏻 Numbers are produced by verbs, functions.
 
-🦶🏻 The core of maths is operations. Steps.
+- 🦶🏻 The core of maths is operations. Steps.
 
 
    <img src="https://drscdn.500px.org/photo/1061252896/m%3D900/v2?sig=5c1c3f0a2adc814c148ebf55b24d0dc0a8087bb0fae20f9a9674ff53f67e8892"
@@ -144,24 +156,17 @@ width= 200 align="right">
 
 
 # 🏕 Math: invented or discovered?
+Mathematics uniquely straddles the line between invention and discovery.
 
-💠 $\color{Aqua}Axioms$ are chosen. With them we invent **systems**.   
+- ## Invention: 
+  - 💠 $\color{Aqua}Axioms$ are chosen. Axioms are the foundational assumptions from which we build entire systems (e.g., Euclidean geometry or set theory). With different axioms we invent different **systems**.   
 
-💍 $\color{Lime}\text{Arithmetics and Logic}$ reveal $\color{RedOrange}inferences$. They are discovered. We call these $\color{RedOrange}results$.
+- ## Discovery:
+  - 💍 Processes like $\color{Lime}\text{Arithmetics and Logic}$ reveal $\color{RedOrange}inferences$. They are discovered. We call these $\color{RedOrange}results$.
 
 💡 In practice, math often feels like both:
 - 💎 We invent a system (like Euclidean Geometry or Set Theory) by picking axioms.
 - 🌈 Once in place, we discover surprising consequences (theorems) we didn’t anticipate.
-
-
-> [!IMPORTANT]  
-> 💡 A puzzle to ponder:  
->  Is $0.999... = 1$?
->  Prove or disprove (carefully!) using your chosen number-system axioms. People can argue about “invention” vs “discovery” for that limit, but under usual arithmetic rules —spoiler alert— it’s equal!
-
-> [!TIP] 
-> You can start with the periodic representation of 1:3 = 0.3333...
-
 
 
 # 🏘 Paradigms & Proof
@@ -170,16 +175,15 @@ width= 200 align="right">
    <img src="https://drscdn.500px.org/photo/1061056341/m%3D900/v2?sig=08c083b1b687ac6b54816c89b08665ba858703f7f3bfefe4f72f48d976c9a32f"
 width= 200 align="right">
 
-🪵 A mathematical theory is the collection of all the facts you can prove from a given set of starting $\color{Aqua}assumptions$.
+🪵  At the heart of mathematics lies the process of logical deduction:
+
+🪵  A mathematical theory is the collection of all the facts you can prove from a given set of starting $\color{Aqua}assumptions$.
 
 🛖 If you can deduce from those axioms to reach a conclusion that wasn’t explicit in them already, that conclusion is called a $\color{RedOrange}theorem$.
 
-🏗 The $\color{Gold}proof$ is the logical argument guaranteeing that if the axioms hold, so does the theorem. The argument used to reach that conclusion. Inspecting the proof allows anyone to verify it.
+🏗 The $\color{Gold}proof$ is the logical argument validating the theorem. The argument used to reach that conclusion. Inspecting the proof allows anyone to verify it.
 
-🏠 Much of modern maths works by adopting a set of $\color{Aqua}axioms$ and seeing what $\color{RedOrange}theorems$ can be proved from them – or sometimes inventing new axioms.
-Assume the $\color{Aqua}axioms$ to prove the $\color{RedOrange}theorems$.
-
-So, what do mathematicians do?
+🏠 So, what do mathematicians do?
 1. Assume axioms.
 2. Prove theorems.
 3. Possibly invent new axioms if needed (e.g., the Axiom of Choice in Set Theory).
@@ -187,21 +191,23 @@ So, what do mathematicians do?
 > [!]NOTE
 > A puzzle to ponder:
 > Russell’s Paradox:
-> “Does the set of all sets that do not contain themselves… contain itself?” Try to see how something as innocent as “the set of all sets” can lead to contradictions.
+> “Does the set of all sets that do not contain themselves… contain itself?” Try to see how something as innocent as “the set of all sets” can lead to paradoxes (contradictions).
 > This puzzle forced mathematicians to refine the axioms of set theory.
 
 
 # 🛠 Why Emergence?
 
-🔦 You note that “Math studies how objects interact and form larger entities,” and “any phenomenon might map to some math structure.” This leads to:
-
-🪔  Recursive Nature: Math can study itself, producing fields like Mathematical Logic, Model Theory, and Metamathematics.
-🕯️ Layers of Abstraction: We start from “counting apples,” then formalize to “integers,” then discover new realms like “negative numbers,” “fractions,” and “infinities”—all from an initial drive to count or compare.
+🔦 Math studies how objects interact and form larger entities, and any phenomenon might map to some math structure. This leads to:
+- 🪔  Recursive Nature: 
+  - Math can study itself, producing fields like Mathematical Logic, Model Theory, and Metamathematics.
+- 🕯️ Layers of Abstraction: 
+  - We begin with simple acts, like “counting apples”. 
+  - Then formalize these to “integers”.
+  - Then extend into new conceptual realms like “negative numbers,” “fractions,” and “infinities”
+  — All from an initial drive to count and compare.
 
 > [!]IMPORTANT   
-> A puzzle to ponder:    
-> “The House from LEGO” Paradox   
-> When you assemble LEGO bricks into a house, where exactly does the house exist? Disassemble the bricks and the “house” vanishes. This is an analogy for emergent structures: the “house” emerges from how the bricks are arranged, yet has no independent existence beyond them.
+> When you assemble LEGO bricks into a house, where exactly does the house exist? Disassemble the bricks and the “house” vanishes. This is an analogy for emergent structures: the “house” emerges from how the bricks are arranged, yet has no independent existence beyond them. This illustrates how emergent structures, while they have distinct properties, are not independent of their components.
 
 ![When you put the lego pieces back, where does the house go?](https://imgs.xkcd.com/comics/lego.png)
 
@@ -232,10 +238,10 @@ If you want to investigate these next topics now, you may find some surprising i
 
 # 🌱 Roots and Branches
 
-Mathematics, from the fundamentals up, is a living tree! Roots growing deeper into axioms and philosophy, branches spreading outward into new theories and practical discoveries.
+Mathematics, from the fundamentals up, is a living tree. Roots growing deeper into axioms and philosophy, branches spreading outward into new theories and practical discoveries.
 
 > $\color{#009900}\text{“We are what we repeatedly do.”}$     
-> – Attributed to Aristotle (though ironically, not found in his works… but let’s call it an emergent quote!)
+> – Attributed to Aristotle 
 
 
 > [!TIP]
