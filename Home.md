@@ -245,12 +245,6 @@ Uncertainty
 ### 🫐 Graph & Dynamic Programming
 - 🫐 Shortest path, scheduling or partition puzzles.
 
-# 17. 🍈 Programming & Optimization
-
-### 🍒 Applied Computation
-- 🍒 “Traveling Salesman” route puzzles, integer linear programming “diet problem.”
-### 🍑 Heuristics & Metaheuristics
-- 🍑 Genetic algorithms that find solutions, local minima traps.
 
 
 
