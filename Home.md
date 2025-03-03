@@ -204,15 +204,6 @@ Uncertainty
 ### 🍐 Galois Theory & More
 - 🍐 The unsolvable angle-trisection puzzle, building finite fields.
 
-# 12. 🍊 Linear Algebra
-
-### 🍋 Matrices, Vectors, Linear Transformations
-- 🍋 “Solve the matrix,” transformations in 2D/3D, cryptography ciphers.
-
-### 🍋‍🟩 Eigenvalues & Eigenvectors
-- 🍋‍🟩“Population growth”, or Markov chain re-interpreted.
-
-### 🥝 Linear Systems
 
 
 
