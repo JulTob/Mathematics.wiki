@@ -1,3 +1,18 @@
+
+# 🀄️ Discrete Mathematics
+
+### 🤖 Combinatorics & Counting
+- 🤖 Counting paths in a grid, binomial coefficients challenges.
+
+### 🪢 Graph Theory
+- 🪢 “Seven Bridges of Königsberg”, Euler circuits, coloring puzzles.
+
+### 🌗 Logic Circuits & Boolean Algebra
+- 🌘 Minimal logic gates to achieve a certain output.
+
+
+
+
 Mapas y coloraciones 
 Permutaciones Variaciones y Combinatoria
 
