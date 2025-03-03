@@ -1,3 +1,10 @@
+#  🦋 Chaos Theory
+
+### 🐞 Sensitive Dependence on Initial Conditions
+- Double pendulum “chaos”, logistic maps.
+### 🐌 Fractals
+- Visual fractal geometry, infinite perimeter but finite area illusions.
+
 # Chaos Theory
 
 📕 Chaos theory describes systems that, despite being deterministic (meaning they follow precise mathematical rules) exhibit behavior that appears unpredictable. These systems are governed by differential equations, yet their long-term evolution is highly sensitive to initial conditions. This property, commonly known as the butterfly effect, suggests that minute differences in initial states can lead to vastly different outcomes.
