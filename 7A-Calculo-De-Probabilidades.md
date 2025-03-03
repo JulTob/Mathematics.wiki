@@ -1,3 +1,16 @@
+# 🃏 Probability & Statistics
+Uncertainty
+
+### ♠️ Basic Probability, Combinatorics
+- ♠️ The hidden order in randomness.
+### ♣️ Distributions & Data
+- ♣️ Extracting truth from numbers.
+###  ♥️ Stochastic Processes
+- ♥️ Markov chain puzzles, random walks, gambler’s ruin scenarios.
+### ♦️ Bayesian Statistics
+- ♦️ Updating beliefs with evidence.
+
+***
 
 
 ### 1. **Random Experience** (La experiencia del azar)
