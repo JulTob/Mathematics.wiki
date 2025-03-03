@@ -189,13 +189,6 @@ Uncertainty
 ###  ⛅️ Cryptography
 - ⛅️ RSA-based puzzles, code-breaking challenges.
 
-# 10. 🌬️ Induction & Proof Techniques
-
-### 💧 Mathematical Induction
-- 💧 Prove formulas for sums, or recursion patterns.
-### ☔️ Proof by Contradiction, Construction, etc.
-- ☔️ “A rope-and-nails” style logic puzzle, “infinite descent.”
-
 
 
 
