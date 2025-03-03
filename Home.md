@@ -133,18 +133,6 @@ How one thing becomes another.
 ### 🌡️ Graphing & Behavior
 Understanding the dance of variables.
 
-# 6. 📊Calculus
-> Discovered by Gottfried Leibniz and Isaac Newton.
-
-### 📊 Differentiation & Integration
-- 🎢 Concerned with change, rates, accumulation, and optimization. 
-- ⛰️ The two main concepts are differentiation (rates of change) and integration (accumulation).
-### 📉 Infinite Sequences & Series
-- Convergence–divergence
-
-### 📋 Advanced Analysis (Real & Complex)
-- Strange integrals, contour-integration, fractals in the complex plane.
-
 
 
 
