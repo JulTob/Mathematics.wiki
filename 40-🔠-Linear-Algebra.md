@@ -1,5 +1,15 @@
 [<img src="https://img.youtube.com/vi/ORcMsKGzW3s/0.jpg"
 width = 200 align="right">](https://youtu.be/ORcMsKGzW3s)
+# 🍊 Linear Algebra
+
+### 🍋 Matrices, Vectors, Linear Transformations
+- 🍋 “Solve the matrix,” transformations in 2D/3D, cryptography ciphers.
+
+### 🍋‍🟩 Eigenvalues & Eigenvectors
+- 🍋‍🟩“Population growth”, or Markov chain re-interpreted.
+
+### 🥝 Linear Systems
+
 
 # Linearity: When Stuff Scales Nicely
 
