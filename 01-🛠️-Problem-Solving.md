@@ -12,30 +12,35 @@ width= 200 align="right">
 
 
 
-📕 Math is $\color{gray}\text{The art of turning the universe into a solvable puzzle.}$ Many of our math problems, such as life, tend to break down into steps:
+📕 Math is $\color{gray}\text{The art of turning the universe into a solvable puzzle.}$ Many of our math problems, such as life, tend to break down into two steps:
+1. ###  ✒️ Modeling: 
+  - Simplify and capture reality within a clear, abstract framework. 
+2. ### 📐 Computation:
+  - Develop algorithms and methods to find solutions within that framework.
 
-* ✒️ We model the messy real world into a simplified framework.
-* 📐 We compute solutions within that framework.
 
 # 1️⃣ Modelling
 
-📗 The process where we take the messy, chaotic real world and force it to make sense:
+📗 Modeling is the process of taking chaotic real-world situations and distilling them into precise mathematical representations. This step involves two major actions:
+- 📝 Express the situation 
+  - Use formulas and symbols to capture the essence of the problem.  
 
-- 📝 Express the situation with formulas 
+- 🫀=♥️ Represent with analogous Systems.
+  - 🩻 The new system is valid if it mirrors some key relationships, mapping the original scenario onto a simplified model.
 
-- 🫀=♥️ Represent with the use of analogous Systems.
-  - 🩻 The new system is valid if it mirrors some key aspects of the original. But only at those aspect.
-<details><summary>📒</summary>
+<details><summary>📒 Example: The Zookeeper Problem </summary>
 🧩 Modeling
 
-A zookeeper wants to separate animals into enclosures so that no predators are with potential prey.   
-How do we “encode” which species can’t coexist?
+Imagine a zookeeper who needs to separate animals into enclosures so that no predator is placed with its prey. To “encode” which species can’t coexist, we can model the situation as a graph coloring problem.
 
 <details>
 <summary>SOLUTION:</summary> 
+- Modeling Insight:
+  - Represent each species as a node.
+  - Draw a red edge between two nodes if the corresponding species should not be together.
 
-This becomes a graph coloring problem (predator-prey pairs = edges).
 By modeling it as a graph, we simplify real-life complexities into edges/nodes, then search for colorings to separate them.
+
 ```mermaid
 ---
 config:
@@ -60,6 +65,13 @@ flowchart TD
 
     G ==x Z
     linkStyle 0,1,2,3,4,5,6 stroke: tomato
+
+    classDef E1 fill:#500,stroke:#A00,stroke-width:2px;
+    class L,G E1
+    classDef E2 fill:#050,stroke:#0A0,stroke-width:2px;
+    class Z,T,P E2
+    classDef E3 fill:#005,stroke:#00A,stroke-width:2px;
+    class C E3
 ```
 
 </details>
@@ -70,20 +82,18 @@ flowchart TD
 
 #  2️⃣ Computation 
 
-🗝️ Once we have a system of relations (or equations, or a graph, or a set of conditions), we try finding the solving algorithm(s).
+🗝️ Once we have a model (of relations, or equations, or a graph, or a set of conditions...), we try finding the solving algorithm(s).
 
 🔑 Algorithms are the sequence of instructions to execute to find the solution.
 
 🔗 Algorithms are considered better when they have speed (less steps) ⚡ and precision (a more accurate answer) 🔍. 
 
-<details><summary>📒</summary>
-As you are working at a logistics company that delivers packages, you’re given a list of cities and travel-times between available airports. You should use it to design the new delivery route of your only plane. You need the fastest plane route visiting all the cities, and finishing where you started. 
+<details><summary>📒 Example: The Traveling Salesman Problem (TSP)</summary>
+Consider a logistics company that must design an optimal delivery route for its only plane. Given a list of cities and the travel times between them, the task is to find the fastest route that visits all cities and returns to the start (a Hamiltonian cycle).
 
 This is famously the Traveling Salesman Problem.
 
-QUESTION: What is the least time you need to visit all of them and be back to your starting point? (this is called a Hamiltonian Cycle) 
-
-Modeling: Represent each city as a node, roads as edges with distances.
+Modeling: Represent each city as a node, routes as edges with distances.
 
 Computation: Searching for a minimal route can be done with approximate or exact algorithms.
 
