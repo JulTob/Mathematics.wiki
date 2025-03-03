@@ -214,14 +214,7 @@ Uncertainty
 
 ### 🥝 Linear Systems
 
-# 13. 🍩 Topology
-> The study of spaces.
 
-### 🫖 Continuous Deformations, Surfaces
-- 🫖 Möbius strip manipulations, coffee-cup-and-doughnut.
-
-### 🥨 Knot Theory
-- 🥨 “Untangling” or counting different knots.
 
 
 
