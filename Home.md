@@ -180,15 +180,6 @@ Uncertainty
 
 
 
-# 9. ⭐️ Number Theory
-
-###  🌟 Prime Numbers, Divisibility, Modular Arithmetic
-- 🌟 “Find the remainder”, prime-factoring hunts.
-### ✨ Diophantine Equations
-- ✨ “Find integer solutions” to tricky equations.
-###  ⛅️ Cryptography
-- ⛅️ RSA-based puzzles, code-breaking challenges.
-
 
 
 
