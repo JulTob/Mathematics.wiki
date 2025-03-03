@@ -196,13 +196,7 @@ Uncertainty
 ### ☔️ Proof by Contradiction, Construction, etc.
 - ☔️ “A rope-and-nails” style logic puzzle, “infinite descent.”
 
-# 11. 🍏 Abstract Algebra
 
-### 🍎 Groups, Rings, Fields
-- 🍎 “Rubik’s Cube group,” symmetries of a shape, modular arithmetic ring puzzles.
-
-### 🍐 Galois Theory & More
-- 🍐 The unsolvable angle-trisection puzzle, building finite fields.
 
 
 
