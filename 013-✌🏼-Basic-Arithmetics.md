@@ -1,7 +1,9 @@
 
 
-> Nature's great book is written in mathematical symbols.      
-> ❦ $\text{Galileo Galilei}$
+> $\color{#793}\text{Nature's great book }$
+> $\color{#793}\text{ is written in }$
+> $\color{#793}\text{mathematical symbols. }$    
+> $\color{#793}\text{❦ Galileo Galilei}$
 
 # 🏵 [Counting](https://github.com/JulTob/Mathematics/wiki/0.3.-%E2%9C%8C%F0%9F%8F%BC-Basic-Arithmetics#counting) 
 
@@ -11,13 +13,15 @@ width= 200 align="right">
 ⚜️ $\color{Gold}Counting$
  is the most basic operation in mathematics, and it all begins with understanding the concept of a successor:. 
 Each number has a 
-$\color{Gold}next$ $\color{Gold}number$ 
+$\color{Gold}\text{next number}$ 
 associated. This _next number_ its his 
 $\color{Gold}successor$.
 
-⚜️ We $\color{Silver}represent$ numbers with $\color{LightBlue}symbols$ that refer to the 
+⚜️ The **inverse** of the $\color{Gold}successor$, that is the answer to the question _"Which number is_ $n$ _a successor of?"_ is called the $\color{Gold}predecessor$. For example, the predecessor of 5 is 4.
+
+⚜️ We $\color{Silver}represent$ numbers with $\color{LightBlue}symbols$ that refer to bothe the 
 $\color{Pink}quantities$ 
-or 
+and 
 $\color{PaleGreen}iterations$
 in the succession:
 
@@ -36,9 +40,7 @@ in the succession:
 
 ⚜️ After the symbol `9` we use the combination of symbols `10` that represents the succeeding quantity, which combines **1** quantity of tens and **0** quantities of units. 
 
-⚜️ This process is called ___positional notation___. 
-
-⚜️ The symbols in [base](https://github.com/JulTob/Mathematics/wiki/0121%E2%9C%8C%F0%9F%8F%BC-Number-bases) ten follow the same pattern as above, but each $\color{LightBlue}position$ to the left increases by 10, the $\color{LightSkyBlue}base$ quantity for how much a position represents, the most right symbol representing __units__, the next __tens__, the next __hundreds__, the next __thousands__...
+⚜️ This is the essence of positional notation, which underlies our standard number system and the various bases discussed on earlier pages.
 
 ```Ada
 10 🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴 := 🟡
@@ -53,7 +55,8 @@ in the succession:
 125 🟢🟡🟡🔴🔴🔴🔴🔴
 ```
 
-⚜️ The **inverse** of the $\color{Gold}successor$, that is the answer to the question _"Which number is_ $n$ _a successor of?"_ is called the $\color{Gold}predecessor$. For example, the predecessor of 5 is 4.
+
+
 
 
 # 🏵 Addition & Substraction
@@ -66,17 +69,18 @@ align="right">](https://youtu.be/rV7WjNWHOsI)
 
 ## 🔰 Addition 
 ```math
-\color{#666}
+\color{#7A2}
 \text{Addition means combining two quantities.}
 ```
 
-⚜️ To 
+⚜️ $\color{Gold}Addition$ is combining two quantities. To 
 $\color{Gold}Add$
 means to make a set of elements (say, apples) with the element of two different sets.  
 Just like putting apples from two bags altogether in another bag, we can count the resulting apples to see that they are added together following the arithmetic rules of addition.
 
 > Add: Join, Advance, Aggregate.  
 > Addend: Any of the two numbers to be added.
+> Sum: The result of the addition.
 
 ```mermaid
 ---
@@ -118,11 +122,11 @@ style id5 fill:#330,stroke:#550,stroke-width:2px
 ```
 
 
-Addition models a certain behavior of things. If you have two boxes filled with the same kind of _stuff_ (technical term: _stuff_), and you pour them into a bigger box, the amount of stuff doesn’t disappear or grow, it just adds up.
+Addition models a certain behavior of things. If you have two boxes filled with the same kind of object, and you pour them into a bigger box, the amount of stuff doesn’t disappear or grow, it just adds up.
 
 ### ♦️ Associative property
 
-The way you group numbers doesn't change the result of addition.
+The way you group numbers doesn't change the sum.
 
 ```math
 \color{Pink}
@@ -175,7 +179,7 @@ BC --->|+a| ABC
 ```
 
 ### ♦️ Commutative property
-The order of the numbers doesn’t affect the sum.
+The order in which numbers are added does not change the sum.
 ```math 
 \color{Pink}
 𝑎﹢𝑏＝𝑏﹢𝑎 
@@ -215,6 +219,9 @@ Have you ever had a group project where one partner does absolutely nothing? Wel
 This  lazy number is the **zero**: '0'
 
 When in addition, zero is called the $\color{gold}\text{Neutral Element}$. For he is absolutely neutral, and therefor doesn't change the outcome.
+```math
+a + 0 = a
+```
 
 ```mermaid
 ---
@@ -273,18 +280,17 @@ alt="Maths"
 width = 200
 align="right">](https://youtu.be/3-5DKCLJspM)
 
-⚜️ Negative numbers are values less than zero, representing the additive inverse of positive numbers. They measure a distance from zero but in the opposite direction.
-
+⚜️ Negative numbers are values less than zero, representing the additive inverse of positive numbers. They measure a distance from zero but in the opposite direction. 
 
 ```math
 \color{Silver}
 a + a̚ = 0
 ```
-⚜️ The negation symbol $(\text{\color{red}¬})$ indicates a negative value. It differs from subtraction, as negation creates a new entity (a negative number) not an operation between two positive elements.
+⚜️ The negation symbol $(\text{\color{red}¬})$ indicates a negative value. It differs from subtraction, as negation creates a new entity (a negative number) not an operation between two positive elements. In practical terms, think of subtraction as debt.
 
 ⚜️ Historically, mathematicians were skeptical of negative numbers, considering them fictitious. Today, they are recognized as essential and opposite counterparts to positive numbers.
 
-⚜️ As an example, a friend is opening a business: a Drinks Factory! He makes Soda, Pop, and Coke. My friend spends €1 per soda, but wants to sell for €0.50:
+⚜️ For example, a friend is opening a business: a Drinks Factory! He makes Soda, Pop, and Coke. My friend spends €1 per soda, but wants to sell for €0.50:
 ```math
 \text{\color{gold}profit} = \text{\color{green}Selling Price} - \text{\color{red}Cost Price}
 ```
@@ -317,7 +323,7 @@ width= 200 align="right">
 ⚜️ We call the reiterated addition of a quantity 
 $\color{Gold}multiplication$.
 
-⚜️ $\color{Gold}Multiplication$. is essentially **repeated addition**. Instead of adding the same number over and over again, we multiply. For example, **3 × 4** means adding **3** four times:  $3 + 3 + 3 + 3 = 3·4 = 12$.
+⚜️ $\color{Gold}Multiplication$. is essentially **repeated addition**. Instead of adding the same number over and over again, we multiply. For example, $\color{silver}3×4$ means adding $3$ four times:  $\color{silver}3 + 3 + 3 + 3 = 3·4 = 12$.
 
 
 
@@ -367,10 +373,10 @@ config:
 
 ---
 xychart-beta
-    title "Linear Growth"
+    title "Linear Growth x2"
     x-axis "x" [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 ]
- y-axis "y" 0 --> 15
-    line [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 ]
+ y-axis "y" 0 --> 30
+    line [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30 ]
 ```
 
 
@@ -561,11 +567,17 @@ align="right">](https://youtu.be/AkWtUOwlUgs)
 ⚜️ We use the positional notation to represent quantities that grow by a factor from the base.  
 
 ⚜️ We sometimes use _Scientific Notation_ for very large (or very small) numbers. They are expressed as a product of a number between 1 and 10 and a power of 10. This is, we use a small number followed by the **Order** of the quantity. expressed as a product of a number between 1 and 10 and a power of 10. This means: what is the power of ten we are working over? For example
-```Ada
-1E1 = 1
-2E3 = 20
-3E4 = 3000
-5E-6 = 0.000005
+```math
+aEb ⟺ a·⏨b
+```
+
+```math
+\begin{matrix}
+1E1 = 1 \\
+2E3 = 20 \\
+3E4 = 3000 \\
+5E-6 = 0.000005 \\
+\end{matrix}
 ```
 ```math
 3·10^9 = 3.000.000.000
@@ -652,6 +664,21 @@ width= 200  align="right">
 ⚜️ A quantity can be deconstructed in its parts, to which we then apply the _transformation_ of the __multiplication__, and then reconstruct together.
 
 
+
+```math
+24 x 52
+\begin{matrix}
+   & 50 & 2  \\
+⨯  &  - & -   \\
+20 & 1 000 & 40 \\
+4  & 200 & 8    \\
+= & = & = \\
+1248
+
+\end{matrix}
+```
+
+
 <img src="https://media0.giphy.com/media/toYOJrA2qyNnn0nBit/giphy.gif?cid=790b76113c1d411b119bae62ba21020151bf0c6824ff5a11&rid=giphy.gif&ct=g"
 alt="Math" width= 200 align="right">
 
@@ -665,8 +692,6 @@ src="https://img.youtube.com/vi/s1Ly3cX4yHc/maxresdefault.jpg"
 alt="Maths" 
 width = 200
 align="right">](https://youtu.be/s1Ly3cX4yHc)
-
-
 
 
 
@@ -737,7 +762,7 @@ align="right">](https://youtu.be/y_f7c3ztFrI)
 4. Addition & Subtraction
 
 
-
+This hierarchical order ensures consistency and precision in calculations.
 
 
 # 🏵 Absolute Value
@@ -750,7 +775,9 @@ align="right">](https://youtu.be/Wirk4o3FHPA)
 
 ⚜️ The absolute value represents the distance of a number from zero on the number line and is always positive or zero.
 
-
+```math
+∣a∣≥0
+```
 
 
 
@@ -759,7 +786,8 @@ align="right">](https://youtu.be/Wirk4o3FHPA)
 
 # Code
 
-You can [try coding](https://www.tutorialspoint.com/compile_ada_online.php) your own mathematical programs with these code samples:
+You can try coding your own mathematical programs with these [code samples](https://www.tutorialspoint.com/compile_ada_online.php) .
 
 
-
+----
+By mastering these fundamental operations—from counting and addition to the complexities of long division—you build upon the precise language of logic and standard notation introduced in previous pages. This structured approach turns abstract numerical ideas into a robust, interconnected system that underpins all of mathematics.
