@@ -1,4 +1,7 @@
 
+> If you go through life learning and being curious, you might be changed by what you learn. And what you think you know might come apart.
+> - Sartre
+
 
 
 ## 🔢 **Number Bases: How We Count and Name Numbers**
