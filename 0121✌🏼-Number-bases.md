@@ -7,9 +7,9 @@
 > $\color{#784}\text{ might come apart.}$
 > > $\color{#784}\text{Sartre}$
 
+Mathematics isn’t just about a fixed set of symbols—it’s about the diverse ways we represent and communicate ideas. Just as our logical language builds precise theories, our choice of number base is a tool to systematize counting.
 
-
-## 🔢 **Number Bases: How We Count and Name Numbers**
+# 🔢 **Number Bases: How We Count and Name Numbers**
 
 🌍 The world of counting can be wild, especially when you realize that numbers can be represented in all sorts of ways. The most efficient way to **systematize counting** is by using something called a **base**. 
 
@@ -17,23 +17,22 @@
 
 > ❗️ Don't write 'base 10'! Every base is base "10"!
 
-### 🚀 **What is a Base?**
+## 🚀 What is a Base?
 
-♻️ A **number base** simply determines **how many unique digits** we use before "rolling over" and starting again, but adding one more place to the left. In base ten (the one we use daily), we have **ten digits**: `0`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`. When we hit ten, we start back at `0`, but add a **1** to the left: `10`
+♻️ A **number base** simply determines **how many unique digits** we use before "rolling over" and starting again, but adding an extra digit to the left. In base ten (the one we use daily), we have **ten digits**: `0`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`. When we hit ten, we start back at `0`, but add a **1** to the left: `10`.   
+This method of “rolling over” is fundamental to all number bases.
+
+> [!NOTE]
+> When discussing different bases, remember that every base uses its own complete “alphabet” of digits.
 
 ---
 
-### 👣 **Counting in a Different Base: Base 2**
+### 👣 Counting in a Different Base: Base 2
 
 🖥️ Now, imagine you only had **two digits**: $0$ and $1$. What do you do when you run out of digits? You roll over, of course! This is the idea behind **base 2**, also known as **binary**, the language of computers.
 
 🔳 In **binary**, every time you reach $2$, you start back at $0$ and add a $1$ to the left. So, $2$ in binary is written as $10$, because you've "rolled over" after reaching $1$.
 
----
-
-### 🧑‍💻 **The Binary System**: The Language of Computers
-
-▪️ In **binary** (base 2), the digits are limited to 0 and 1. Here’s how counting works:
 
 - ▪️ **1 in binary** = 1  
 - ▪️▫️ **2 in binary** = 10 (one 2, no 1s)  
@@ -42,8 +41,12 @@
 - ▪️▫️▪️ **5 in binary** = 101 (one 4, no 2s, one 1)
 
 🔲 Notice how it’s all about powers of 2. 
+> ###  Place values: 
+> Just as decimal uses powers of 10 (1, 10, 100, …), binary uses powers of 2 (1, 2, 4, 8, …).
 
-🔌 Binary is the foundation of digital systems because computers think in **on/off switches**, much like how binary numbers toggle between 1 and 0.
+🔌 Binary is the foundation of digital systems because computers _think_ in **on/off switches**, much like how binary numbers toggle between 1 and 0.
+
+This mirrors our earlier discussions on the precision of standard notation and logical structure! The binary system is a perfect example of how a simple set of rules can underlie complex digital operations.
 
 ---
 
