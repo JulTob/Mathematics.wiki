@@ -175,6 +175,8 @@ procedure Traveling_Salesman is
 
    -- 2. Define "Infinity" for Unreachable Paths
    Infinity : constant Integer := 10_000;
+      -- A large number representing "unreachable"
+
 
    -- 3. Define the Distance Matrix (Graph Representation)
    type Distance_Matrix_Type is array (City_Index, City_Index) of Integer;
@@ -332,13 +334,14 @@ end Traveling_Salesman;
     📎 These are the elements that don't change during the game. Sometimes it's trivial, but at some instances it can be crucial to understand where are our foundations. 
 
   - ### 🔴 Choices ${\color{Red} (Parameters)}$
-    📍 These are the things we have control over (the knobs we can turn). 
+    📍 These are the things we have control over: the knobs we can turn. 
 
   - ### 🔴 Changes ${\color{Red} (Variables)}$
-    📐 These are what fluctuate. Changes that can happen during the game.
+    📐 These are what fluctuate. Modifications that can happen during the game.
 
   - ### 🔴 Chance  ${\color{Red} (Random Variables)}$
-    🎲 The unpredictable. The dice rolls of the universe. Like stock prices, moods, or whether your cat will sit in the box or outside it.
+    🎲 The unpredictable. Elements representing uncertainty, like dice rolls or stock prices.
+
 
 - ## 🟪 Abstract the Elements
 
@@ -375,10 +378,10 @@ end Traveling_Salesman;
   - ### 🔵 Identify the type of equations 
     🔎 The way terms relate can be of some already known type. The ways we can solve the problem may be written somewhere out there, and there is no shame on getting help for it.
     > If I have seen further than others, it is because I have stood on the shoulders of giants. 
-    > 📚 $Isaac$ $Newton$
+    > - 📚 $\color{#A00}\text{Isaac Newton}$
 
 - ## 🟩 Spot the **knowns** and **unknowns**
-  - 🟢 Here, we become Sherlock Holmes 🕵️, finding out what pieces we have: the knowns; and what we’re still looking for: the unknowns. We may clarify, like a detective does, information about what is yet to be determined.
+  - 🟢 Like a detective, list the facts you have and what you need to uncover. 🕵️ Finding out what pieces we have: the knowns; and what we’re still looking for: the unknowns. We may clarify, like a detective does, information about what is yet to be determined.
 
 - ## 🟨 Recognize the familiar 
   - 🟡 Does this looks like that problem you solved already? 
@@ -388,7 +391,7 @@ end Traveling_Salesman;
   
 
 - ## 🟧 Try special cases
-  - 🟠 Sometimes you have to play with toy versions of the problem to get insights. It's like practicing guitar scales before shredding a solo 🎸.  
+  - 🟠 Sometimes you have to play with toy versions of the problem to get insights. It's practicing guitar scales before shredding a solo 🎸.  
   - 🟠 Try different values for the variables, look for other models that may be similar somehow, determine a simpler version of the algorithm.
 
 - ## 🟥 Find patterns
@@ -409,17 +412,18 @@ end Traveling_Salesman;
   🔵 Break the problem into smaller, manageable chunks. If you can’t solve the whole puzzle, maybe you can solve one piece at a time 🧩.
 
 - ## 🟩 Work backwards 
+  - 🟢 Try to Reverse Engineer the problem.
   - 🟢 Pretend you’ve already solved the problem and work your way back. This can be surprisingly effective (and is basically how detectives work in movies 🕶️).
   - 🟢 Do you know ONE solution to the problem? Try reasoning why that's a solution.
 
 - ## 🟨 Intermediary goals
-  - 🟡 Set checkpoints 🏁—because no one climbs a mountain 🏔️ all at once. Break the problem into smaller milestones.
+  - 🟡 Set checkpoints 🏁, because no one climbs a mountain 🏔️ all at once. Break the problem into smaller milestones.
 
 - ## 🟧 Indirect reasoning
   Think outside the box 📦, or even better, think as if there is no box 🥄🕶️.
 
 - ## 🟥 Induction
-  🔴 Look at specific cases and ask, “What happens if we do this in general?” Try figuring out the rules of the universe from one drop of water 💧.
+  - 🔴 Look at specific cases and ask, “What happens if we do this in general?” Try figuring out the rules of the universe from one drop of water 💧.
 
 - ## 🟫 Confirm Answers 
   The moment of truth:
@@ -436,19 +440,20 @@ end Traveling_Salesman;
 
 # ⬛ How to self-explain
 To improve your understanding of a proof, there is a series of techniques
-you should apply.
-After reading each line:
-• Try to identify and elaborate the main ideas in the proof.
-• Attempt to explain each line in terms of previous ideas. These may be ideas
-from the information in the proof, ideas from previous theorems/proofs,
+you should apply.     
+
+- After reading each line:
+  • Try to identify and elaborate the main ideas in the proof.
+  • Attempt to explain each line in terms of previous ideas. These may be ideas from the information in the proof, ideas from previous theorems/proofs,
 or ideas from your own prior knowledge of the topic area.
-• Consider any questions that arise if new information contradicts your
+  • Consider any questions that arise if new information contradicts your
 current understanding.
 Before proceeding to the next line of the proof you should ask yourself
 the following:
-• Do I understand the ideas used in that line?
+• Do I understand the ideas used in that line? 
 • Do I understand why those ideas have been used?
 • How do those ideas link to other ideas in the proof, other theorems, or
 prior knowledge that I may have?
 • Does the self-explanation I have generated help to answer the questions
 that I am asking?
+By engaging in self-explanation, you deepen your understanding and ensure that every step in a proof is clear and justified.
