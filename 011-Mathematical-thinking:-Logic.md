@@ -20,7 +20,6 @@
     - 🔖 This sentence means that a particular object ($\color{red}a$) possesses some specific characteristic or property $\color{gold}P$.
 
     - $\color{red}a$: $\color{gold}P$
-    - $\color{red}a$| $\color{gold}P$
     - $\color{red}a$ is $\color{gold}P$
     - $\color{gold}P({\color{red}a})$
     > 🐱 The $\color{red}cat$ is $\color{gold}fluffy$
