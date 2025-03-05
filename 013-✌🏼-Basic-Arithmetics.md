@@ -666,7 +666,7 @@ width= 200  align="right">
 
 
 ```math
-24 x 52
+24 x 52 = 
 \begin{matrix}
    & 50 & 2  \\
 ⨯  &  - & -   \\
