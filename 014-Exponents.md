@@ -57,6 +57,8 @@ x^n = \underbrace{ x·x...x} _{n-times}
 
 ⚜️ When talking $\color{red}natural$ exponents, think of it like a **multiplier on repeat**, the base number just keeps getting stacked!
 
+⚜️ This is the most intuitive definition. However, this alone doesn’t explain what happens when exponents are **fractional**, **irrational**, or **even complex**.
+
 ```math 
 \color{#FF0F80}4^3 = 4 ⨯ 4 ⨯ 4 = 64
 ```
@@ -171,6 +173,9 @@ For example
 
 Radicals, or **roots**, provide the inverse operation to exponentiation.
 
+For this purpose, we want consistency! If $(x^2)$ means “multiply $(x)$ by itself twice,” then $(x^{\tfrac12})$ should represent the operation that “undoes” squaring—namely, taking the square root. By extension, $\(x^{\tfrac{m}{n}}\)$ represents “the $\(n\)$-th root of $\(x^m\)$.”
+
+
 - The **nth root** of $a$ is the number $b$ such that $b^n = a$.
 ```math
   \color{#FE4E00}
@@ -201,28 +206,32 @@ Radicals, or **roots**, provide the inverse operation to exponentiation.
 
 ```math
 \color{#E67F0D}
+\text{Power of a Power: }
 {(x^{m})}^{n} =x^{m\cdot n}
 ```
 
 ```math
 \color{#FE4E00}
+\text{Negative Exponents: }
 {x}^{-n} = ẍ^{n} = \frac{1}{{x}^{n}}
-
 ```
 
 ```math
 \color{#E9190F}
+\text{Distributing Over Multiplication: }
 {(xy)}^{n} = x^{n}y^{n}
 
 ```
 
 ```math
 \color{#FF0F80}
+\text{Distributing Over Division: }
 {(\frac{x}{y})}^{n} = \frac {x^{n}}{y^{n}}
 ```
 
 ```math
 \color{#E9190F}
+\text{Radicals: }
 \sqrt[n]{x} = x^{\frac{1}{n}}
 ```
 
@@ -263,7 +272,7 @@ xychart-beta
 ## **Interpreting Exponential Growth**
 Now, what happens when we use **a fixed number raised to a variable exponent**?
 
-Take, for example:
+For truly explosive growth, consider \(2^x\), where doubling at each step leads to dramatically higher numbers in short order. 
 
 $$
 2^x
