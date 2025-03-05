@@ -79,7 +79,7 @@ print(fibonacci(10))
 
 🪜 An $\color{8B3}text{Abstraction layer}$ is the conceptualization of a set of elements that conform an estructure without considering the building blocks of these elements. As one would conceptualize a wall as a set of bricks, without worrying if those bricks are ceramic or concrete. What determines a wall is not only the bricks, but their position and the binds of the mortar that ties them together.
 
-🪜 The presence of elements can be derived from the attributes that belong to a lower layer of existence: an Abstraction Layer. A brick is itself a concrete shape of the ceramic elements. Going down to a fundamental necessary level we can find endless layers, or theoretically find this level absent of objects. _Nothing_ can have [properties](A Universe from Nothing), or so to say: absence is one of the properties present in the _nothingness_. 
+🪜 The presence of elements can be derived from the attributes that belong to a lower layer of existence: an Abstraction Layer. A brick is itself a concrete shape of the ceramic elements. Going down to a fundamental necessary level we can find endless layers, or theoretically find this level absent of objects. _Nothing_ can have [properties](https://en.wikipedia.org/wiki/A_Universe_from_Nothing), or so to say: absence is one of the properties present in the _nothingness_. 
 
 🧱 The parts that conform $\color{#8C4}Mathematics$ are denoted $\color{Gold}\text{structural⠀theorems}$, if these are found to exist. One could also argue that there is no need for elemental objects in mathematics, but some may be taken as $\color{Aqua}axioms$ in certain fields.
 
@@ -206,7 +206,7 @@ width= 200 align="right">
   - Then extend into new conceptual realms like “negative numbers,” “fractions,” and “infinities”
   — All from an initial drive to count and compare.
 
-> [!]IMPORTANT   
+> [!IMPORTANT]   
 > When you assemble LEGO bricks into a house, where exactly does the house exist? Disassemble the bricks and the “house” vanishes. This is an analogy for emergent structures: the “house” emerges from how the bricks are arranged, yet has no independent existence beyond them. This illustrates how emergent structures, while they have distinct properties, are not independent of their components.
 
 ![When you put the lego pieces back, where does the house go?](https://imgs.xkcd.com/comics/lego.png)
