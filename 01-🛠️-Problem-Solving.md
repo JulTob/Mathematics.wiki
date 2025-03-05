@@ -377,8 +377,10 @@ end Traveling_Salesman;
 
   - ### 🔵 Identify the type of equations 
     🔎 The way terms relate can be of some already known type. The ways we can solve the problem may be written somewhere out there, and there is no shame on getting help for it.
-    > If I have seen further than others, it is because I have stood on the shoulders of giants. 
-    > - 📚 $\color{#A00}\text{Isaac Newton}$
+    > $\color{#A00}\text{If I have seen further than others,}$ 
+    > $\color{#A00}\text{it is because I have stood }$
+    > $\color{#A00}\text{on the shoulders of giants.}$ 
+    >> 📚 $\color{#A00}\text{Isaac Newton}$
 
 - ## 🟩 Spot the **knowns** and **unknowns**
   - 🟢 Like a detective, list the facts you have and what you need to uncover. 🕵️ Finding out what pieces we have: the knowns; and what we’re still looking for: the unknowns. We may clarify, like a detective does, information about what is yet to be determined.
