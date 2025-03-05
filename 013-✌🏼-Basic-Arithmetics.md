@@ -566,22 +566,6 @@ align="right">](https://youtu.be/AkWtUOwlUgs)
 
 ⚜️ We use the positional notation to represent quantities that grow by a factor from the base.  
 
-⚜️ We sometimes use _Scientific Notation_ for very large (or very small) numbers. They are expressed as a product of a number between 1 and 10 and a power of 10. This is, we use a small number followed by the **Order** of the quantity. expressed as a product of a number between 1 and 10 and a power of 10. This means: what is the power of ten we are working over? For example
-```math
-aEb ⟺ a·⏨b
-```
-
-```math
-\begin{matrix}
-1E1 = 1 \\
-2E3 = 20 \\
-3E4 = 3000 \\
-5E-6 = 0.000005 \\
-\end{matrix}
-```
-```math
-3·10^9 = 3.000.000.000
-```
 
 
 
