@@ -17,12 +17,18 @@
 # 1. Logical Sentences and Their Meanings
 - # A. Object–Property Statements
   - ### 📓 Object $\color{red}a$ has property $\color{gold}P$
-  - 🔖 This sentence means that a particular object ($\color{red}a$) possesses some specific characteristic or property $\color{gold}P$.
+    - 🔖 This sentence means that a particular object ($\color{red}a$) possesses some specific characteristic or property $\color{gold}P$.
 
     - $\color{red}a$: $\color{gold}P$
+    - $\color{red}a$| $\color{gold}P$
     - $\color{red}a$ is $\color{gold}P$
     - $\color{gold}P({\color{red}a})$
     > 🐱 The $\color{red}cat$ is $\color{gold}fluffy$
+
+  - ### 📓 Object $\color{red}a$ has properties $\color{gold}P$ and $\color{gold}Q$
+    - 🔖 A particular object ($\color{red}a$) possesses more than one property: $\color{gold}P$ and $\color{gold}Q$.
+
+    - $\color{red}a$: $\color{gold}P$, $\color{gold}Q$
 
 - # B. Object–Type Membership
   - 📓 Object $\color{red}a$ belongs to type $\color{lime}T$
@@ -40,6 +46,8 @@
   - $\color{red}a$ is an element of $\color{lime}T$
   - $\color{red}a$ $\in$ $\color{lime}T$
   > The $\color{red}cat🐱$ is a $\color{lime}mammal$.
+
+
 
 - # C. Defining a Type by a Property
   - 📓 Type $\color{lime}T$ is defined by property $\color{gold}P$
