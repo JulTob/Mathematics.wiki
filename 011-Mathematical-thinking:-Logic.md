@@ -133,6 +133,9 @@
 
   - $\color{magenta}A$ $\color{violet}implies$ $\color{magenta}B$
   - $\color{magenta}A$ $\color{violet}⟹$ $\color{magenta}B$
+  - If $P$ then $Q$
+  - $Q$ if $P$
+  - $P$ only if $Q$
   > “If it rains, then the ground is wet.”
 
 - # Conjunction (AND):
