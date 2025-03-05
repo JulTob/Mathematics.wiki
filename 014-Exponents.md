@@ -177,17 +177,33 @@ a^n · a^m = \underbrace{ a·a...a} _{n-factores} ⨯ \underbrace{ a·a...a} _{m
 
 When numbers get **too big** or **too small**, we use **scientific notation** to make them more manageable. Scientific notation expresses numbers as a product of a number between **1 and 10**, and a power of 10.
 
-Example:
+⚜️ We sometimes use _Scientific Notation_ for very large (or very small) numbers. They are expressed as a product of a number between 1 and 10 and a power of 10. This is, we use a small number followed by the **Order** of the quantity. expressed as a product of a number between 1 and 10 and a power of 10. This means: what is the power of ten we are working over? 
 ```math
-\color{#E67F0D}
-𝚛 = d \times 10^E \quad \text{where} \, d \in [1, 10) \, \text{and} \, E \in \mathbb{Z}
+\color{#E67F1E}
+aEⅩb ⟺ a·⏨b
 ```
-
 
 ```math
 \color{#E67F0D}
 𝚛 = d·⏨E \; \; \; \; \; d∈[1,10), E∈ℤ
 ```
+For example
+```math
+\begin{matrix}
+1EⅩ1 = 1 \\
+2EⅩ3 = 20 \\
+3EⅩ4 = 3000 \\
+5EⅩ-6 = 0.000005 \\
+\end{matrix}
+```
+```math
+3·10^9 = 3.000.000.000
+```
+
+
+
+
+
 
 
 ## 🏵 **Radicals**
