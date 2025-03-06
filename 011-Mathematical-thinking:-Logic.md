@@ -103,7 +103,7 @@
 
 
 - # F. Existential Statements
-  - 📓 Some objects in type $T$ have property $P$
+  - 📓 Some $T$ are $P$
   - 🔖 This means that there exists at least one object in $T$ that has the property $P$. We’re not claiming that all objects in $T$ have $P$, just that some do.
   
   - $\color{tomato}There⠀is⠀an⠀object$ of Type $\color{lime}T$ having property $\color{gold}P$
