@@ -157,8 +157,22 @@
   - 📓 Statement $\color{salmon}Not$ $\color{magenta}A$
   - $\color{salmon}￢$ $\color{magenta}A$
 
-
-
+# Negated Statements
+```math
+{\color{salmon}￢ ({\color{red}a}: {\color{gold}P})} = {\color{red}a}: {\color{salmon}￢}{\color{gold}P}
+```
+```math
+{\color{salmon}￢({\color{red}a} \in {\color{lime}T})} = {\color{red}a} ∉ {\color{lime}T}
+``` 
+```math
+{\color{salmon}￢ ({\color{lime}T} | {\color{gold}P})} = {\color{lime}T} | {\color{salmon}￢}{\color{gold}P}
+```
+```math
+{\color{salmon}￢(∀{\color{red}a}:{\color{gold}P})} = ∃a:￢P
+```
+```math
+{\color{salmon}￢(∃{\color{red}a}:{\color{gold}P})} = ∀a:￢P
+```
 ***
 
 
