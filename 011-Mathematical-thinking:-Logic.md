@@ -112,7 +112,6 @@
 
   - Some $\color{red}a$ in type $\color{lime}T$ have property $\color{gold}P$
   
-  - $\color{tomato}\exists$ $\color{red}a \in \color{lime}T$ | $\color{gold}P({\color{red}a})$
   - $\color{tomato}\exists$ $\color{red}a \in \color{lime}T$ : $\color{gold}P({\color{red}a})$
 
   - $\color{tomato}∃$ $\color{lime}T${$\color{red}a$}: $\color{gold}P$
