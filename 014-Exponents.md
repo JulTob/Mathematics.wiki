@@ -92,7 +92,7 @@ $\color{#FFAE03}(−3)^2 = (−3) ⨯ (−3) = 9$
 
 In the first example, only **3** is raised to the second power, but in the second example, **-3** is raised as a whole due to the parentheses.
 
-### 🔍 **Simplifying Expressions with Exponents**
+## 🔍 **Simplifying Expressions with Exponents**
 
 When combining exponents, the base must be the same. Here are the key rules:
 
