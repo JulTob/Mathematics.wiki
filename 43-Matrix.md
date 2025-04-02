@@ -741,17 +741,3 @@ Once you’ve set up your matrix, you might encounter three different types of s
   - **Indeterminate**: Infinite solutions (so many possibilities!)
 
 ---
-
-## **Gaussian Elimination** 🎩  
-
-Gaussian elimination uses **elementary row operations** to simplify the matrix into a form where the solution becomes clear. We transform the matrix into something resembling the **identity matrix** (like a secret agent disguise):
-```math
-\begin{pmatrix}
-1 & 0 & 0 & 0 \\
-0 & 1 & 0 & 0 \\
-0 & 0 & 1 & 0 \\
-0 & 0 & 0 & 1
-\end{pmatrix}
-```
-
-By performing the same operations on both the original matrix and the identity matrix, we can solve for the unknowns.
