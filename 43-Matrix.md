@@ -729,15 +729,3 @@ A \cdot B \neq B \cdot A
 ```
 Sometimes, the multiplication order even leads to an indeterminate result!
 
----
-
-## **Types of Systems** 🎯  
-
-Once you’ve set up your matrix, you might encounter three different types of systems:
-
-- **Incompatible**: No solution exists.
-- **Compatible**: A solution exists:
-  - **Determinate**: One unique solution.
-  - **Indeterminate**: Infinite solutions (so many possibilities!)
-
----
