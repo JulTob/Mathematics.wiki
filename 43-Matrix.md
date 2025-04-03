@@ -695,9 +695,5 @@ If the determinant is zero, the matrix can’t be inverted, meaning no unique so
 
 ---
 
-## **Triangular Matrices** 🎲
 
-If you’ve got a **triangular matrix**, it’s even easier! You just multiply the diagonal elements. No need to fuss around with the whole matrix. This method also works when applying **Gauss transformations**, where we juggle rows around, remembering that swapping rows multiplies the determinant by $(-1)$.
-
----
 
