@@ -94,29 +94,6 @@ S_{₂⨯₂} =
 ```
 
 
-# Triangular Matrices
-Triangular Matrices are square matrices in which the elements above (or below) the diagonal are all equal to zero.
-
-Upper: For c<r $a_{rc} = 0$
-```math
-\color{#ff73de}
-\begin{bmatrix}
-1 & 2 & 3 \\ 
-{\color{red}0} & 4 & 5 \\
-{\color{red}0} & {\color{red}0} & 6 
-\end{bmatrix}
-```
-
-
-Lower: For c>r $a_{rc} = 0$
-```math
-\color{#d295ff}
-\begin{bmatrix}
-1 & {\color{red}0} & {\color{red}0} \\ 
-2 & 4 & {\color{red}0} \\
-3 & 5 & 6 
-\end{bmatrix}
-```
 
 # Diagonal Matrix
 
@@ -682,18 +659,7 @@ C_4 & a_{42} & a_{43} & a_{44}
 
 > **Pro Tip**: If the determinants match (i.e., the determinant of the matrix with $C$'s is equal to the original matrix), the system is **compatible** and has solutions.
 
----
 
-## **Calculating Determinants**: The Star Method ✨  
-
-You can calculate determinants like connecting dots in a star!  
-- First, sum up the products of elements in the direction of $\backslash$.
-- Then, subtract the products in the opposite direction, $\slash$. 
-
-### **Determinant = 0?**
-If the determinant is zero, the matrix can’t be inverted, meaning no unique solution exists.
-
----
 
 
 
