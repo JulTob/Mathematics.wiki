@@ -639,25 +639,7 @@ For example, if the matrix is 4x4 (like the one above), the rank should be 4, or
 
 ---
 
-## **Solving for Variables** 🕵️‍♂️
 
-To solve for variables like $x$, we substitute the relevant column with the constants ($C_1, C_2, C_3, C_4$) and compute the determinant. For example:
-
-To solve for $x$:
-```math
-x = \frac{
-\begin{vmatrix}
-C_1 & a_{12} & a_{13} & a_{14} \\
-C_2 & a_{22} & a_{23} & a_{24} \\
-C_3 & a_{32} & a_{33} & a_{34} \\
-C_4 & a_{42} & a_{43} & a_{44}
-\end{vmatrix}
-}{
-|A|
-}
-```
-
-> **Pro Tip**: If the determinants match (i.e., the determinant of the matrix with $C$'s is equal to the original matrix), the system is **compatible** and has solutions.
 
 
 
