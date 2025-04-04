@@ -460,39 +460,7 @@ c𝑓ᳵ𝑐=𝖺(fila)•𝖻(columna)
 
 
 
-# **Matrices**: The Puzzle Pieces of Linear Algebra 🧩  
 
-
-## **The System of Equations**  
-
-Consider this system of linear equations (cue the dramatic music 🎶):
-```math
-a_{11}x + a_{12}y + a_{13}z + a_{14}t = C_1  
-```
-```math
-a_{21}x + a_{22}y + a_{23}z + a_{24}t = C_2  
-```
-```math
-a_{31}x + a_{32}y + a_{33}z + a_{34}t = C_3  
-```
-```math
-a_{41}x + a_{42}y + a_{43}z + a_{44}t = C_4
-```
-
-### **Matrix Representation** 💡
-We can express this whole system in matrix form to make life easier (and cooler):
-```math
-|A| = 
-\begin{pmatrix}
-a_{11} & a_{12} & a_{13} & a_{14} \\
-a_{21} & a_{22} & a_{23} & a_{24} \\
-a_{31} & a_{32} & a_{33} & a_{34} \\
-a_{41} & a_{42} & a_{43} & a_{44}
-\end{pmatrix}
-```
-As long as the determinant of $|A|$ isn’t zero, this system has a unique solution. 💡
-
----
 
 
 
