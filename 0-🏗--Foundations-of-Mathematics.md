@@ -6,7 +6,7 @@
 > $\text{\color{#19e}were very young }$
 > $\text{\color{#19e}when they }$
 > $\text{\color{#19e} were born.}$        
-> － $\text{\color{#19e}Ian Steward, David Tall: The Fundations of Mathematics.}$ 
+> － $\text{\color{#19e}Ian Stewart, David Tall: The Foundations of Mathematics.}$ 
 
 Mathematics begins at its very roots—with fundamental ideas that evolve into complex structures. This section lays the groundwork for understanding what mathematics is and how it develops.
 
