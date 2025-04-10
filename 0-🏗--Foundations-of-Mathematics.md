@@ -1,4 +1,4 @@
-# 🏗 Fundamentals of Math
+# 🏗 Math Fundamentals
 
 
 
