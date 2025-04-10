@@ -188,8 +188,8 @@ width= 200 align="right">
 2. Prove theorems.
 3. Possibly invent new axioms if needed (e.g., the Axiom of Choice in Set Theory).
 
-> [!]NOTE
-> A puzzle to ponder:
+> [!NOTE]
+> ### A puzzle to ponder:
 > Russell’s Paradox:
 > “Does the set of all sets that do not contain themselves… contain itself?” Try to see how something as innocent as “the set of all sets” can lead to paradoxes (contradictions).
 > This puzzle forced mathematicians to refine the axioms of set theory.
