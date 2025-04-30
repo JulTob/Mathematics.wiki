@@ -10,11 +10,13 @@ flowchart TD
    Wall1@{ shape: trap-t, label: "Wall", animate: true }
    Wall2@{ shape: trap-b, label: "Wall", animate: true }
    Wall1 e1@o==|Spring|==o Mass1
-   Mass1 e2@o==|Spring|==o Mass2   
+   Mass1 e21@o==|Spring|==o Mass2   
+   Mass2 e22@o==|Spring|==o Mass1
    Mass2 e3@o==|Spring|==o Wall2
 
-  classDef animate stroke-dasharray: 9,5,stroke-dashoffset: 900,animation: dash 25s linear infinite;
+  classDef animate stroke-dasharray: 6 4, stroke-dashoffset: 10, animation: dash 0.5s linear alternate infinite, stroke: gold;
   class e1 animate
-  class e2 animate
+  class e21 animate
+  class e22 animate
   class e3 animate
 ```
