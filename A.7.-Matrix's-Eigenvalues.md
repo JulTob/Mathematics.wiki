@@ -14,7 +14,7 @@ flowchart TD
    Mass2 e22@o==|Spring|==o Mass1
    Mass2 e3@o==|Spring|==o Wall2
 
-  classDef animate stroke-dasharray: 6 4, stroke-dashoffset: 10, animation: dash 0.5s linear alternate infinite, stroke: gold;
+  classDef animate stroke-dasharray: 1 4, stroke-dashoffset: 10, animation: dash 0.5s alternate-reverse infinite ease, stroke: gold;
   class e1 animate
   class e21 animate
   class e22 animate
