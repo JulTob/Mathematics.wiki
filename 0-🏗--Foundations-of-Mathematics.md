@@ -1,7 +1,5 @@
 # 🏗 Math Fundamentals
 
-
-
 > 👶 $\text{\color{#19e}All mathematicians }$
 > $\text{\color{#19e}were very young }$
 > $\text{\color{#19e}when they }$
