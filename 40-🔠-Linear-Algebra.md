@@ -31,11 +31,15 @@ graph LR
     x@{ shape: dbl-circ, label: "𝓍" }
     y@{ shape: dbl-circ, label: "𝓎" }
     xy@{ shape: circ, label: "𝓍+𝓎" }
-    x --o xy
-    y --o xy
-    xy --> fxay
+    a@{ shape: dbl-circ, label: "➕"}
+    x --o a
+    y --o a
+    a --> xy
+    xy --> fxy
     x --> fx
     y --> fy
+
+    style a fill:silver ,stroke:#333,stroke-width:4px
 
     subgraph Adding
         style Adding fill:darkred,stroke:tomato,stroke-width:2px
@@ -43,10 +47,13 @@ graph LR
         fy@{ shape: hex, label: "𝒻(𝓎)" }
         fxy@{ shape: hex, label: "𝒻(𝓍+𝓎)" }
         fxay@{ shape: hex, label: "𝒻(𝓍)+𝒻(𝓎)" }
+        fa@{ shape: dbl-circ, label: "➕"}
         fxy <==> fxay
-        fx --o fxy
-        fy --o fxy 
+        fx --o fa
+        fy --o fa 
+        fa --> fxay
     end
+    style fa fill:silver ,stroke:#333,stroke-width:4px
 
 
 ```
