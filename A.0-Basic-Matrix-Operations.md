@@ -216,38 +216,99 @@ $$
   - For square matrices, the **identity matrix** \$I\$ (see below) acts as a multiplicative identity: \$AI = IA = A\$ for any matrix \$A\$ of the same size. There is an identity matrix of size \$n\$ for each \$n\$, usually denoted \$I\_n\$.
 
 1. Associativ
-   - `ABC = (AB)C = A(BC)`
-2. Elemento Neutro Diestro
-   - `A·I = A`
-3. Elemento Neutro Siniestro
-   - `I·A = A`
-4. Asociativa respecto al producto escalar
-   - `𝛼(AB) = (𝛼A)B = A(𝛼B)`
-5. Distributiva respecto a la suma por la diestra
-   - `A(B+C) = AB + AC`
-6. Distributiva respecto a la suma por la siniestra
-   - `(B+C)A = BA + CA`
+   - $ABC = (AB)C = A(BC)$
+2. Right-Side Neutral Element
+   - $A·I = A$
+3. Left-Side Neutral Element
+   - $I·A = A$
+4. Scalar associative 
+   - $𝛼(AB) = (𝛼A)B = A(𝛼B)$
+5. Right Side Distribution
+   - $A(B+C) = AB + AC$
+6. Left Side Distribution
+   - $(B+C)A = BA + CA$
+
+Matrix multiplication is thus a binary operation that is *associative* and *distributive* (like ordinary multiplication), but **not commutative** in general. The lack of commutativity is an important difference from normal arithmetic.
+
+## Transpose of a Matrix
+
+**Definition:** The **transpose** of a matrix \$A\$ is obtained by **flipping \$A\$ over its diagonal**, effectively swapping its rows and columns. The transpose is denoted \$A^T\$. Formally, the \$(i,j)\$ entry of \$A^T\$ equals the \$(j,i)\$ entry of \$A\$. If \$A\$ is an \$m\times n\$ matrix, then \$A^T\$ is an \$n\times m\$ matrix.
 
 
 
-# Transpuesta
-
-## Propiedades
-1. `(A+B)ᵀ=Aᵀ+Bᵀ`
-2. (∑Aₙ)ᵀ = ∑ Aₙᵀ
-3. (αA)ᵀ=αAᵀ
-4. (A·B)ᵀ=Bᵀ·Aᵀ
-5. (∏₁ⁱ Aₙ )ᵀ = ∏ᵢ¹ Aₙᵀ  
-
-# En Matrices Cuadradas
-1. A+Aᵀ es simétrica
-2. A-Aᵀ es antisimétrica
-3. A se puede escribir como la suma de una matriz simétrica y una asntisimétrica 
-4 A·Aᵀ es simétrica
 
 
-# Traza
+
+**Example (Transpose):** If
+
+$$
+A \;=\; \begin{pmatrix}1 & 2 & 3\\[6pt]4 & 5 & 6\end{pmatrix}, 
+$$
+
+which is \$2\$ rows by \$3\$ columns, then
+
+$$
+A^T \;=\; \begin{pmatrix}1 & 4\\[6pt]2 & 5\\[6pt]3 & 6\end{pmatrix}, 
+$$
+
+which is \$3\$ rows by \$2\$ columns. We obtained \$A^T\$ by taking each row of \$A\$ and writing it as a column. Equivalently, the first column of \$A^T\$ is the first row of \$A\$, the second column of \$A^T\$ is the second row of \$A\$, and so on.
+
+
+###  **Properties of the Transpose:** 
+Taking transposes has useful properties:
+1. \$(A^T)^T = A\$.  (Transposing twice returns the original matrix.)
+2. $(A+B)ᵀ=Aᵀ+Bᵀ$.  (The transpose of a sum is the sum of transposes.)
+3. (αA)ᵀ=αAᵀ for any scalar $α$.  (Scalar multiplication commutes with transposition.)
+4. $(A·B)ᵀ=Bᵀ·Aᵀ$.  (The transpose of a product reverses the order of multiplication.)
+5. (∑Aₙ)ᵀ = ∑ Aₙᵀ
+6. (∏₁ⁱ Aₙ )ᵀ = ∏ᵢ¹ Aₙᵀ  
+
+These identities are routinely used in matrix algebra. For instance, to transpose a product, we can transpose each factor and reverse their order.
+
+###  For square Matrices:
+1. A+Aᵀ is symmetric
+2. A-Aᵀ is anti-symmetric
+3. A can be expressed as an addition of a Symmetric matrix and an anti-symmetric matrix.
+4 A·Aᵀ is symmetric
+
+
+# Trace
 1. tr(A+B) = tr(A) + tr(B)
 2. tr(αA) = α·tr(A)
 3. tr(A) = tr(Aᵀ)
 4. tr(AB) = tr(BA)
+
+
+
+
+
+
+
+
+
+
+
+## Identity and Zero Matrices
+
+**Identity Matrix:** The **identity matrix** \$I\_n\$ is a special \$n\times n\$ (square) matrix with `1`'s on the main diagonal and `0`'s elsewhere. For example,
+
+$$
+I_1 = [\,1\,], \quad 
+I_2 = \begin{pmatrix}1 & 0\\[6pt]0 & 1\end{pmatrix}, \quad 
+I_3 = \begin{pmatrix}1 & 0 & 0\\[3pt]0 & 1 & 0\\[3pt]0 & 0 & 1\end{pmatrix}, \;\text{etc.} 
+$$
+
+The identity matrix plays the role of multiplicative **unity**: multiplying by \$I\$ leaves a matrix unchanged (assuming dimensions fit). In fact, \$I\_n A = A\$ and \$A I\_n = A\$ for any \$n\times n\$ matrix \$A\$. The identity matrix is analogous to the number 1 in regular multiplication.
+
+**Zero Matrix:** A **zero matrix** (or *null matrix*) is a matrix of any size whose entries are **all 0**. We often denote a zero matrix as \$0\$ (with a subscript for size if needed, e.g. \$0\_{m,n}\$ for an \$m\times n\$ zero matrix). For example, \$0\_{2,2} = \begin{pmatrix}0 & 0\\\[3pt]0 & 0\end{pmatrix}\$ and \$0\_{1,3} = \[,0;;0;;0,]\$. The zero matrix is the **additive identity** for matrix addition: \$A + 0 = A\$ for any \$A\$ (of the same dimensions). There is a zero matrix for each dimension (it’s analogous to the number 0 for real numbers).
+
+Identity and zero matrices are basic building blocks in matrix algebra. In summary, \$I\_n\$ leaves matrices unchanged under multiplication, and \$0\_{m,n}\$ leaves matrices unchanged under addition.
+
+## **Summary: Key Properties**
+
+* **Addition:** Only defined for same-sized matrices (entrywise addition). It is **commutative** and **associative**. The additive identity is the zero matrix \$0\$ (all zeros), and every matrix \$A\$ has an additive inverse \$-A\$ such that \$A + (-A) = 0\$.
+* **Scalar Multiplication:** Multiply every entry by the scalar. Distributes over matrix addition and over scalar (real) addition. Satisfies \$1\cdot A = A\$ and \$k(\ell A) = (k\ell)A\$.
+* **Matrix Multiplication:** \$AB\$ is defined if columns of \$A\$ = rows of \$B\$. The product is **associative** and **distributive** over addition. **Not commutative in general** (\$AB \neq BA\$ in most cases). The identity matrix \$I\_n\$ acts as a neutral element for \$n\times n\$ matrices (\${I\_n}A = A\$ and \$A{I\_n} = A\$).
+* **Transpose:** \$(A^T)^T = A\$. Transposition swaps dimensions (\$m\times n\$ becomes \$n\times m\$). It respects addition and scalar multiplication: \$(A+B)^T = A^T + B^T\$, \$(kA)^T = kA^T\$. For multiplication, note \$(AB)^T = B^T A^T\$.
+
+These foundational operations and properties provide the groundwork for all matrix algebra. Mastering them will make it easier to learn advanced topics like determinants, inverses, and linear transformations. Enjoy your journey into matrix theory!
