@@ -12,7 +12,11 @@ and
 
 ## Matrix Addition
 
- Two matrices can be added **only if they have the same dimensions** (same number of rows and columns). The **sum** \$C = A + B\$ is obtained by adding corresponding entries of \$A\$ and \$B\$. In symbols, if \$A\$ and \$B\$ are both \$m\times n\$ matrices, then each entry of \$C\$ is \$C\_{ij} = A\_{ij} + B\_{ij}\$.
+ Two matrices can be added **only if they have the same dimensions** (same number of rows and columns). The **sum** \$C = A + B\$ is obtained by adding corresponding entries of \$A\$ and \$B\$. In symbols, if \$A\$ and \$B\$ are both \$m\times n\$ matrices, then each entry of \$C\$ is 
+
+```math
+c_{ij} = a_{ij} + b_{ij}
+```
 
 ```Ada
 if size(A) = size(B) then
