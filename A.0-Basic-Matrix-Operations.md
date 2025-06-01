@@ -71,6 +71,42 @@ A+B = \begin{pmatrix}
 \end{pmatrix}
 $$
 
+
+```math
+\begin{pmatrix}
+1 & 2 \\
+3 & 4 \\
+5 & 6 
+\end{pmatrix}
+
++ 
+
+\begin{pmatrix}
+1 & 4 \\
+2 & 5 \\
+3 & 6 
+\end{pmatrix} 
+
+
+=
+
+
+\begin{pmatrix}
+1+1 & 2+4 \\
+3+2 & 4+5 \\
+5+3 & 6+6 
+\end{pmatrix} 
+
+=
+
+\begin{pmatrix}
+2 & 6 \\
+5 & 9 \\
+8 & 12 
+\end{pmatrix} 
+```
+
+
 Each entry of \$A+B\$ is the sum of the corresponding entries from \$A\$ and \$B\$, as shown above.
 
 **Properties of Addition:** Matrix addition shares similar properties with ordinary addition of numbers:
@@ -90,8 +126,55 @@ $$
 \end{pmatrix}\
 $$
 
-* ### **Additive Inverse:** 
-  - Every matrix \$A\$ has an inverse under addition, namely \$-A\$, such that \$A + (-A) = 0\$. (The matrix \$-A\$ is obtained by negating each entry of \$A\$.)
+* ## **Additive Inverse: Negation** 
+- Every matrix \$A\$ has an inverse under addition, namely \$-A\$, such that \$A + (-A) = 0\$. (The matrix \$-A\$ is obtained by negating each entry of \$A\$.)
+
+- The negative of a Matrix $￢A = C$ is
+```math
+c_{ij} = ￢a_{ij}
+```
+
+###  Subtraction
+In general for the subtraction $A-B = A + (￢B) = C$ then
+```math
+c_{ij} = a_{ij} - b_{ij} = a_{ij} + ￢b_{ij}
+```
+
+```math
+\begin{pmatrix}
+1 & 2 \\
+3 & 4 \\
+5 & 6 
+\end{pmatrix}
+
+- 
+
+\begin{pmatrix}
+1 & 4 \\
+2 & 5 \\
+3 & 6 
+\end{pmatrix} 
+
+
+=
+
+
+\begin{pmatrix}
+1-1 & 2-4 \\
+3-2 & 4-5 \\
+5-3 & 6-6 
+\end{pmatrix} 
+
+=
+
+\begin{pmatrix}
+0 & -2 \\
+1 & -1 \\
+2 & 0 
+\end{pmatrix} 
+ 
+
+```
 
 These properties mean that matrices (of the same size) form an **abelian group** under addition: you can reorder or regroup sums without changing the result, 0 acts like “zero,” and each matrix has an additive inverse.
 
