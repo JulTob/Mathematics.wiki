@@ -281,6 +281,8 @@ These ensure that scaling a matrix behaves consistently. For instance, \$2(A+B)\
 
 ## Matrix Multiplication
 
+Matrix multiplication could have worked in many different ways ( $c_{rc} = a_{rc}·b_{rc}$ is a good example, the Hadamard product) but we __choose__ these rules because they have a very _useful_ meaning. Applied to matter in an algebraic space, that moves and stretches in any way, this specific way performs a _transformation_.
+
 The **product** of two matrices \$A\$ and \$B\$ is defined only when the number of columns of \$A\$ equals the number of rows of \$B\$. If \$A\$ is an \$m \times r\$ matrix and \$B\$ is an \$r \times n\$ matrix, then their product \$AB\$ is an \$m \times n\$ matrix. (If the inner dimensions do not match, the product \$AB\$ is *not defined*.) Each entry of \$AB\$ is computed as a **dot product** of a row of \$A\$ with a column of \$B\$: for the entry in the \$i\$-th row and \$j\$-th column,
 
 ```Ada
@@ -295,7 +297,7 @@ $$
 
 summing over the \$r\$ terms where the indices overlap. In other words, to get \$(AB)\_{ij}\$, take the \$i\$-th row of \$A\$ and the \$j\$-th column of \$B\$, multiply them element-wise and add the results.
 
-Visualization of matrix multiplication: the number of columns of the first matrix equals the number of rows of the second. In this example, a \$4\times 3\$ matrix multiplies a \$3\times 4\$ matrix, producing a \$4\times 4\$ result. Each entry of the product is computed by taking a row from the first matrix and a column from the second and calculating their dot product.
+The number of columns of the first matrix equals the number of rows of the second. In this example, a \$4\times 3\$ matrix multiplies a \$3\times 4\$ matrix, producing a \$4\times 4\$ result. Each entry of the product is computed by taking a row from the first matrix and a column from the second and calculating their dot product.
 
 **Example (Matrix multiplication):** Let
 
@@ -310,6 +312,34 @@ B = \begin{pmatrix}
 5 & 6
 \end{pmatrix}. 
 $$
+
+```math
+𝐀_{₁⨯₂} = 
+\begin{bmatrix}
+1 & 2
+\end{bmatrix}
+　　　
+𝐁_{₂⨯₂} = 
+\begin{bmatrix}
+3 & 5 \\
+7 & 11
+\end{bmatrix}
+```
+
+
+```math
+𝐂_{₁⨯₂} = 𝐀_{₁⨯₂}·𝐁_{₂⨯₂} =
+\begin{matrix}
+  &   & 3         & 5 \\
+  &   & 7         & 11 \\
+1 & 2 & [1·3 + 2·7 & 5·1 + 11·2 ]
+\end{matrix}
+=
+\begin{bmatrix}
+17 & 27
+\end{bmatrix}
+```
+
 
 Matrix \$A\$ is \$2\times 3\$ and \$B\$ is \$3\times 2\$, so the product \$AB\$ is defined (the inner dimensions 3 match) and will be a \$2\times 2\$ matrix. We compute each entry of \$C = AB\$:
 
@@ -457,3 +487,37 @@ Identity and zero matrices are basic building blocks in matrix algebra. In summa
 * **Transpose:** \$(A^T)^T = A\$. Transposition swaps dimensions (\$m\times n\$ becomes \$n\times m\$). It respects addition and scalar multiplication: \$(A+B)^T = A^T + B^T\$, \$(kA)^T = kA^T\$. For multiplication, note \$(AB)^T = B^T A^T\$.
 
 These foundational operations and properties provide the groundwork for all matrix algebra. Mastering them will make it easier to learn advanced topics like determinants, inverses, and linear transformations. Enjoy your journey into matrix theory!
+
+
+
+# Others:
+
+## Hadamard Product
+The product of  the elements at the same position.
+$c_{rc} = a_{rc}·b_{rc}$
+```math
+𝐀_{₂⨯₂} = 
+\begin{bmatrix}
+1 & 2 \\
+3 & 4
+\end{bmatrix}
+　　　
+𝐁_{₂⨯₂} = 
+\begin{bmatrix}
+3 & 5 \\
+7 & 9
+\end{bmatrix}
+```
+
+```math
+𝐂_{₂⨯₂} = 𝐀_{₂⨯₂}∙𝐁_{₂⨯₂} =
+\begin{bmatrix}
+1·3 & 2·5 \\
+3·7 & 4·9
+\end{bmatrix}
+=
+\begin{bmatrix}
+3 & 10 \\
+21 & 36
+\end{bmatrix}
+```
