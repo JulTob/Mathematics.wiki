@@ -242,13 +242,22 @@ Matrix multiplication is thus a binary operation that is *associative* and *dist
 **Example (Transpose):** If
 
 $$
-A \;=\; \begin{pmatrix}1 & 2 & 3\\[6pt]4 & 5 & 6\end{pmatrix}, 
+A = 
+\begin{pmatrix}
+1 & 2 & 3\\
+4 & 5 & 6
+\end{pmatrix}, 
 $$
 
 which is \$2\$ rows by \$3\$ columns, then
 
 $$
-A^T \;=\; \begin{pmatrix}1 & 4\\[6pt]2 & 5\\[6pt]3 & 6\end{pmatrix}, 
+A^T = 
+\begin{pmatrix}
+1 & 4\\
+2 & 5\\
+3 & 6\
+end{pmatrix}, 
 $$
 
 which is \$3\$ rows by \$2\$ columns. We obtained \$A^T\$ by taking each row of \$A\$ and writing it as a column. Equivalently, the first column of \$A^T\$ is the first row of \$A\$, the second column of \$A^T\$ is the second row of \$A\$, and so on.
