@@ -246,7 +246,7 @@ A =
 \begin{pmatrix}
 1 & 2 & 3\\
 4 & 5 & 6
-\end{pmatrix}, 
+\end{pmatrix}
 $$
 
 which is \$2\$ rows by \$3\$ columns, then
@@ -256,8 +256,8 @@ A^T =
 \begin{pmatrix}
 1 & 4\\
 2 & 5\\
-3 & 6\
-end{pmatrix}, 
+3 & 6
+\end{pmatrix} 
 $$
 
 which is \$3\$ rows by \$2\$ columns. We obtained \$A^T\$ by taking each row of \$A\$ and writing it as a column. Equivalently, the first column of \$A^T\$ is the first row of \$A\$, the second column of \$A^T\$ is the second row of \$A\$, and so on.
@@ -302,9 +302,19 @@ These identities are routinely used in matrix algebra. For instance, to transpos
 **Identity Matrix:** The **identity matrix** \$I\_n\$ is a special \$n\times n\$ (square) matrix with `1`'s on the main diagonal and `0`'s elsewhere. For example,
 
 $$
-I_1 = [\,1\,], \quad 
-I_2 = \begin{pmatrix}1 & 0\\[6pt]0 & 1\end{pmatrix}, \quad 
-I_3 = \begin{pmatrix}1 & 0 & 0\\[3pt]0 & 1 & 0\\[3pt]0 & 0 & 1\end{pmatrix}, \;\text{etc.} 
+I_1 = [ 1 ]
+$$
+$$
+I_2 = \begin{pmatrix}1 & 0\\
+ 0 & 1 \end{pmatrix}
+$$
+$$
+I_3 = \begin{pmatrix}1 & 0 & 0\\
+ 0 & 1 & 0\\
+ 0 & 0 & 1\end{pmatrix} 
+$$
+$$
+...
 $$
 
 The identity matrix plays the role of multiplicative **unity**: multiplying by \$I\$ leaves a matrix unchanged (assuming dimensions fit). In fact, \$I\_n A = A\$ and \$A I\_n = A\$ for any \$n\times n\$ matrix \$A\$. The identity matrix is analogous to the number 1 in regular multiplication.
