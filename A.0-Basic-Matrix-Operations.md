@@ -229,6 +229,36 @@ $$
 
 as each entry of \$A\$ is multiplied by 3.5.
 
+An Example:
+
+```math
+
+10·
+\begin{pmatrix}
+1 & 2 \\
+3 & 4 \\
+5 & 6 
+\end{pmatrix}
+
+=
+
+
+\begin{pmatrix}
+10·1 & 10·2 \\
+10·3 & 10·4 \\
+10·5 & 10·6 
+\end{pmatrix} 
+
+=
+
+\begin{pmatrix}
+10 & 20 \\
+30 & 40 \\
+50 & 60 
+\end{pmatrix} 
+
+```
+
 **Properties of Scalar Multiplication:** Multiplying matrices by scalars has properties analogous to real-number arithmetic:
 
 * **Distributive (over matrix addition):** \$k(A + B) = kA + kB\$.
