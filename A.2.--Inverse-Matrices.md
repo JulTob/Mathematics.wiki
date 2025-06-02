@@ -17,7 +17,7 @@ a_{11}x + a_{12}y + a_{13}z = C_1 \\
 a_{21}x + a_{22}y + a_{23}z = C_2 \\
 a_{31}x + a_{32}y + a_{33}z = C_3
 \end{matrix}
-\right.
+\right\}.
 ```
 
 This matrix, this **system of equations**, holds the key to unlocking the values of $x$, $y$, and $z$. But how do we solve it? Direct approaches have failed. Enter the **inverse matrix**, the unsung hero with a unique gift: the power of reversal.
@@ -123,10 +123,12 @@ Thus, the journey of the **inverse matrix** concludes, but its legacy lives on, 
 
 # Inverse Matrices
 If two square matrices, $A_n$ and $B_n$, are such as
+
 ```math
 A_n·B_n = I_n
 ```
-we say that they are $\color{#c7de7a}Inverse$ to eachother.
+
+we say that they are $Inverse$ to each other.
 
 # CALCULATING INVERSE MATRICES
 
@@ -148,7 +150,7 @@ a_{22} & -a_{12} \\
 
 # Gaussian Elimination
 
-In addition to finding inverse matrices, Gaussian elimination can also be used to solve [linear systems](https://github.com/JulTob/Mathematics/wiki/0.M.LS-Matrices-of-Linear-Systems)
+In addition to finding inverse matrices, Gaussian elimination can also be used to solve linear systems.
 
 Example:
 ```math
@@ -156,23 +158,24 @@ Example:
 3x_1 + 1x_2 = 1 \\
 1x_1 + 2x_2 = 0
 \end{matrix}\right.
-\: \: \: | \: \: \: 
-
+```
+```math
 \begin{pmatrix}
  3 & 1 & | & 1 \\
  1 & 2 & | & 0 
 \end{pmatrix} 
 ```
+
 ```math
 \left\{\begin{matrix}
 6x_1 + 2x_2 = 2 \\
 1x_1 + 2x_2 = 0
 \end{matrix}\right.
-\: \: \: | \: \: \: 
-
+```
+```math
 \begin{pmatrix}
- 6 & {\color{#00e0f7}2} & | & 2 \\
- 1 & {\color{#00e0f7}2} & | & 0 
+ 6 & 2 & | & 2 \\
+ 1 & 2 & | & 0 
 \end{pmatrix} 
 ```
 ```math
@@ -180,8 +183,8 @@ Example:
 5x_1 + 0x_2 = 2 \\
 1x_1 + 2x_2 = 0
 \end{matrix}\right.
-\: \: \: | \: \: \: 
-
+```
+```math
 \begin{pmatrix}
  5 & {\color{#00e0f7}0} & | & 2 \\
  1 & 2 & | & 0 
@@ -193,8 +196,8 @@ Example:
 5x_1 + 0x_2 = 2 \\
 5x_1 + 10x_2 = 0
 \end{matrix}\right.
-\: \: \: | \: \: \: 
-
+```
+```math
 \begin{pmatrix}
 {\color{#00cfff} 5} & 0 & | & 2 \\
 {\color{#00cfff} 5} & 10 & | & 0 
