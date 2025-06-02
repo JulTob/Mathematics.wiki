@@ -124,7 +124,6 @@ Thus, the journey of the **inverse matrix** concludes, but its legacy lives on, 
 # Inverse Matrices
 If two square matrices, $A_n$ and $B_n$, are such as
 ```math
-\color{#c7de7a}
 A_n·B_n = I_n
 ```
 we say that they are $\color{#c7de7a}Inverse$ to eachother.
@@ -133,7 +132,6 @@ we say that they are $\color{#c7de7a}Inverse$ to eachother.
 
 # Formula for 2⨯2 Matrices
 ```math
-\color{#ff6e6e}
 \begin{pmatrix}
 a_{11} & a_{12} \\
 a_{21} & a_{22} 
@@ -154,9 +152,6 @@ In addition to finding inverse matrices, Gaussian elimination can also be used t
 
 Example:
 ```math
-
-\color{#70ff77}
-
 \left\{\begin{matrix}
 3x_1 + 1x_2 = 1 \\
 1x_1 + 2x_2 = 0
@@ -169,9 +164,6 @@ Example:
 \end{pmatrix} 
 ```
 ```math
-
-\color{#00f8a4}
-
 \left\{\begin{matrix}
 6x_1 + 2x_2 = 2 \\
 1x_1 + 2x_2 = 0
@@ -184,9 +176,6 @@ Example:
 \end{pmatrix} 
 ```
 ```math
-
-\color{#00edd1}
-
 \left\{\begin{matrix}
 5x_1 + 0x_2 = 2 \\
 1x_1 + 2x_2 = 0
@@ -200,9 +189,6 @@ Example:
 ```
 
 ```math
-
-\color{#00e0f7}
-
 \left\{\begin{matrix}
 5x_1 + 0x_2 = 2 \\
 5x_1 + 10x_2 = 0
@@ -286,7 +272,6 @@ Example:
 \end{pmatrix} 
 ```
 ```math
-\color{#f77fbe}
 \begin{pmatrix}
  1 & 0 & | & 2:5 & -1:5 \\
  0 & 1 & | & -1:5 & 3:5 
