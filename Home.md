@@ -6,16 +6,16 @@
   <img src='https://upload.wikimedia.org/wikipedia/commons/9/91/Head_of_Ptolemy_II_or_III_MET_EG66.99.134.jpeg' width=150 align=right>
 
 >  [!NOTE]
->  $\color{cyan}\text{μὴ εἶναι}$ $\color{cyan}\text{βασιλικὴν}$ $\color{cyan}\text{ἀτραπὸν ἐπί γεωμετρίαν}$     
+>  μὴ εἶναι βασιλικὴνἀτραπὸν ἐπί γεωμετρίαν     
 >  _"There’s no royal road to mathematics."_  
 >  - 𓁞 Euclides, _in answer to the Pharaoh Ptolemy I_ 𓁛
 
 # 🌟 What is 𝑀𝑎𝑡ℎ𝑒𝑚𝑎𝑡𝑖𝑐𝑠?
 
-🦋 $\color{gold}𝑀𝑎𝑡ℎ𝑒𝑚𝑎𝑡𝑖𝑐𝑠$ is the art of abstraction, the pursuit of eternal truths, and the foundation upon which all knowledge is built. 
+🦋 𝑀𝑎𝑡ℎ𝑒𝑚𝑎𝑡𝑖𝑐𝑠 is the art of abstraction, the pursuit of eternal truths, and the foundation upon which all knowledge is built. 
 
-To its core, $\color{gold}𝑀𝑎𝑡ℎ𝑒𝑚𝑎𝑡𝑖𝑐𝑠$ is the study of $\color{tomato}𝚎𝚖𝚎𝚛𝚐𝚎𝚗𝚝$ properties:
-* ⛩️ The interplay of $\color{#52BFDD}patterns$ and $\color{#43BFDD}relationships$.
+To its core, 𝑀𝑎𝑡ℎ𝑒𝑚𝑎𝑡𝑖𝑐𝑠 is the study of 𝚎𝚖𝚎𝚛𝚐𝚎𝚗𝚝 properties:
+* ⛩️ The interplay of patterns and relationships.
   - Discovering recurring structures in seemingly disparate phenomena.
 * ⛩️ The harmony of $\color{#888}structure$ and $\color{#5E8}logic$.
   - Building rigorous frameworks through definitions, axioms, and proofs.
