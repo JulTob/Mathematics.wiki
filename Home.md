@@ -26,7 +26,7 @@ To its core, 𝑀𝑎𝑡ℎ𝑒𝑚𝑎𝑡𝑖𝑐𝑠 is the study of 𝚎�
 - 🏛️ What is truth?
 - 🏛️ Can we prove that which seems self-evident? How?
 
-## 🌟 Mathematics is both $\color{#0db}Discovery$ and $\color{#0cc}Invention$
+## 🌟 Mathematics is both 𝙳𝚒𝚜𝚌𝚘𝚟𝚎𝚛𝚢 and 𝕀𝕟𝕧𝕖𝕟𝕥𝕚𝕠𝕟 
 🔭 We don’t decide what is true, we only decide to ask the question.
 
 🔬 Math uses abstract tools to find consistency and meaning through proof.
